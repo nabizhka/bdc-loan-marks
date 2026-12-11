@@ -2,7 +2,7 @@
 
 Code and data for the MF 772 Credit Risk final project (Boston University, Fall 2026, Group 10).
 
-Business development companies (BDCs) file a fair value for every loan they hold each quarter. We price each mark with the reduced-form CDS pricing equation, solve for the flat risk-neutral hazard rate that reprices it, and test that intensity against the fund's own non-accrual flag on 81,058 loan-quarters in 35 funds. We then set it beside bond-implied intensities and the fund's traded prices (shares, options, notes, bank CDS).
+Business development companies (BDCs) file a fair value for every loan they hold each quarter. We price each mark with the reduced-form CDS pricing equation, solve for the flat risk-neutral hazard rate that reprices it, and test that intensity against the fund's own non-accrual flag on 81,058 loan-quarters in 35 funds. We then set it beside bond-implied intensities and the fund's traded prices (shares, options, notes, bank CDS)
 
 ## Layout
 
