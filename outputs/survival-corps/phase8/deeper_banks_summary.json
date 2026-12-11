@@ -1,0 +1,66 @@
+{
+  "corr_full_vs_expanding_shock": 0.9921547021735326,
+  "expanding_weeks": 203,
+  "rows": [
+    {
+      "outcome": "r",
+      "spec": "base (Phase 7)",
+      "coef": 0.00022889996815805128,
+      "lo": -0.00012717667511218635,
+      "hi": 0.0005849766114282889,
+      "p": 0.20212021202120212,
+      "n": 38593,
+      "supported": false
+    },
+    {
+      "outcome": "r",
+      "spec": "raw fund return, exposure x index controls",
+      "coef": -6.860430598076783e-05,
+      "lo": -0.0005373305809348877,
+      "hi": 0.000400121968973352,
+      "p": 0.770977097709771,
+      "n": 38593,
+      "supported": false
+    },
+    {
+      "outcome": "r",
+      "spec": "orthogonal shock on an expanding window",
+      "coef": 0.00024460597757695554,
+      "lo": -0.0001620240638333251,
+      "hi": 0.0006512360189872362,
+      "p": 0.22732273227322733,
+      "n": 30829,
+      "supported": false
+    },
+    {
+      "outcome": "dcds",
+      "spec": "base (Phase 7)",
+      "coef": 0.03199458449611085,
+      "lo": -0.0693565895290058,
+      "hi": 0.1333457585212275,
+      "p": 0.5411541154115411,
+      "n": 4856,
+      "supported": false
+    },
+    {
+      "outcome": "dcds",
+      "spec": "raw fund return, exposure x index controls",
+      "coef": 0.039386060349312545,
+      "lo": -0.11631896119732685,
+      "hi": 0.19509108189595195,
+      "p": 0.6212621262126212,
+      "n": 4856,
+      "supported": false
+    },
+    {
+      "outcome": "dcds",
+      "spec": "orthogonal shock on an expanding window",
+      "coef": 0.04316283700262709,
+      "lo": -0.032466027685786145,
+      "hi": 0.11879170169104032,
+      "p": 0.28312831283128315,
+      "n": 4083,
+      "supported": false
+    }
+  ]
+}

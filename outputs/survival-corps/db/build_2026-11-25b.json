@@ -1,0 +1,523 @@
+{
+ "tag": "2026-11-25b",
+ "inputs": {
+  "schedule_text": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/sec_bdc_schedule_text_2026-11-20_v002.parquet",
+   "sha256": "b15834c8bbf8bb51b13c935a5cc713cfd55e8edbe34ceed5bfb4dc822e27cda8",
+   "manifested": "True"
+  },
+  "positions": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/sec_bdc_positions_2026-11-19_v001.parquet",
+   "sha256": "34085fc29af455eec7da99f8a1f308dfc99d91b614bdd1fb05fbe2160d190edd",
+   "manifested": "True"
+  },
+  "context_axes": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/sec_bdc_context_axes_2026-11-20_v001.parquet",
+   "sha256": "db4f67798caf507ecd4d534991050f7d8a8385838a44fb8a0b3d89a69730ba4a",
+   "manifested": "True"
+  },
+  "gsw": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/gsw_zero_curve_2026-11-20_v001.parquet",
+   "sha256": "94d33803a7ae0dc4384513889ef81a38b9d62643dee95bd81812e4a04d11800b",
+   "manifested": "True"
+  },
+  "crsp_bdc": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/crsp_daily_bdc_2026-11-18_v002.parquet",
+   "sha256": "8c0d59539e76d65e198be706a8ab9ccafda719963cba65fbfe58908532a12430",
+   "manifested": "True"
+  },
+  "bbg_prices": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v4_prices_2026_2026-11-19_v001.parquet",
+   "sha256": "a3283523295e8f1ca1a189330ad8f4f53a177b64ca5e50510dc9650c2aca9261",
+   "manifested": "True"
+  },
+  "bbg_iv": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v3_iv_weekly_2026-11-19_v001.parquet",
+   "sha256": "2bfb6e5d8a9b44f1639dfd6f8264f001166e38b8b3472b88458c1e381eada783",
+   "manifested": "True"
+  },
+  "bbg_iv_deep": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v5_iv_deep_2026-11-20_v001.parquet",
+   "sha256": "5ba32ebb4a31612d4d2e67851dd28634a9e9ffa50d22f55d3dc4bc9b73172804",
+   "manifested": "True"
+  },
+  "bbg_fund_weekly": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v5_fund_weekly_2026-11-20_v001.parquet",
+   "sha256": "6b7d0c65d9651be99ba2db2d659371872392d845d70ae718a643a03966ed721d",
+   "manifested": "True"
+  },
+  "bbg_cds_v3": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v3_cds_daily_2026-11-19_v001.parquet",
+   "sha256": "e3f4d1908ee8d142a00b427631d58f6f0fcda976bfe54a8297a2cba010caee11",
+   "manifested": "True"
+  },
+  "bbg_cds_funds": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v5_cds_funds_2026-11-20_v001.parquet",
+   "sha256": "01a09cff8b876932c08a4f0400d8255d937d89c4fb0f2c7a52039a728fdec4e9",
+   "manifested": "True"
+  },
+  "fundamentals": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/sec_bdc_fundamentals_2026-11-20_v001.parquet",
+   "sha256": "86be8c745d47bc98dac9dbd96bc7af03af49e5eb6567ebeb4f0c28c57770a1d7",
+   "manifested": "True"
+  },
+  "sec_extra": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/sec_bdc_fundamentals_extra_2026-11-21_v001.parquet",
+   "sha256": "cb9e14f367065e908e810a331615a5bd7d63f2ebdd32183b73475935df32a124",
+   "manifested": "True"
+  },
+  "nav": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/sec_bdc_nav_2026-11-19_v002.parquet",
+   "sha256": "c90de0a10cb5063b500bd00e1b1fcd7b64f09bef39529986c39e5d31e8ac181d",
+   "manifested": "True"
+  },
+  "bbg_v7_fund_quarterly": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v7_fund_quarterly_2026-11-21_v001.parquet",
+   "sha256": "bebecb68f5ec02069ae6e870fab1331f777e3876338952e774460ba670cfaa86",
+   "manifested": "True"
+  },
+  "bond_link": {
+   "file": "analysis/data/snapshots/survival-corps/phase1/bond_link_2026-11-16_v001.parquet",
+   "sha256": "649b0ca445027990b964db3da93d511142f44526e3c72db480dd6bbc51618b67",
+   "manifested": "True"
+  },
+  "trace_2014": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2014_2026-11-19_v001.parquet",
+   "sha256": "25ee72a280b9a2bb5e8f2ccc19d7b38d16679d500f9879ed063c0593586569f5",
+   "manifested": "True"
+  },
+  "trace_2015": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2015_2026-11-19_v001.parquet",
+   "sha256": "495bde7afd833c9b260e267ac350d7fa4f98e403efb05cd56f1ca5645e8b3254",
+   "manifested": "True"
+  },
+  "trace_2016": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2016_2026-11-19_v001.parquet",
+   "sha256": "c03b45574cb876070ca3033b53728469c07927ee12cd53cffab6f30c6880b397",
+   "manifested": "True"
+  },
+  "trace_2017": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2017_2026-11-19_v001.parquet",
+   "sha256": "8049a1a8ec49d49e7cacf990e2216488d771f591e8ad245f741a78ac72d02e09",
+   "manifested": "True"
+  },
+  "trace_2018": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2018_2026-11-19_v001.parquet",
+   "sha256": "365f34c7e78801b0dd9f7caccb865178759744574fb0634f0b47df655dff710a",
+   "manifested": "True"
+  },
+  "trace_2019": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2019_2026-11-19_v001.parquet",
+   "sha256": "2f1b568ab4d274e7e532c8b820ff5a409491c248532708a22a064b48fa2c05fb",
+   "manifested": "True"
+  },
+  "trace_2020": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2020_2026-11-19_v001.parquet",
+   "sha256": "f0d9c55ee2a8865b74400ba2f62d6a9dfcc6d0d26a67edb1be3e7e5c80ec2295",
+   "manifested": "True"
+  },
+  "trace_2021": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2021_2026-11-19_v001.parquet",
+   "sha256": "01663869c820354efbad4dc82b9e9a000e321cd58117a753ddf3ef78d8f26df6",
+   "manifested": "True"
+  },
+  "trace_2022": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2022_2026-11-19_v001.parquet",
+   "sha256": "35feb808a3c9f478a4df82bab924d8ace942f8069cc619d4082b43e45c099db5",
+   "manifested": "True"
+  },
+  "trace_2023": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2023_2026-11-19_v001.parquet",
+   "sha256": "1015958b5ca74fcea5aa087149dc0e4fb66bdc359ab22de8e05558b97ae9590f",
+   "manifested": "True"
+  },
+  "trace_2024": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2024_2026-11-19_v001.parquet",
+   "sha256": "3cfa9ba776726e53b13964b4cc6cc19508d6ca04fc3016b686ee8ef8b775ca27",
+   "manifested": "True"
+  },
+  "trace_2025": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_2025_2026-11-19_v001.parquet",
+   "sha256": "ea9af7f7ed4a2c727f152d75e09465a6450fb6233e5e94fafcacb79a280ec731",
+   "manifested": "True"
+  },
+  "trace_defaulters_2014": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2014_2026-11-20_v001.parquet",
+   "sha256": "fbf0200da958b36e919efe141eeceff522750dd89b91022b0b92c9715a30eebe",
+   "manifested": "True"
+  },
+  "trace_defaulters_2015": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2015_2026-11-20_v001.parquet",
+   "sha256": "46c1f974f3cbfe595c8ef38ac9befefcc4874d71adecde04ac209ba0cf0e4c14",
+   "manifested": "True"
+  },
+  "trace_defaulters_2016": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2016_2026-11-20_v001.parquet",
+   "sha256": "7a4c7e179af4740e5ea7ae8f9545b28d3cc3f8be0d65b9be3f4f9bb04243b7bb",
+   "manifested": "True"
+  },
+  "trace_defaulters_2017": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2017_2026-11-20_v001.parquet",
+   "sha256": "d1322e8fb967d12aa42baf6b530c1fc7b60243ccc4eb8240e31ac07a05a7e87e",
+   "manifested": "True"
+  },
+  "trace_defaulters_2018": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2018_2026-11-20_v001.parquet",
+   "sha256": "8cd345f31e52a610782c1fe8467910bb9d81d7cc0cd662a25463f7b09a7f1cc6",
+   "manifested": "True"
+  },
+  "trace_defaulters_2019": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2019_2026-11-20_v001.parquet",
+   "sha256": "8854d611b6239c61e1838f7fd45e2abef2c87c938cbfa2de8e1ebed89403cd7b",
+   "manifested": "True"
+  },
+  "trace_defaulters_2020": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2020_2026-11-20_v001.parquet",
+   "sha256": "be84a718bcb5e665d90812fb4514ccedd42ae03483f562be920ef8e28234f5f1",
+   "manifested": "True"
+  },
+  "trace_defaulters_2021": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2021_2026-11-20_v001.parquet",
+   "sha256": "c26d31b29ecec289c45bd140650e9584263ca237291e534e104f1c715cbb0b6a",
+   "manifested": "True"
+  },
+  "trace_defaulters_2022": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2022_2026-11-20_v001.parquet",
+   "sha256": "24d8ab614ecefba59bdf91f245d4be78bf0c1a8036e18b1d2583b912bf53ca1a",
+   "manifested": "True"
+  },
+  "trace_defaulters_2023": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2023_2026-11-20_v001.parquet",
+   "sha256": "d8285a5259516bddb371fe0ae41a020bd5572d5f1c4bad649a2bcd5514333ac4",
+   "manifested": "True"
+  },
+  "trace_defaulters_2024": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2024_2026-11-20_v001.parquet",
+   "sha256": "4ba585f4b7961145b60c2c5e625641602ba809325b8082801080279a257959f5",
+   "manifested": "True"
+  },
+  "trace_defaulters_2025": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_weekly_defaulters_2025_2026-11-20_v001.parquet",
+   "sha256": "c4909f97f8d79dbce38db33818a7289cde702647d61a35434f661902f4979076",
+   "manifested": "True"
+  },
+  "trace_master_defaulters": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/trace_master_defaulters_2026-11-20_v001.parquet",
+   "sha256": "dd93cbd12b6a0996c8ddec6a8e198c1d403440d42ad7448b3ed92e68b9ae495f",
+   "manifested": "True"
+  },
+  "bbg_terms_1": {
+   "file": "studies/survival-corps/bloomberg/results/bbg_terms_1 - Copy.xlsx",
+   "sha256": "6fa31d228ccda3e4dd3441a6fa19603018fbe2b87d58d01b40453f6a743acfcd",
+   "manifested": "False"
+  },
+  "bbg_terms_2": {
+   "file": "studies/survival-corps/bloomberg/results/bbg_terms_2 - Copy.xlsx",
+   "sha256": "606e0ac0da469323c78126ed509d70102ebf514c3e18bc0c8572cecad2744da8",
+   "manifested": "False"
+  },
+  "bbg_terms_3": {
+   "file": "studies/survival-corps/bloomberg/results/bbg_terms_3 - Copy.xlsx",
+   "sha256": "1d343f3d9e18eeed18c0fc5323ec3e55407049ecdae50401276c08a1369e9de0",
+   "manifested": "False"
+  },
+  "bbg_terms_4": {
+   "file": "studies/survival-corps/bloomberg/results/bbg_terms_4 - Copy.xlsx",
+   "sha256": "94637b90a1fbf9914d64552ed4f3c25657b794409ab2dac5b416bcc0df19a03b",
+   "manifested": "False"
+  },
+  "bbg_terms_5": {
+   "file": "studies/survival-corps/bloomberg/results/bbg_terms_5 - Copy.xlsx",
+   "sha256": "be4f1cfb929f47b1f50241427fb4b2714b0205d69a5fb96c73c6d1e6366c7a5e",
+   "manifested": "False"
+  },
+  "bbg_ratings_sp": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v6_ratings_sp_2026-11-20_v001.parquet",
+   "sha256": "a78327c2e6f4648a86d85454da957c8c3d559cc87188ddafe5c49a647a8d3efe",
+   "manifested": "True"
+  },
+  "bbg_v7_ratings_fix": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v7_ratings_fix_2026-11-21_v001.parquet",
+   "sha256": "ab28d58e7150127102cf8912c44ec362cd2db995561bbe6735c02a98d10258aa",
+   "manifested": "True"
+  },
+  "bbg_v7_bench_2026": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v7_bench_2026_2026-11-21_v001.parquet",
+   "sha256": "809a1f79d53309f879aa778822b966526b707e52781e50724631243a6dd14375",
+   "manifested": "True"
+  },
+  "bbg_notes_weekly_v5": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v5_notes_weekly_2026-11-20_v001.parquet",
+   "sha256": "d2b3d4f8a71c604de30fd9c1498f7b9c5665e7c97f1ca0ad37496bf74547f87c",
+   "manifested": "True"
+  },
+  "bbg_notes_weekly_v6": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v6_notes_weekly_2026-11-20_v001.parquet",
+   "sha256": "af316c6b3deb481750cdda33364a9e5e7eab8d8119941b03e09260d71268f662",
+   "manifested": "True"
+  },
+  "bbg_notes_retry": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v6_notes_retry_2026-11-20_v001.parquet",
+   "sha256": "88ec1e3339198e8365e815628e9f39321be4746e01533510f53f4e4f26ab5f40",
+   "manifested": "True"
+  },
+  "bbg_v8_notes": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v8_notes_2026-11-21_v001.parquet",
+   "sha256": "6a30a5ec68661348d3240f15f90b486b481902ddbd1606f86373ef3433ae78e0",
+   "manifested": "True"
+  },
+  "bbg_v8_terms": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v8_terms_2026-11-21_v001.parquet",
+   "sha256": "9d725069243f5ce4c9841da968c3fef87e0a5f75cb48bc8619a12c77d7d8cbb5",
+   "manifested": "True"
+  },
+  "bbg_v9_notes": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_notes_2026-11-21_v001.parquet",
+   "sha256": "e9941aa3b7f5c7adf6d9a62efc1ce17b27d625b25b57b47612171fb99c9bf744",
+   "manifested": "True"
+  },
+  "bbg_v9_terms": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_terms_2026-11-21_v001.parquet",
+   "sha256": "24f15c65ad425f081c1cfbac2af6d7d2bda787ce110ab56d2b647a45aeeacff0",
+   "manifested": "True"
+  },
+  "bbg_v9_nt_weekly": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_nt_weekly_2026-11-21_v001.parquet",
+   "sha256": "5c71acf7be5d6fe71899d3638811b347e49cdc61783746b0ca960664168bdaca",
+   "manifested": "True"
+  },
+  "bbg_v9_nt_terms": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_nt_terms_2026-11-21_v001.parquet",
+   "sha256": "fdc9cadce0fa88862bd2cf5ca04178b6c08720b2152af8ddb427bdf604150e77",
+   "manifested": "True"
+  },
+  "bbg_v10_ocic_terms": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v10_ocic_terms_2026-11-21_v001.parquet",
+   "sha256": "e3d6c480e94f524a5f22091424db42cc4cbb517c71548ffe27c3067348dc2d14",
+   "manifested": "True"
+  },
+  "bbg_note_terms": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v5_note_terms_2026-11-20_v001.parquet",
+   "sha256": "32bde750a54ea5b9a26735dea5e5647a931182363c7ddfc22092c3fb104fcee0",
+   "manifested": "True"
+  },
+  "firm_month": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/crsp_firm_month_2026-11-19_v001.parquet",
+   "sha256": "5af84403186bfe7323d20ff5f5eabd0894ed3bd06d1def9600e3ae6403619331",
+   "manifested": "True"
+  },
+  "delists": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/crsp_delists_2026-11-19_v001.parquet",
+   "sha256": "783cd2d385451d1e4afe33212988cd79aa6d52203df7c4c8e6e36fc9efae8605",
+   "manifested": "True"
+  },
+  "bank_ids": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bank_identifiers_2026-11-19_v001.parquet",
+   "sha256": "6cbe27fb35f32b9c08e6110f692c6d4513a1ab49bcf70016064cd61615e91308",
+   "manifested": "True"
+  },
+  "crsp_banks": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/crsp_daily_banks_2026-11-18_v002.parquet",
+   "sha256": "1a6093c01ce58645ddbf2316fb28d0047d1187ea9048be0031c7bad14d34dc64",
+   "manifested": "True"
+  },
+  "bbg_banks_fix": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v5_banks_fix_2026-11-20_v001.parquet",
+   "sha256": "ff251ec0a6cd153d23810579958242174bd5a48c0f49dc96b6c823bc322bdd1c",
+   "manifested": "True"
+  },
+  "bbg_v7_banks": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v7_banks_2026-11-21_v001.parquet",
+   "sha256": "f61c79c5098578ef505e297f1fb30b2150ef6e16bdde5619cecb397f9e4f0aeb",
+   "manifested": "True"
+  },
+  "bbg_v10_txcp": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v10_txcp_2026-11-21_v001.parquet",
+   "sha256": "e6ad95c6ef470237b353328895413cead63bb07f8249b0d2a369245017a6fa27",
+   "manifested": "True"
+  },
+  "bbg_cds_v4": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v4_cds_banks_2026-11-19_v001.parquet",
+   "sha256": "22a1b0ee8382ae40197512324a9987a9483bfa5cf431bf8f84a7195b203aaae1",
+   "manifested": "True"
+  },
+  "y9c": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bank_nbfi_exposure_2026-11-18_v002.parquet",
+   "sha256": "2a1ddcd9cc28f8ef019ffff0c5a141ce647102975e60629a1c8fa553bb8d27f8",
+   "manifested": "True"
+  },
+  "y9c_split": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bank_y9c_nbfi_split_2026-11-20_v001.parquet",
+   "sha256": "6b48420cf5302d3490930894b7843336a088ad7b21c7d30b4b0ad9fbe729474e",
+   "manifested": "True"
+  },
+  "bank_link": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bank_crsp_link_2026-11-18_v002.parquet",
+   "sha256": "9f6d5b07ccd2d27bf54a47d99073ed3a8a872e0960b84e1a34d4bbebc7bddeda",
+   "manifested": "True"
+  },
+  "fred": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/fred_rates_2026-11-20_v001.parquet",
+   "sha256": "59f716ba7127690df9986b408f40850d2393049a5fa12e63b6952c0321552b19",
+   "manifested": "True"
+  },
+  "bbg_market": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v4_market_2026-11-19_v001.parquet",
+   "sha256": "e96504195939e009ed41d0b0ad10398cb32bacf42a5289441e7b03aa9e7ca48c",
+   "manifested": "True"
+  },
+  "bbg_rates": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v5_rates_2026-11-20_v001.parquet",
+   "sha256": "d81f70cf8078ee21225a4ccdcb6e6ec9ce66edf9ed02920610019895a48ad64e",
+   "manifested": "True"
+  },
+  "crsp_loan_etf": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/crsp_daily_loan_etf_2026-11-19_v001.parquet",
+   "sha256": "0e696eade75ee13eba0184893709af9f4f817496a338ca5efedaca9957842636",
+   "manifested": "True"
+  },
+  "ff": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/ff_factors_daily_2026-11-20_v001.parquet",
+   "sha256": "5b2287d8e4fce135e1901067e9fb258f7f06b3e1a90930b90ec5dbd3095e65cc",
+   "manifested": "True"
+  },
+  "bbg_v9_fund_ratings": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_fund_ratings_2026-11-21_v001.parquet",
+   "sha256": "ba696ef5ed1fd3bdc5a3b89763cb5b011cb2f04b32a0ba5dcc5dab83d00b7171",
+   "manifested": "True"
+  },
+  "bbg_v9_dividends": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_dividends_2026-11-21_v001.parquet",
+   "sha256": "6ffdb9808c75a23deaa6db111f40253fbd40cedc4be515481844463c31a92dce",
+   "manifested": "True"
+  },
+  "bbg_v9_fund_quarterly2": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_fund_quarterly2_2026-11-21_v001.parquet",
+   "sha256": "71ae67511ed24f91343c47c5db80c017423c8ff1b0094dae57ef01669ca820ff",
+   "manifested": "True"
+  },
+  "bbg_v9_fund_short": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_fund_short_2026-11-21_v001.parquet",
+   "sha256": "40330811673bf53c13cc5d9d1264df61678fadaa40b50f20c698ba7c260bee3e",
+   "manifested": "True"
+  },
+  "bbg_v9_bank_cds": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_bank_cds_2026-11-21_v001.parquet",
+   "sha256": "368e9a97322e85cbd7de9c7599c4836619ce8816c123c9653086ac2ac34467c9",
+   "manifested": "True"
+  },
+  "bbg_v9_credit_market": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v9_credit_market_2026-11-21_v001.parquet",
+   "sha256": "1e16c7f60a961d05c7ddfa584830e0b6c046a4686da578d32fe9924754e34092",
+   "manifested": "True"
+  },
+  "bbg_v10_ratings_retry": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v10_ratings_retry_2026-11-21_v001.parquet",
+   "sha256": "e29a6a4114b03637a3ac5ebd7e4eb023bf0444f46cc576ff229e7d198b49f012",
+   "manifested": "True"
+  },
+  "bbg_v10_fund_income": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v10_fund_income_2026-11-21_v001.parquet",
+   "sha256": "68f32ec55019eeb175c6cd2a644af1c256794c80f9321386a817310ec157e8b8",
+   "manifested": "True"
+  },
+  "bbg_v10_index": {
+   "file": "analysis/data/snapshots/survival-corps/pivot/bbg_v10_index_2026-11-21_v001.parquet",
+   "sha256": "37653c707cf7261f01109886ef0f8e32d79d70f9301d99aac122e3b27d0ad1fc",
+   "manifested": "True"
+  }
+ },
+ "panels": {
+  "loan_position": {
+   "rows": 358749,
+   "columns": 49,
+   "keys": [
+    "accession",
+    "identifier"
+   ],
+   "sha256": "a56931bcb6ca2ad9c15b55e7882906754501c408f3860bfcf15df93599faaf84"
+  },
+  "loan_quarter": {
+   "rows": 112397,
+   "columns": 23,
+   "keys": [
+    "ticker",
+    "borrower_key",
+    "period"
+   ],
+   "sha256": "fd33b5497b3a67f96547c60dabc18a95d633288a351bb5bfc0a64601303fb91f"
+  },
+  "fund_daily": {
+   "rows": 28309,
+   "columns": 7,
+   "keys": [
+    "ticker",
+    "date"
+   ],
+   "sha256": "21ed1d8d9c891d944d3e707221dbaff363b6bf0eba2f51292b43e1e1fb49250b"
+  },
+  "fund_week": {
+   "rows": 5889,
+   "columns": 31,
+   "keys": [
+    "ticker",
+    "week"
+   ],
+   "sha256": "aed13370bbd29110a22bf33d0f7cd16db3da3b158a2a7f960383b0afe5aefe08"
+  },
+  "fund_quarter": {
+   "rows": 655,
+   "columns": 61,
+   "keys": [
+    "ticker",
+    "date"
+   ],
+   "sha256": "42c8bf61b8de9b473abf33820940a966eb6854339718a90c79295c03c1801e21"
+  },
+  "bond_week": {
+   "rows": 1694843,
+   "columns": 32,
+   "keys": [
+    "cusip",
+    "week"
+   ],
+   "sha256": "91c11d8356cb53af4b79b8e54b1f6d35e5398eecf26cc673e9b1cbf1800b32d2"
+  },
+  "fund_note_week": {
+   "rows": 40082,
+   "columns": 14,
+   "keys": [
+    "cusip",
+    "week",
+    "source"
+   ],
+   "sha256": "301cae3fdf7791ebedbd8dab62c12b3428a2d2be532144905c07cc62534f6c3c"
+  },
+  "issuer_month": {
+   "rows": 764167,
+   "columns": 20,
+   "keys": [
+    "permno",
+    "month_end"
+   ],
+   "sha256": "c81c1c63fc7005a9d05a210ab72d4c6918e2cd4dc59201dc2023894d16f60064"
+  },
+  "bank_week": {
+   "rows": 40579,
+   "columns": 24,
+   "keys": [
+    "permno",
+    "week"
+   ],
+   "sha256": "f0b916e137fd3caa0071b55a0edf2b19ecb028e645e003589f67454fd102bd28"
+  },
+  "market_daily": {
+   "rows": 4133,
+   "columns": 70,
+   "keys": [
+    "date"
+   ],
+   "sha256": "0e07b5c529dfe37147ed8c05fb829ab24f458767ab045273b860cb36d8dde51b"
+  }
+ }
+}

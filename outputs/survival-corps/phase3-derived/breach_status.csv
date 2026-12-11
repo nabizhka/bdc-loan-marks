@@ -1,0 +1,6 @@
+status,sigma_e_source,rows
+at or below barrier,iv3m_100,25
+merton did not solve,iv3m_100,6
+missing vol or payout,,1
+ok,iv3m_100,412
+ok,iv3m_100_model,14

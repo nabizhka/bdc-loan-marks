@@ -1,0 +1,29 @@
+spec,a,b,sample,quarters,funds,fund_quarters,mean_rho,lo95,hi95,p_perm,supported
+base,note_lq_5y,breach_1y,listed,20,24,335,0.1636631614,-0.04254255162,0.3724461832,0.1188,False
+base,note_lq_5y,mark_lq,listed,15,22,258,0.0460384026,-0.1748120991,0.2833194712,0.3879,False
+base,note_lq_5y,mark_lq,all,16,31,360,0.141423086,-0.06333910647,0.3247170921,0.1406,False
+base,breach_1y,mark_lq,listed,17,22,304,0.1679459247,-0.1970705546,0.5225726262,0.1528,False
+note 1y,note_lq_5y,breach_1y,listed,20,24,335,0.1059468558,-0.1056061212,0.294792891,0.1768,False
+note 1y,note_lq_5y,mark_lq,listed,15,22,258,0.07836402504,-0.1529513444,0.2836576246,0.2804,False
+note 1y,note_lq_5y,mark_lq,all,16,31,360,0.06776162086,-0.1197505078,0.2387543281,0.2624,False
+note 1y,breach_1y,mark_lq,listed,17,22,304,0.1679459247,-0.1970705546,0.5225726262,0.1528,False
+book mark,note_lq_5y,breach_1y,listed,20,24,335,0.1636631614,-0.04254255162,0.3724461832,0.1188,False
+book mark,note_lq_5y,mark_lq,listed,15,23,271,0.1808889308,-0.1089635979,0.4345340439,0.1099,False
+book mark,note_lq_5y,mark_lq,all,16,32,373,0.2600871283,0.02667094932,0.4900304492,0.0215,True
+book mark,breach_1y,mark_lq,listed,17,23,346,0.2925093763,-0.002171337579,0.5184684765,0.0339,True
+institutional notes,note_lq_5y,breach_1y,listed,19,14,192,0.1872322005,-0.1751718947,0.4689012955,0.1047,False
+institutional notes,note_lq_5y,mark_lq,listed,15,11,143,0.02624819625,-0.3647318128,0.39260362,0.4415,False
+institutional notes,note_lq_5y,mark_lq,all,15,11,143,0.02624819625,-0.4049853819,0.394948384,0.4433,False
+institutional notes,breach_1y,mark_lq,listed,17,22,304,0.1679459247,-0.1970705546,0.5225726262,0.1528,False
+PSEC dropped,note_lq_5y,breach_1y,listed,19,23,308,0.15612152,-0.07729884446,0.4006635517,0.1101,False
+PSEC dropped,note_lq_5y,mark_lq,listed,15,21,243,0.001197333798,-0.2200102248,0.2543273569,0.5047,False
+PSEC dropped,note_lq_5y,mark_lq,all,15,30,337,0.07830618835,-0.08393341661,0.2690916293,0.27,False
+PSEC dropped,breach_1y,mark_lq,listed,17,21,287,0.1459395821,-0.2390757175,0.5399674743,0.1983,False
+from 2023Q4,note_lq_5y,breach_1y,listed,12,24,241,0.2591224187,-0.001644442065,0.4805174868,0.0435,True
+from 2023Q4,note_lq_5y,mark_lq,listed,12,22,221,0.07738980361,-0.2074097711,0.3529439621,0.3293,False
+from 2023Q4,note_lq_5y,mark_lq,all,12,31,310,0.1298123401,-0.08210859245,0.343464755,0.1715,False
+from 2023Q4,breach_1y,mark_lq,listed,12,22,230,0.2846600051,-0.1071133998,0.6081570616,0.0498,True
+dated at quarter end (first rule),note_lq_5y,breach_1y,listed,19,24,310,0.1341894998,-0.06298841617,0.3422191463,0.1615,False
+dated at quarter end (first rule),note_lq_5y,mark_lq,listed,15,21,253,0.03246078655,-0.227042474,0.2742613357,0.4199,False
+dated at quarter end (first rule),note_lq_5y,mark_lq,all,15,30,345,0.1063457346,-0.08230491913,0.2988025635,0.196,False
+dated at quarter end (first rule),breach_1y,mark_lq,listed,17,22,298,0.185703476,-0.2129500106,0.5554261603,0.1373,False

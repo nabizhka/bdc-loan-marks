@@ -1,0 +1,71 @@
+{
+  "family_size": 13,
+  "raw_below_05": 4,
+  "holm_below_05": 4,
+  "verdicts_supported": 4,
+  "tests": {
+    "marks predict non-accrual (one filing)": {
+      "p": 3.486045650578939e-94,
+      "p_holm": 4.531859345752621e-93
+    },
+    "pooled loan ratio above 1 (four filings)": {
+      "p": 0.001998001998001998,
+      "p_holm": 0.023976023976023976
+    },
+    "marks move late: every cell at or above 16% a year below 1": {
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    "bond ratio above 1 (3 years)": {
+      "p": 0.001998001998001998,
+      "p_holm": 0.023976023976023976
+    },
+    "bond ratio above 1 (5 years)": {
+      "p": 0.001998001998001998,
+      "p_holm": 0.023976023976023976
+    },
+    "breach probability predicts the write-down": {
+      "p": 0.3504350435,
+      "p_holm": 1.0
+    },
+    "breach probability predicts the new non-accrual rate": {
+      "p": 0.4382438244,
+      "p_holm": 1.0
+    },
+    "funds rank alike: note_lq_5y vs breach_1y (listed)": {
+      "p": 0.1188,
+      "p_holm": 1.0
+    },
+    "note_lq_5y leads marks (h = 1)": {
+      "p": 0.8440844084,
+      "p_holm": 1.0
+    },
+    "breach_1y leads marks (h = 1)": {
+      "p": 0.200520052,
+      "p_holm": 1.0
+    },
+    "bank returns move with fund shocks, by exposure": {
+      "p": 0.20212021202120212,
+      "p_holm": 1.0
+    },
+    "bank CDS move with fund shocks, by exposure": {
+      "p": 0.5411541154115411,
+      "p_holm": 1.0
+    },
+    "disagreement predicts non-accrual (one quarter)": {
+      "p": 0.3303303303303303,
+      "p_holm": 1.0
+    }
+  },
+  "mde_primary": {
+    "breach probability predicts the write-down": 0.43740910642857145,
+    "breach probability predicts the new non-accrual rate": 0.01605186130785714,
+    "funds rank alike: note_lq_5y vs breach_1y (listed)": 0.29642052487142856,
+    "note_lq_5y leads marks (h = 1)": 0.04247499610714285,
+    "breach_1y leads marks (h = 1)": 0.047554956339285706,
+    "bank returns move with fund shocks, by exposure": 0.0005086809189574823,
+    "bank CDS move with fund shocks, by exposure": 0.14478739146445235,
+    "disagreement predicts non-accrual (one quarter)": 0.07118599963474463,
+    "marks move late: every cell at or above 16% a year below 1": 0.2601104417943186
+  }
+}

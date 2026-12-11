@@ -1,0 +1,41 @@
+{
+  "tag": "2026-11-25",
+  "shock_corr_with_regressors": {
+    "bbg_spx_tr_pct": 2.3999371134401274e-18,
+    "bbg_bkx_tr_pct": 1.433000875996089e-16,
+    "bbg_krx_tr_pct": 1.7118801604940358e-16
+  },
+  "shock_weeks": 254,
+  "returns_base": {
+    "spec": "base",
+    "outcome": "r",
+    "role": "test",
+    "coef": 0.00022889996815805128,
+    "se": 0.00017928953296245676,
+    "lo": -0.00012717667511218635,
+    "hi": 0.0005849766114282889,
+    "p": 0.20212021202120212,
+    "n": 38593,
+    "banks": 169,
+    "weeks": 254,
+    "expected_sign": 1,
+    "supported": false,
+    "se_twoway": 0.00018588334472899957
+  },
+  "cds_base": {
+    "spec": "base",
+    "outcome": "dcds",
+    "role": "test",
+    "coef": 0.03199458449611085,
+    "se": 0.05438693733340629,
+    "lo": -0.0693565895290058,
+    "hi": 0.1333457585212275,
+    "p": 0.5411541154115411,
+    "n": 4856,
+    "banks": 25,
+    "weeks": 254,
+    "expected_sign": -1,
+    "supported": false,
+    "se_twoway": 0.06859300813540817
+  }
+}

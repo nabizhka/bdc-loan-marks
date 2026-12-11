@@ -1,0 +1,6 @@
+check,planted,datasets,rate,passes,failed_fits
+"size (slope 0, borrower effect)",0,1000,0.071,True,0
+coverage (planted slope),0.1462811151,1000,0.854,False,0
+"smallest detectable slope, per point of D",,1000,0.06716812718,True,0
+smallest detectable odds ratio per SD of D,,1000,1.20463672,True,0
+mean simulated events,,1000,57.174,True,0

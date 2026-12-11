@@ -1,0 +1,4 @@
+check,planted,datasets,rate,passes
+bank test size,0,1000,0.059,True
+bank test coverage,0.003,1000,0.941,True
+"bank-clustered size (description, not a gate)",0,1000,0.359,True

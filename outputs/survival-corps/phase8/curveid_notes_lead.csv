@@ -1,0 +1,13 @@
+spec,direction,x,y,h,quarter_effects,rows,funds,coef,se,lo95,hi95,p_boot,stat,supported
+reach rule,market leads,note_lq_5y,mark_lq,1,True,303,29,-0.8455810626,0.4772126189,-1.670585931,-0.02057619393,0.04170417042,"OLS b, wild cluster bootstrap-t",False
+reach rule,market leads,note_lq_5y,mark_lq,1,False,15,29,0.0166500979,,,,,corr of means,
+reach rule,market leads,note_lq_5y,mark_lq,2,True,275,28,0.7151676492,0.4261512733,-0.09451506414,1.524850363,0.09300930093,"OLS b, wild cluster bootstrap-t",False
+reach rule,market leads,note_lq_5y,mark_lq,2,False,14,28,0.07373912112,,,,,corr of means,
+reach rule,marks lead,mark_lq,note_lq_5y,1,True,298,29,0.01932779136,0.004498684689,0.0116868461,0.02696873663,0,"OLS b, wild cluster bootstrap-t",True
+reach rule,marks lead,mark_lq,note_lq_5y,1,False,15,29,0.2555108022,,,,,corr of means,
+reach rule,market leads,breach_1y,mark_lq,1,True,258,20,-0.02519181787,0.01882261869,-0.05848028731,0.008096651565,0.200520052,"OLS b, wild cluster bootstrap-t",False
+reach rule,market leads,breach_1y,mark_lq,1,False,15,20,-0.1737470885,,,,,corr of means,
+reach rule,market leads,breach_1y,mark_lq,2,True,238,19,0.0761540959,0.04191996713,-0.01105243435,0.1633606261,0.09860986099,"OLS b, wild cluster bootstrap-t",False
+reach rule,market leads,breach_1y,mark_lq,2,False,14,19,0.130350434,,,,,corr of means,
+reach rule,marks lead,mark_lq,breach_1y,1,True,255,20,0.1235162906,0.2088197715,-0.2975722756,0.5446048567,0.5145514551,"OLS b, wild cluster bootstrap-t",False
+reach rule,marks lead,mark_lq,breach_1y,1,False,15,20,0.1905317589,,,,,corr of means,

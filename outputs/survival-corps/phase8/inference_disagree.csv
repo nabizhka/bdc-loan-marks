@@ -1,0 +1,3 @@
+spec,k,beta,se,ci_lo,ci_hi,p,rows,events,clusters
+"ordinary logit, clustered by borrower (original rule)",1,0.01705401162,0.0214575866,-0.02500285812,0.05911088137,0.426742817,10251,86,1381
+"ordinary logit, two-way clusters, borrower and quarter",1,0.01705401162,0.02464440411,-0.03124902043,0.06535704368,0.4889351889,10251,86,1381

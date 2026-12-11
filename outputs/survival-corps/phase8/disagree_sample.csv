@@ -1,0 +1,13 @@
+step,rows
+borrower-quarters held by 2 or more managers,12384
+no holder flagged at or before the quarter,12037
+held by some fund the next quarter,11045
+borrowers,1447
+share of rows with D = 0,0.06636487098
+"D mean, points",1.229570601
+"D median, points",0.3715671126
+"D 90th percentile, points",2.879454695
+"D SD, points",2.771821282
+rows with 2 managers,6461
+rows with 3 or more managers,4584
+rows where every mark >= 0.90,10062

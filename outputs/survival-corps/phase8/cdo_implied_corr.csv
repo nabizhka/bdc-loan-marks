@@ -1,0 +1,5 @@
+intensity,structure,fund_quarters,share_no_root,share_two_roots,rho_median,rho_q25,rho_q75
+mark-implied intensity,all liabilities as one tranche,367,1,0,,,
+mark-implied intensity,notes below an assumed 25% secured share of debt,367,0.9972752044,0,0.9744147968,0.9744147968,0.9744147968
+realized intensity (pooled),all liabilities as one tranche,367,1,0,,,
+realized intensity (pooled),notes below an assumed 25% secured share of debt,367,1,0,,,

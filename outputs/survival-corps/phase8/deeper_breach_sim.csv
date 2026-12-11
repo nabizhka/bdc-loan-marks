@@ -1,0 +1,5 @@
+outcome,planted,datasets,boot_reps,miss_rate,passes
+writedown_pts,0,1000,999,0.045,True
+writedown_pts,0.4056116354,1000,999,0.045,True
+new_na_rate,0,1000,999,0.042,True
+new_na_rate,0.01245766164,1000,999,0.063,True

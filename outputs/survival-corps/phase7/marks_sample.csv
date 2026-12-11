@@ -1,0 +1,9 @@
+step,rows
+loan-quarters,112397
+"accruing, Phase 3 classes, with a mark",102906
+across: rows,16417
+across: borrower-quarters,5002
+across: managers,23
+within: rows,36165
+within: manager-borrower-quarters,17576
+within: managers,9

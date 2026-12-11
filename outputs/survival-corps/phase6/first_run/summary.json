@@ -1,0 +1,53 @@
+{
+  "tag": "2026-11-21",
+  "rank": [
+    {
+      "a": "note_lq_5y",
+      "b": "breach_1y",
+      "sample": "listed",
+      "mean_rho": -0.00657280458946476,
+      "p_perm": 0.521,
+      "supported": false
+    },
+    {
+      "a": "note_lq_5y",
+      "b": "mark_lq",
+      "sample": "listed",
+      "mean_rho": -0.04467820621071395,
+      "p_perm": 0.6024,
+      "supported": false
+    },
+    {
+      "a": "note_lq_5y",
+      "b": "mark_lq",
+      "sample": "all",
+      "mean_rho": 0.04605449859912102,
+      "p_perm": 0.3779,
+      "supported": false
+    },
+    {
+      "a": "breach_1y",
+      "b": "mark_lq",
+      "sample": "listed",
+      "mean_rho": 0.1648025771934965,
+      "p_perm": 0.1691,
+      "supported": false
+    }
+  ],
+  "lead_h1": [
+    {
+      "x": "note_lq_5y",
+      "coef": -0.002628661378398966,
+      "lo95": -0.005467239238506935,
+      "hi95": 0.00020991648170900394,
+      "supported": false
+    },
+    {
+      "x": "breach_1y",
+      "coef": 0.05178244970674403,
+      "lo95": -0.009729130649397594,
+      "hi95": 0.11329403006288566,
+      "supported": false
+    }
+  ]
+}

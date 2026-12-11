@@ -1,0 +1,32 @@
+{
+  "lq_roundtrip": {
+    "max_abs_error": 2.9976021664879227e-15,
+    "censored_planted": 0,
+    "flags_above_default_free": 1.0,
+    "flags_below_recovery": 1.0,
+    "pass": true
+  },
+  "breach_check": {
+    "max_abs_z_formula": 2.4122562886170944,
+    "share_rejected_without_delta": 1.0,
+    "cases": 18,
+    "informative_cases": 13,
+    "pass": true
+  },
+  "merton_check": {
+    "max_rel_error": 2.2315482794965646e-14,
+    "pass": true
+  },
+  "hazard_power": {
+    "size_at_beta0": 0.055,
+    "max_abs_bias": 0.004728201079991834,
+    "power": {
+      "0.0": 0.055,
+      "0.1": 0.61,
+      "0.2": 0.995,
+      "0.3": 1.0,
+      "0.5": 1.0
+    },
+    "pass": true
+  }
+}

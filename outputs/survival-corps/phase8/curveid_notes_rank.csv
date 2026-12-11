@@ -1,0 +1,5 @@
+spec,a,b,sample,quarters,funds,fund_quarters,mean_rho,lo95,hi95,p_perm,supported
+reach rule,note_lq_5y,breach_1y,listed,20,24,335,0.2024856422,-0.002800092966,0.4062964284,0.0681,False
+reach rule,note_lq_5y,mark_lq,listed,15,22,258,0.003525346343,-0.2284789824,0.248205423,0.4966,False
+reach rule,note_lq_5y,mark_lq,all,16,31,360,0.1072772462,-0.09785680149,0.2899140084,0.2094,False
+reach rule,breach_1y,mark_lq,listed,17,22,304,0.1679459247,-0.1970705546,0.5225726262,0.1528,False

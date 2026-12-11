@@ -1,0 +1,152 @@
+{
+  "fit": [
+    {
+      "weighting": "annuity at zero intensity",
+      "cells": 80,
+      "at_bound": 23,
+      "not_converged": 0,
+      "median_rmse_pts": 8.805950017267948,
+      "median_mean_err_pts": -0.16211673045164104,
+      "three_free": 80
+    },
+    {
+      "weighting": "as written",
+      "cells": 80,
+      "at_bound": 53,
+      "not_converged": 0,
+      "median_rmse_pts": 13.123057297916677,
+      "median_mean_err_pts": -7.4096913949176155,
+      "three_free": 80
+    }
+  ],
+  "ratio": [
+    {
+      "intensity": "own (Phase 3)",
+      "k": 1,
+      "ratio": 8.054431599655963,
+      "ratio_lo95": 7.178191483820933,
+      "ratio_hi95": 9.15194026209657
+    },
+    {
+      "intensity": "own (Phase 3)",
+      "k": 2,
+      "ratio": 7.685859685899573,
+      "ratio_lo95": 6.838995952774278,
+      "ratio_hi95": 8.76847932348111
+    },
+    {
+      "intensity": "own (Phase 3)",
+      "k": 3,
+      "ratio": 7.350879700233024,
+      "ratio_lo95": 6.518317450583013,
+      "ratio_hi95": 8.44840632791591
+    },
+    {
+      "intensity": "own (Phase 3)",
+      "k": 4,
+      "ratio": 7.040422883434433,
+      "ratio_lo95": 6.252246452706997,
+      "ratio_hi95": 8.157479001636036
+    },
+    {
+      "intensity": "pooled curve, as written",
+      "k": 1,
+      "ratio": 48.106882439943234,
+      "ratio_lo95": 42.965862940022774,
+      "ratio_hi95": 54.775669345737384
+    },
+    {
+      "intensity": "pooled curve, as written",
+      "k": 2,
+      "ratio": 45.90550478760823,
+      "ratio_lo95": 40.8348276751192,
+      "ratio_hi95": 52.76709290283941
+    },
+    {
+      "intensity": "pooled curve, as written",
+      "k": 3,
+      "ratio": 43.90476238998418,
+      "ratio_lo95": 38.880557344992944,
+      "ratio_hi95": 50.80603588071444
+    },
+    {
+      "intensity": "pooled curve, as written",
+      "k": 4,
+      "ratio": 42.05049006752176,
+      "ratio_lo95": 37.27775768356288,
+      "ratio_hi95": 48.84584971658173
+    },
+    {
+      "intensity": "pooled curve, annuity at zero intensity",
+      "k": 1,
+      "ratio": 13.419618932305243,
+      "ratio_lo95": 11.970953657106811,
+      "ratio_hi95": 15.306220360857722
+    },
+    {
+      "intensity": "pooled curve, annuity at zero intensity",
+      "k": 2,
+      "ratio": 12.80553529765466,
+      "ratio_lo95": 11.388781159662408,
+      "ratio_hi95": 14.72536183596032
+    },
+    {
+      "intensity": "pooled curve, annuity at zero intensity",
+      "k": 3,
+      "ratio": 12.247419718426677,
+      "ratio_lo95": 10.857419905301718,
+      "ratio_hi95": 14.204876601020356
+    },
+    {
+      "intensity": "pooled curve, annuity at zero intensity",
+      "k": 4,
+      "ratio": 11.73016258801023,
+      "ratio_lo95": 10.3502588807479,
+      "ratio_hi95": 13.683048898633281
+    }
+  ],
+  "logit_k1": [
+    {
+      "intensity": "own (Phase 3 base)",
+      "k": 1,
+      "beta": 1.8851265886845847,
+      "se": 0.09156250316374487,
+      "ci_lo": 1.7056640824836449,
+      "ci_hi": 2.0645890948855246,
+      "p": 3.486045650578939e-94,
+      "odds_ratio_per_sd": 2.694231898309598,
+      "sd_x": 0.5257541640881687,
+      "auc_x_alone": 0.8988946572137948,
+      "rows": 77308,
+      "events": 407
+    },
+    {
+      "intensity": "pooled curve, as written",
+      "k": 1,
+      "beta": -0.17009634356362258,
+      "se": 0.10826098791730596,
+      "ci_lo": -0.3822878798815422,
+      "ci_hi": 0.0420951927542971,
+      "p": 0.11614332267097828,
+      "odds_ratio_per_sd": 0.874085509912404,
+      "sd_x": 0.7911814437895535,
+      "auc_x_alone": 0.4807381928508108,
+      "rows": 77979,
+      "events": 407
+    },
+    {
+      "intensity": "pooled curve, annuity at zero intensity",
+      "k": 1,
+      "beta": -0.35443700619727575,
+      "se": 0.14219751689175136,
+      "ci_lo": -0.6331441393051085,
+      "ci_hi": -0.07572987308944307,
+      "p": 0.012682297852866403,
+      "odds_ratio_per_sd": 0.8668066617327558,
+      "sd_x": 0.4032855526309334,
+      "auc_x_alone": 0.5323912437819518,
+      "rows": 77979,
+      "events": 407
+    }
+  ]
+}

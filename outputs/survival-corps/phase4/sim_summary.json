@@ -1,0 +1,21 @@
+{
+  "curve_noiseless_max_abs_error_all_pieces_free": 2.0681885207207706e-07,
+  "curve_noiseless_cases_with_tied_pieces": 0,
+  "curve_max_abs_mean_bias_3y_5y": 0.01319595407159213,
+  "curve_mean_bias_1y": {
+    "0.03 pts, falling (distress)": 0.003705614924591538,
+    "0.03 pts, flat 1%": 0.19687077575366785,
+    "0.03 pts, rising": 0.40202323279756436,
+    "0.1 pts, falling (distress)": 0.030978529778765918,
+    "0.1 pts, flat 1%": 0.3000473360380487,
+    "0.1 pts, rising": 0.5436331943303656
+  },
+  "hazard_max_rel_error": 0.1002317256988909,
+  "hazard_median_rel_error": 0.041848407226462304,
+  "checks": {
+    "curve_exact": true,
+    "curve_mean_3y_5y": true,
+    "hazard": true
+  },
+  "pass": true
+}

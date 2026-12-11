@@ -1,0 +1,451 @@
+quarter,n,rho,spec,a,b,sample
+2021Q4,8,-0.04761904762,base,note_lq_5y,breach_1y,listed
+2022Q1,12,0.3916083916,base,note_lq_5y,breach_1y,listed
+2022Q2,11,-0.01818181818,base,note_lq_5y,breach_1y,listed
+2022Q3,10,-0.1515151515,base,note_lq_5y,breach_1y,listed
+2022Q4,12,-0.2447552448,base,note_lq_5y,breach_1y,listed
+2023Q1,11,-0.009090909091,base,note_lq_5y,breach_1y,listed
+2023Q2,12,-0.1188811189,base,note_lq_5y,breach_1y,listed
+2023Q3,18,0.3622291022,base,note_lq_5y,breach_1y,listed
+2023Q4,16,-0.1647058824,base,note_lq_5y,breach_1y,listed
+2024Q1,19,0.3368421053,base,note_lq_5y,breach_1y,listed
+2024Q2,17,0.3161764706,base,note_lq_5y,breach_1y,listed
+2024Q3,19,0.1052631579,base,note_lq_5y,breach_1y,listed
+2024Q4,20,0.1458646617,base,note_lq_5y,breach_1y,listed
+2025Q1,20,0.222556391,base,note_lq_5y,breach_1y,listed
+2025Q2,20,0.3939849624,base,note_lq_5y,breach_1y,listed
+2025Q3,22,0.3212874082,base,note_lq_5y,breach_1y,listed
+2025Q4,21,0.2456039088,base,note_lq_5y,breach_1y,listed
+2026Q1,22,0.553420365,base,note_lq_5y,breach_1y,listed
+2026Q2,23,0.5052021435,base,note_lq_5y,breach_1y,listed
+2026Q3,22,0.1279733329,base,note_lq_5y,breach_1y,listed
+2023Q1,9,-0.1333333333,base,note_lq_5y,mark_lq,listed
+2023Q2,11,-0.4454545455,base,note_lq_5y,mark_lq,listed
+2023Q3,17,0.3406862745,base,note_lq_5y,mark_lq,listed
+2023Q4,17,-0.1666666667,base,note_lq_5y,mark_lq,listed
+2024Q1,18,-0.3333333333,base,note_lq_5y,mark_lq,listed
+2024Q2,17,0.1446078431,base,note_lq_5y,mark_lq,listed
+2024Q3,17,-0.1960784314,base,note_lq_5y,mark_lq,listed
+2024Q4,18,-0.2363261094,base,note_lq_5y,mark_lq,listed
+2025Q1,19,0.1087719298,base,note_lq_5y,mark_lq,listed
+2025Q2,18,0.02786377709,base,note_lq_5y,mark_lq,listed
+2025Q3,19,0.00701754386,base,note_lq_5y,mark_lq,listed
+2025Q4,18,0.4881320949,base,note_lq_5y,mark_lq,listed
+2026Q1,19,0.3947368421,base,note_lq_5y,mark_lq,listed
+2026Q2,21,0.5064935065,base,note_lq_5y,mark_lq,listed
+2026Q3,20,0.1834586466,base,note_lq_5y,mark_lq,listed
+2022Q4,8,0.4761904762,base,note_lq_5y,mark_lq,all
+2023Q1,10,0.06666666667,base,note_lq_5y,mark_lq,all
+2023Q2,12,-0.2167832168,base,note_lq_5y,mark_lq,all
+2023Q3,20,0.3789473684,base,note_lq_5y,mark_lq,all
+2023Q4,21,-0.0987012987,base,note_lq_5y,mark_lq,all
+2024Q1,23,-0.3152173913,base,note_lq_5y,mark_lq,all
+2024Q2,23,0.1798418972,base,note_lq_5y,mark_lq,all
+2024Q3,25,0.1130769231,base,note_lq_5y,mark_lq,all
+2024Q4,26,-0.05367521368,base,note_lq_5y,mark_lq,all
+2025Q1,27,0.1544566545,base,note_lq_5y,mark_lq,all
+2025Q2,26,0.2786324786,base,note_lq_5y,mark_lq,all
+2025Q3,28,0.1253420909,base,note_lq_5y,mark_lq,all
+2025Q4,27,0.474969475,base,note_lq_5y,mark_lq,all
+2026Q1,28,0.275862069,base,note_lq_5y,mark_lq,all
+2026Q2,30,0.3058954394,base,note_lq_5y,mark_lq,all
+2026Q3,26,0.1172649573,base,note_lq_5y,mark_lq,all
+2022Q3,11,-0.3181818182,base,breach_1y,mark_lq,listed
+2022Q4,12,-0.6293706294,base,breach_1y,mark_lq,listed
+2023Q1,16,-0.2323529412,base,breach_1y,mark_lq,listed
+2023Q2,17,0.2279411765,base,breach_1y,mark_lq,listed
+2023Q3,18,0.391124871,base,breach_1y,mark_lq,listed
+2023Q4,17,0.3088235294,base,breach_1y,mark_lq,listed
+2024Q1,18,0.2301341589,base,breach_1y,mark_lq,listed
+2024Q2,18,0.1620227038,base,breach_1y,mark_lq,listed
+2024Q3,19,0.04035087719,base,breach_1y,mark_lq,listed
+2024Q4,19,0.4122807018,base,breach_1y,mark_lq,listed
+2025Q1,19,0.2035087719,base,breach_1y,mark_lq,listed
+2025Q2,19,0.2070175439,base,breach_1y,mark_lq,listed
+2025Q3,19,0.2684210526,base,breach_1y,mark_lq,listed
+2025Q4,19,0.2230175825,base,breach_1y,mark_lq,listed
+2026Q1,20,0.5373623166,base,breach_1y,mark_lq,listed
+2026Q2,22,0.5275496756,base,breach_1y,mark_lq,listed
+2026Q3,21,0.2954311469,base,breach_1y,mark_lq,listed
+2021Q4,8,0.3571428571,note 1y,note_lq_5y,breach_1y,listed
+2022Q1,12,0.4685314685,note 1y,note_lq_5y,breach_1y,listed
+2022Q2,11,0.2090909091,note 1y,note_lq_5y,breach_1y,listed
+2022Q3,10,-0.2484848485,note 1y,note_lq_5y,breach_1y,listed
+2022Q4,12,0.05594405594,note 1y,note_lq_5y,breach_1y,listed
+2023Q1,11,-0.06363636364,note 1y,note_lq_5y,breach_1y,listed
+2023Q2,12,-0.02097902098,note 1y,note_lq_5y,breach_1y,listed
+2023Q3,18,0.04231166151,note 1y,note_lq_5y,breach_1y,listed
+2023Q4,16,0.05588235294,note 1y,note_lq_5y,breach_1y,listed
+2024Q1,19,0.3438596491,note 1y,note_lq_5y,breach_1y,listed
+2024Q2,17,-0.04656862745,note 1y,note_lq_5y,breach_1y,listed
+2024Q3,19,0.09649122807,note 1y,note_lq_5y,breach_1y,listed
+2024Q4,20,-0.06616541353,note 1y,note_lq_5y,breach_1y,listed
+2025Q1,20,0.08571428571,note 1y,note_lq_5y,breach_1y,listed
+2025Q2,20,0.2165413534,note 1y,note_lq_5y,breach_1y,listed
+2025Q3,22,0.08752117448,note 1y,note_lq_5y,breach_1y,listed
+2025Q4,21,0.3237802193,note 1y,note_lq_5y,breach_1y,listed
+2026Q1,22,0.3182591067,note 1y,note_lq_5y,breach_1y,listed
+2026Q2,23,-0.09856394761,note 1y,note_lq_5y,breach_1y,listed
+2026Q3,22,0.002265014741,note 1y,note_lq_5y,breach_1y,listed
+2023Q1,9,-0.3833333333,note 1y,note_lq_5y,mark_lq,listed
+2023Q2,11,0.2909090909,note 1y,note_lq_5y,mark_lq,listed
+2023Q3,17,0.0318627451,note 1y,note_lq_5y,mark_lq,listed
+2023Q4,17,-0.1495098039,note 1y,note_lq_5y,mark_lq,listed
+2024Q1,18,-0.2631578947,note 1y,note_lq_5y,mark_lq,listed
+2024Q2,17,-0.1151960784,note 1y,note_lq_5y,mark_lq,listed
+2024Q3,17,0.2058823529,note 1y,note_lq_5y,mark_lq,listed
+2024Q4,18,0.1166150671,note 1y,note_lq_5y,mark_lq,listed
+2025Q1,19,0.1122807018,note 1y,note_lq_5y,mark_lq,listed
+2025Q2,18,0.2714138287,note 1y,note_lq_5y,mark_lq,listed
+2025Q3,19,0.4052631579,note 1y,note_lq_5y,mark_lq,listed
+2025Q4,18,0.2672858617,note 1y,note_lq_5y,mark_lq,listed
+2026Q1,19,0.2543859649,note 1y,note_lq_5y,mark_lq,listed
+2026Q2,21,-0.009090909091,note 1y,note_lq_5y,mark_lq,listed
+2026Q3,20,0.1398496241,note 1y,note_lq_5y,mark_lq,listed
+2022Q4,8,0.3571428571,note 1y,note_lq_5y,mark_lq,all
+2023Q1,10,-0.4181818182,note 1y,note_lq_5y,mark_lq,all
+2023Q2,12,0.2167832168,note 1y,note_lq_5y,mark_lq,all
+2023Q3,20,-0.03909774436,note 1y,note_lq_5y,mark_lq,all
+2023Q4,21,-0.1792207792,note 1y,note_lq_5y,mark_lq,all
+2024Q1,23,-0.1413043478,note 1y,note_lq_5y,mark_lq,all
+2024Q2,23,-0.1887351779,note 1y,note_lq_5y,mark_lq,all
+2024Q3,25,-0.05230769231,note 1y,note_lq_5y,mark_lq,all
+2024Q4,26,-0.0188034188,note 1y,note_lq_5y,mark_lq,all
+2025Q1,27,-0.005494505495,note 1y,note_lq_5y,mark_lq,all
+2025Q2,26,0.3524786325,note 1y,note_lq_5y,mark_lq,all
+2025Q3,28,0.4986316366,note 1y,note_lq_5y,mark_lq,all
+2025Q4,27,0.2527472527,note 1y,note_lq_5y,mark_lq,all
+2026Q1,28,0.271483306,note 1y,note_lq_5y,mark_lq,all
+2026Q2,30,0.05806451613,note 1y,note_lq_5y,mark_lq,all
+2026Q3,26,0.12,note 1y,note_lq_5y,mark_lq,all
+2022Q3,11,-0.3181818182,note 1y,breach_1y,mark_lq,listed
+2022Q4,12,-0.6293706294,note 1y,breach_1y,mark_lq,listed
+2023Q1,16,-0.2323529412,note 1y,breach_1y,mark_lq,listed
+2023Q2,17,0.2279411765,note 1y,breach_1y,mark_lq,listed
+2023Q3,18,0.391124871,note 1y,breach_1y,mark_lq,listed
+2023Q4,17,0.3088235294,note 1y,breach_1y,mark_lq,listed
+2024Q1,18,0.2301341589,note 1y,breach_1y,mark_lq,listed
+2024Q2,18,0.1620227038,note 1y,breach_1y,mark_lq,listed
+2024Q3,19,0.04035087719,note 1y,breach_1y,mark_lq,listed
+2024Q4,19,0.4122807018,note 1y,breach_1y,mark_lq,listed
+2025Q1,19,0.2035087719,note 1y,breach_1y,mark_lq,listed
+2025Q2,19,0.2070175439,note 1y,breach_1y,mark_lq,listed
+2025Q3,19,0.2684210526,note 1y,breach_1y,mark_lq,listed
+2025Q4,19,0.2230175825,note 1y,breach_1y,mark_lq,listed
+2026Q1,20,0.5373623166,note 1y,breach_1y,mark_lq,listed
+2026Q2,22,0.5275496756,note 1y,breach_1y,mark_lq,listed
+2026Q3,21,0.2954311469,note 1y,breach_1y,mark_lq,listed
+2021Q4,8,-0.04761904762,book mark,note_lq_5y,breach_1y,listed
+2022Q1,12,0.3916083916,book mark,note_lq_5y,breach_1y,listed
+2022Q2,11,-0.01818181818,book mark,note_lq_5y,breach_1y,listed
+2022Q3,10,-0.1515151515,book mark,note_lq_5y,breach_1y,listed
+2022Q4,12,-0.2447552448,book mark,note_lq_5y,breach_1y,listed
+2023Q1,11,-0.009090909091,book mark,note_lq_5y,breach_1y,listed
+2023Q2,12,-0.1188811189,book mark,note_lq_5y,breach_1y,listed
+2023Q3,18,0.3622291022,book mark,note_lq_5y,breach_1y,listed
+2023Q4,16,-0.1647058824,book mark,note_lq_5y,breach_1y,listed
+2024Q1,19,0.3368421053,book mark,note_lq_5y,breach_1y,listed
+2024Q2,17,0.3161764706,book mark,note_lq_5y,breach_1y,listed
+2024Q3,19,0.1052631579,book mark,note_lq_5y,breach_1y,listed
+2024Q4,20,0.1458646617,book mark,note_lq_5y,breach_1y,listed
+2025Q1,20,0.222556391,book mark,note_lq_5y,breach_1y,listed
+2025Q2,20,0.3939849624,book mark,note_lq_5y,breach_1y,listed
+2025Q3,22,0.3212874082,book mark,note_lq_5y,breach_1y,listed
+2025Q4,21,0.2456039088,book mark,note_lq_5y,breach_1y,listed
+2026Q1,22,0.553420365,book mark,note_lq_5y,breach_1y,listed
+2026Q2,23,0.5052021435,book mark,note_lq_5y,breach_1y,listed
+2026Q3,22,0.1279733329,book mark,note_lq_5y,breach_1y,listed
+2023Q1,9,0,book mark,note_lq_5y,mark_lq,listed
+2023Q2,11,0.1909090909,book mark,note_lq_5y,mark_lq,listed
+2023Q3,18,0.3746130031,book mark,note_lq_5y,mark_lq,listed
+2023Q4,17,-0.0318627451,book mark,note_lq_5y,mark_lq,listed
+2024Q1,19,-0.02807017544,book mark,note_lq_5y,mark_lq,listed
+2024Q2,17,0.2867647059,book mark,note_lq_5y,mark_lq,listed
+2024Q3,18,-0.1393188854,book mark,note_lq_5y,mark_lq,listed
+2024Q4,19,-0.06315789474,book mark,note_lq_5y,mark_lq,listed
+2025Q1,19,0.2473684211,book mark,note_lq_5y,mark_lq,listed
+2025Q2,19,0.3578947368,book mark,note_lq_5y,mark_lq,listed
+2025Q3,21,0.2155844156,book mark,note_lq_5y,mark_lq,listed
+2025Q4,20,0.4195488722,book mark,note_lq_5y,mark_lq,listed
+2026Q1,21,0.3402597403,book mark,note_lq_5y,mark_lq,listed
+2026Q2,22,0.3077357425,book mark,note_lq_5y,mark_lq,listed
+2026Q3,21,0.2350649351,book mark,note_lq_5y,mark_lq,listed
+2022Q4,8,0.3095238095,book mark,note_lq_5y,mark_lq,all
+2023Q1,10,0.1878787879,book mark,note_lq_5y,mark_lq,all
+2023Q2,12,0.2657342657,book mark,note_lq_5y,mark_lq,all
+2023Q3,21,0.3896103896,book mark,note_lq_5y,mark_lq,all
+2023Q4,21,0.04675324675,book mark,note_lq_5y,mark_lq,all
+2024Q1,24,0.00347826087,book mark,note_lq_5y,mark_lq,all
+2024Q2,23,0.3883399209,book mark,note_lq_5y,mark_lq,all
+2024Q3,26,0.251965812,book mark,note_lq_5y,mark_lq,all
+2024Q4,27,0.06227106227,book mark,note_lq_5y,mark_lq,all
+2025Q1,27,0.3174603175,book mark,note_lq_5y,mark_lq,all
+2025Q2,27,0.4432234432,book mark,note_lq_5y,mark_lq,all
+2025Q3,30,0.3236929922,book mark,note_lq_5y,mark_lq,all
+2025Q4,29,0.4911330049,book mark,note_lq_5y,mark_lq,all
+2026Q1,30,0.2978865406,book mark,note_lq_5y,mark_lq,all
+2026Q2,31,0.1669354839,book mark,note_lq_5y,mark_lq,all
+2026Q3,27,0.2155067155,book mark,note_lq_5y,mark_lq,all
+2022Q3,11,-0.1727272727,book mark,breach_1y,mark_lq,listed
+2022Q4,12,-0.2237762238,book mark,breach_1y,mark_lq,listed
+2023Q1,18,0.01547987616,book mark,breach_1y,mark_lq,listed
+2023Q2,19,0.2947368421,book mark,breach_1y,mark_lq,listed
+2023Q3,21,0.3519480519,book mark,breach_1y,mark_lq,listed
+2023Q4,20,0.4631578947,book mark,breach_1y,mark_lq,listed
+2024Q1,21,0.5168831169,book mark,breach_1y,mark_lq,listed
+2024Q2,21,0.1584415584,book mark,breach_1y,mark_lq,listed
+2024Q3,22,0.1191417278,book mark,breach_1y,mark_lq,listed
+2024Q4,22,0.2422360248,book mark,breach_1y,mark_lq,listed
+2025Q1,22,0.08865047995,book mark,breach_1y,mark_lq,listed
+2025Q2,23,0.4160079051,book mark,breach_1y,mark_lq,listed
+2025Q3,23,0.5691699605,book mark,breach_1y,mark_lq,listed
+2025Q4,23,0.4885859632,book mark,breach_1y,mark_lq,listed
+2026Q1,23,0.5116409944,book mark,breach_1y,mark_lq,listed
+2026Q2,23,0.5362528864,book mark,breach_1y,mark_lq,listed
+2026Q3,22,0.5968296115,book mark,breach_1y,mark_lq,listed
+2022Q1,11,0.5272727273,institutional notes,note_lq_5y,breach_1y,listed
+2022Q2,10,-0.2,institutional notes,note_lq_5y,breach_1y,listed
+2022Q3,9,0.08333333333,institutional notes,note_lq_5y,breach_1y,listed
+2022Q4,11,-0.1545454545,institutional notes,note_lq_5y,breach_1y,listed
+2023Q1,10,-0.07878787879,institutional notes,note_lq_5y,breach_1y,listed
+2023Q2,11,-0.2,institutional notes,note_lq_5y,breach_1y,listed
+2023Q3,11,0.1,institutional notes,note_lq_5y,breach_1y,listed
+2023Q4,11,-0.4090909091,institutional notes,note_lq_5y,breach_1y,listed
+2024Q1,12,0.4335664336,institutional notes,note_lq_5y,breach_1y,listed
+2024Q2,8,0.1666666667,institutional notes,note_lq_5y,breach_1y,listed
+2024Q3,10,-0.1272727273,institutional notes,note_lq_5y,breach_1y,listed
+2024Q4,11,0.1181818182,institutional notes,note_lq_5y,breach_1y,listed
+2025Q1,11,0.1,institutional notes,note_lq_5y,breach_1y,listed
+2025Q2,10,-0.04242424242,institutional notes,note_lq_5y,breach_1y,listed
+2025Q3,10,0.6727272727,institutional notes,note_lq_5y,breach_1y,listed
+2025Q4,9,0.2677847708,institutional notes,note_lq_5y,breach_1y,listed
+2026Q1,9,0.65,institutional notes,note_lq_5y,breach_1y,listed
+2026Q2,9,0.9666666667,institutional notes,note_lq_5y,breach_1y,listed
+2026Q3,9,0.6833333333,institutional notes,note_lq_5y,breach_1y,listed
+2023Q1,8,-0.2380952381,institutional notes,note_lq_5y,mark_lq,listed
+2023Q2,10,-0.2848484848,institutional notes,note_lq_5y,mark_lq,listed
+2023Q3,10,0.503030303,institutional notes,note_lq_5y,mark_lq,listed
+2023Q4,10,-0.1636363636,institutional notes,note_lq_5y,mark_lq,listed
+2024Q1,10,-0.2363636364,institutional notes,note_lq_5y,mark_lq,listed
+2024Q2,9,0.2333333333,institutional notes,note_lq_5y,mark_lq,listed
+2024Q3,9,-0.3166666667,institutional notes,note_lq_5y,mark_lq,listed
+2024Q4,10,-0.0303030303,institutional notes,note_lq_5y,mark_lq,listed
+2025Q1,11,0.08181818182,institutional notes,note_lq_5y,mark_lq,listed
+2025Q2,10,-0.05454545455,institutional notes,note_lq_5y,mark_lq,listed
+2025Q3,10,0.06666666667,institutional notes,note_lq_5y,mark_lq,listed
+2025Q4,9,0.45,institutional notes,note_lq_5y,mark_lq,listed
+2026Q1,9,0.2333333333,institutional notes,note_lq_5y,mark_lq,listed
+2026Q2,9,0.4,institutional notes,note_lq_5y,mark_lq,listed
+2026Q3,9,-0.25,institutional notes,note_lq_5y,mark_lq,listed
+2023Q1,8,-0.2380952381,institutional notes,note_lq_5y,mark_lq,all
+2023Q2,10,-0.2848484848,institutional notes,note_lq_5y,mark_lq,all
+2023Q3,10,0.503030303,institutional notes,note_lq_5y,mark_lq,all
+2023Q4,10,-0.1636363636,institutional notes,note_lq_5y,mark_lq,all
+2024Q1,10,-0.2363636364,institutional notes,note_lq_5y,mark_lq,all
+2024Q2,9,0.2333333333,institutional notes,note_lq_5y,mark_lq,all
+2024Q3,9,-0.3166666667,institutional notes,note_lq_5y,mark_lq,all
+2024Q4,10,-0.0303030303,institutional notes,note_lq_5y,mark_lq,all
+2025Q1,11,0.08181818182,institutional notes,note_lq_5y,mark_lq,all
+2025Q2,10,-0.05454545455,institutional notes,note_lq_5y,mark_lq,all
+2025Q3,10,0.06666666667,institutional notes,note_lq_5y,mark_lq,all
+2025Q4,9,0.45,institutional notes,note_lq_5y,mark_lq,all
+2026Q1,9,0.2333333333,institutional notes,note_lq_5y,mark_lq,all
+2026Q2,9,0.4,institutional notes,note_lq_5y,mark_lq,all
+2026Q3,9,-0.25,institutional notes,note_lq_5y,mark_lq,all
+2022Q3,11,-0.3181818182,institutional notes,breach_1y,mark_lq,listed
+2022Q4,12,-0.6293706294,institutional notes,breach_1y,mark_lq,listed
+2023Q1,16,-0.2323529412,institutional notes,breach_1y,mark_lq,listed
+2023Q2,17,0.2279411765,institutional notes,breach_1y,mark_lq,listed
+2023Q3,18,0.391124871,institutional notes,breach_1y,mark_lq,listed
+2023Q4,17,0.3088235294,institutional notes,breach_1y,mark_lq,listed
+2024Q1,18,0.2301341589,institutional notes,breach_1y,mark_lq,listed
+2024Q2,18,0.1620227038,institutional notes,breach_1y,mark_lq,listed
+2024Q3,19,0.04035087719,institutional notes,breach_1y,mark_lq,listed
+2024Q4,19,0.4122807018,institutional notes,breach_1y,mark_lq,listed
+2025Q1,19,0.2035087719,institutional notes,breach_1y,mark_lq,listed
+2025Q2,19,0.2070175439,institutional notes,breach_1y,mark_lq,listed
+2025Q3,19,0.2684210526,institutional notes,breach_1y,mark_lq,listed
+2025Q4,19,0.2230175825,institutional notes,breach_1y,mark_lq,listed
+2026Q1,20,0.5373623166,institutional notes,breach_1y,mark_lq,listed
+2026Q2,22,0.5275496756,institutional notes,breach_1y,mark_lq,listed
+2026Q3,21,0.2954311469,institutional notes,breach_1y,mark_lq,listed
+2022Q1,11,0.5272727273,PSEC dropped,note_lq_5y,breach_1y,listed
+2022Q2,10,-0.2,PSEC dropped,note_lq_5y,breach_1y,listed
+2022Q3,9,0.08333333333,PSEC dropped,note_lq_5y,breach_1y,listed
+2022Q4,11,-0.1545454545,PSEC dropped,note_lq_5y,breach_1y,listed
+2023Q1,10,-0.07878787879,PSEC dropped,note_lq_5y,breach_1y,listed
+2023Q2,11,-0.2,PSEC dropped,note_lq_5y,breach_1y,listed
+2023Q3,17,0.3137254902,PSEC dropped,note_lq_5y,breach_1y,listed
+2023Q4,15,-0.2178571429,PSEC dropped,note_lq_5y,breach_1y,listed
+2024Q1,18,0.3622291022,PSEC dropped,note_lq_5y,breach_1y,listed
+2024Q2,16,0.2911764706,PSEC dropped,note_lq_5y,breach_1y,listed
+2024Q3,18,0.08565531476,PSEC dropped,note_lq_5y,breach_1y,listed
+2024Q4,19,0.05964912281,PSEC dropped,note_lq_5y,breach_1y,listed
+2025Q1,19,0.2070175439,PSEC dropped,note_lq_5y,breach_1y,listed
+2025Q2,19,0.3105263158,PSEC dropped,note_lq_5y,breach_1y,listed
+2025Q3,21,0.2883116883,PSEC dropped,note_lq_5y,breach_1y,listed
+2025Q4,20,0.2415111535,PSEC dropped,note_lq_5y,breach_1y,listed
+2026Q1,21,0.5591682231,PSEC dropped,note_lq_5y,breach_1y,listed
+2026Q2,22,0.4762193492,PSEC dropped,note_lq_5y,breach_1y,listed
+2026Q3,21,0.01170352095,PSEC dropped,note_lq_5y,breach_1y,listed
+2023Q1,8,-0.2380952381,PSEC dropped,note_lq_5y,mark_lq,listed
+2023Q2,10,-0.2848484848,PSEC dropped,note_lq_5y,mark_lq,listed
+2023Q3,16,0.3529411765,PSEC dropped,note_lq_5y,mark_lq,listed
+2023Q4,16,-0.2,PSEC dropped,note_lq_5y,mark_lq,listed
+2024Q1,17,-0.3161764706,PSEC dropped,note_lq_5y,mark_lq,listed
+2024Q2,16,0.09117647059,PSEC dropped,note_lq_5y,mark_lq,listed
+2024Q3,16,-0.1764705882,PSEC dropped,note_lq_5y,mark_lq,listed
+2024Q4,17,-0.3259803922,PSEC dropped,note_lq_5y,mark_lq,listed
+2025Q1,18,0.02992776058,PSEC dropped,note_lq_5y,mark_lq,listed
+2025Q2,17,-0.0318627451,PSEC dropped,note_lq_5y,mark_lq,listed
+2025Q3,18,-0.128998968,PSEC dropped,note_lq_5y,mark_lq,listed
+2025Q4,17,0.4387254902,PSEC dropped,note_lq_5y,mark_lq,listed
+2026Q1,18,0.310629515,PSEC dropped,note_lq_5y,mark_lq,listed
+2026Q2,20,0.4285714286,PSEC dropped,note_lq_5y,mark_lq,listed
+2026Q3,19,0.06842105263,PSEC dropped,note_lq_5y,mark_lq,listed
+2023Q1,9,-0.01666666667,PSEC dropped,note_lq_5y,mark_lq,all
+2023Q2,11,-0.09090909091,PSEC dropped,note_lq_5y,mark_lq,all
+2023Q3,19,0.3684210526,PSEC dropped,note_lq_5y,mark_lq,all
+2023Q4,20,-0.1428571429,PSEC dropped,note_lq_5y,mark_lq,all
+2024Q1,22,-0.3020892151,PSEC dropped,note_lq_5y,mark_lq,all
+2024Q2,22,0.1225296443,PSEC dropped,note_lq_5y,mark_lq,all
+2024Q3,24,0.09913043478,PSEC dropped,note_lq_5y,mark_lq,all
+2024Q4,25,-0.1076923077,PSEC dropped,note_lq_5y,mark_lq,all
+2025Q1,26,0.08991452991,PSEC dropped,note_lq_5y,mark_lq,all
+2025Q2,25,0.24,PSEC dropped,note_lq_5y,mark_lq,all
+2025Q3,27,0.03724053724,PSEC dropped,note_lq_5y,mark_lq,all
+2025Q4,26,0.4256410256,PSEC dropped,note_lq_5y,mark_lq,all
+2026Q1,27,0.1996336996,PSEC dropped,note_lq_5y,mark_lq,all
+2026Q2,29,0.2315270936,PSEC dropped,note_lq_5y,mark_lq,all
+2026Q3,25,0.02076923077,PSEC dropped,note_lq_5y,mark_lq,all
+2022Q3,10,-0.3696969697,PSEC dropped,breach_1y,mark_lq,listed
+2022Q4,11,-0.5363636364,PSEC dropped,breach_1y,mark_lq,listed
+2023Q1,15,-0.25,PSEC dropped,breach_1y,mark_lq,listed
+2023Q2,16,0.2264705882,PSEC dropped,breach_1y,mark_lq,listed
+2023Q3,17,0.3921568627,PSEC dropped,breach_1y,mark_lq,listed
+2023Q4,16,0.2941176471,PSEC dropped,breach_1y,mark_lq,listed
+2024Q1,17,0.1887254902,PSEC dropped,breach_1y,mark_lq,listed
+2024Q2,17,0.1495098039,PSEC dropped,breach_1y,mark_lq,listed
+2024Q3,18,-0.009287925697,PSEC dropped,breach_1y,mark_lq,listed
+2024Q4,18,0.3539731682,PSEC dropped,breach_1y,mark_lq,listed
+2025Q1,18,0.1929824561,PSEC dropped,breach_1y,mark_lq,listed
+2025Q2,18,0.1455108359,PSEC dropped,breach_1y,mark_lq,listed
+2025Q3,18,0.1950464396,PSEC dropped,breach_1y,mark_lq,listed
+2025Q4,18,0.2012622457,PSEC dropped,breach_1y,mark_lq,listed
+2026Q1,19,0.5797413082,PSEC dropped,breach_1y,mark_lq,listed
+2026Q2,21,0.507200376,PSEC dropped,breach_1y,mark_lq,listed
+2026Q3,20,0.2196242052,PSEC dropped,breach_1y,mark_lq,listed
+2023Q4,16,-0.1647058824,from 2023Q4,note_lq_5y,breach_1y,listed
+2024Q1,19,0.3368421053,from 2023Q4,note_lq_5y,breach_1y,listed
+2024Q2,17,0.3161764706,from 2023Q4,note_lq_5y,breach_1y,listed
+2024Q3,19,0.1052631579,from 2023Q4,note_lq_5y,breach_1y,listed
+2024Q4,20,0.1458646617,from 2023Q4,note_lq_5y,breach_1y,listed
+2025Q1,20,0.222556391,from 2023Q4,note_lq_5y,breach_1y,listed
+2025Q2,20,0.3939849624,from 2023Q4,note_lq_5y,breach_1y,listed
+2025Q3,22,0.3212874082,from 2023Q4,note_lq_5y,breach_1y,listed
+2025Q4,21,0.2456039088,from 2023Q4,note_lq_5y,breach_1y,listed
+2026Q1,22,0.553420365,from 2023Q4,note_lq_5y,breach_1y,listed
+2026Q2,23,0.5052021435,from 2023Q4,note_lq_5y,breach_1y,listed
+2026Q3,22,0.1279733329,from 2023Q4,note_lq_5y,breach_1y,listed
+2023Q4,17,-0.1666666667,from 2023Q4,note_lq_5y,mark_lq,listed
+2024Q1,18,-0.3333333333,from 2023Q4,note_lq_5y,mark_lq,listed
+2024Q2,17,0.1446078431,from 2023Q4,note_lq_5y,mark_lq,listed
+2024Q3,17,-0.1960784314,from 2023Q4,note_lq_5y,mark_lq,listed
+2024Q4,18,-0.2363261094,from 2023Q4,note_lq_5y,mark_lq,listed
+2025Q1,19,0.1087719298,from 2023Q4,note_lq_5y,mark_lq,listed
+2025Q2,18,0.02786377709,from 2023Q4,note_lq_5y,mark_lq,listed
+2025Q3,19,0.00701754386,from 2023Q4,note_lq_5y,mark_lq,listed
+2025Q4,18,0.4881320949,from 2023Q4,note_lq_5y,mark_lq,listed
+2026Q1,19,0.3947368421,from 2023Q4,note_lq_5y,mark_lq,listed
+2026Q2,21,0.5064935065,from 2023Q4,note_lq_5y,mark_lq,listed
+2026Q3,20,0.1834586466,from 2023Q4,note_lq_5y,mark_lq,listed
+2023Q4,21,-0.0987012987,from 2023Q4,note_lq_5y,mark_lq,all
+2024Q1,23,-0.3152173913,from 2023Q4,note_lq_5y,mark_lq,all
+2024Q2,23,0.1798418972,from 2023Q4,note_lq_5y,mark_lq,all
+2024Q3,25,0.1130769231,from 2023Q4,note_lq_5y,mark_lq,all
+2024Q4,26,-0.05367521368,from 2023Q4,note_lq_5y,mark_lq,all
+2025Q1,27,0.1544566545,from 2023Q4,note_lq_5y,mark_lq,all
+2025Q2,26,0.2786324786,from 2023Q4,note_lq_5y,mark_lq,all
+2025Q3,28,0.1253420909,from 2023Q4,note_lq_5y,mark_lq,all
+2025Q4,27,0.474969475,from 2023Q4,note_lq_5y,mark_lq,all
+2026Q1,28,0.275862069,from 2023Q4,note_lq_5y,mark_lq,all
+2026Q2,30,0.3058954394,from 2023Q4,note_lq_5y,mark_lq,all
+2026Q3,26,0.1172649573,from 2023Q4,note_lq_5y,mark_lq,all
+2023Q4,17,0.3088235294,from 2023Q4,breach_1y,mark_lq,listed
+2024Q1,18,0.2301341589,from 2023Q4,breach_1y,mark_lq,listed
+2024Q2,18,0.1620227038,from 2023Q4,breach_1y,mark_lq,listed
+2024Q3,19,0.04035087719,from 2023Q4,breach_1y,mark_lq,listed
+2024Q4,19,0.4122807018,from 2023Q4,breach_1y,mark_lq,listed
+2025Q1,19,0.2035087719,from 2023Q4,breach_1y,mark_lq,listed
+2025Q2,19,0.2070175439,from 2023Q4,breach_1y,mark_lq,listed
+2025Q3,19,0.2684210526,from 2023Q4,breach_1y,mark_lq,listed
+2025Q4,19,0.2230175825,from 2023Q4,breach_1y,mark_lq,listed
+2026Q1,20,0.5373623166,from 2023Q4,breach_1y,mark_lq,listed
+2026Q2,22,0.5275496756,from 2023Q4,breach_1y,mark_lq,listed
+2026Q3,21,0.2954311469,from 2023Q4,breach_1y,mark_lq,listed
+2022Q1,9,0.4333333333,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2022Q2,8,-0.07142857143,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2022Q3,12,-0.2307692308,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2022Q4,12,-0.6083916084,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2023Q1,12,-0.1188811189,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2023Q2,11,-0.6727272727,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2023Q3,12,-0.4335664336,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2023Q4,16,-0.01470588235,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2024Q1,18,0.07120743034,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2024Q2,16,0.4352941176,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2024Q3,16,0.3647058824,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2024Q4,20,0.3488721805,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2025Q1,20,0.5112781955,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2025Q2,22,0.2320722756,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2025Q3,20,0.5443609023,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2025Q4,22,0.1530208922,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2026Q1,21,0.6260619532,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2026Q2,22,0.5481335673,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2026Q3,21,0.4317298839,dated at quarter end (first rule),note_lq_5y,breach_1y,listed
+2023Q1,10,0.2727272727,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2023Q2,10,-0.3575757576,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2023Q3,11,0,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2023Q4,17,-0.2696078431,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2024Q1,18,-0.137254902,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2024Q2,16,-0.05,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2024Q3,17,-0.02450980392,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2024Q4,19,-0.4210526316,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2025Q1,19,0.08421052632,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2025Q2,19,-0.2140350877,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2025Q3,19,0.1947368421,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2025Q4,19,0.3894736842,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2026Q1,19,0.4964912281,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2026Q2,20,0.4180451128,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2026Q3,20,0.1052631579,dated at quarter end (first rule),note_lq_5y,mark_lq,listed
+2023Q1,11,0.3818181818,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2023Q2,11,-0.2363636364,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2023Q3,12,0.1328671329,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2023Q4,20,-0.245112782,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2024Q1,23,-0.1719367589,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2024Q2,22,-0.05364201016,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2024Q3,25,0.1938461538,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2024Q4,27,-0.2631257631,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2025Q1,27,0.2026862027,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2025Q2,27,0.2222222222,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2025Q3,28,0.3880678708,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2025Q4,28,0.4132457581,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2026Q1,28,0.3409961686,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2026Q2,29,0.2566502463,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2026Q3,27,0.03296703297,dated at quarter end (first rule),note_lq_5y,mark_lq,all
+2022Q3,11,-0.3181818182,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2022Q4,12,-0.1888111888,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2023Q1,16,-0.1617647059,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2023Q2,17,0.3946078431,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2023Q3,18,0.3890608875,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2023Q4,17,0.362745098,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2024Q1,18,0.1351909185,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2024Q2,18,-0.01341589267,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2024Q3,16,-0.05294117647,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2024Q4,19,0.1333333333,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2025Q1,19,0.2052631579,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2025Q2,19,0.2912280702,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2025Q3,17,0.3700980392,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2025Q4,19,0.2947368421,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2026Q1,20,0.6045326062,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2026Q2,22,0.5127850992,dated at quarter end (first rule),breach_1y,mark_lq,listed
+2026Q3,20,0.1984919793,dated at quarter end (first rule),breach_1y,mark_lq,listed

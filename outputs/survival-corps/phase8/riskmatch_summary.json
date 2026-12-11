@@ -1,0 +1,28 @@
+{
+  "rule_by_scoring": {
+    "stock-market model": {
+      "buckets_in": [
+        0.0,
+        0.02,
+        0.04
+      ],
+      "buckets": 3,
+      "below_0": 1,
+      "majority": false,
+      "below_0_if_inf_dropped": 2
+    },
+    "S&P rates by rating": {
+      "buckets_in": [
+        0.0,
+        0.02,
+        0.04
+      ],
+      "buckets": 3,
+      "below_0": 0,
+      "majority": false,
+      "below_0_if_inf_dropped": 1
+    }
+  },
+  "rule_met": false,
+  "headline": "the loan-bond gap can't be told apart from zero once risk is matched"
+}

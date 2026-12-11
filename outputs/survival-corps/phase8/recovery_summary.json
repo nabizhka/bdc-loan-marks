@@ -1,0 +1,114 @@
+{
+  "assumed_resolve_max_gap": 1.547840966509284e-08,
+  "flags": 458,
+  "recovery_used": {
+    "first lien": {
+      "mean": 0.7034140597206101,
+      "lo": 0.6790547168082484,
+      "hi": 0.7280753727748622,
+      "measured": 1.0
+    },
+    "unitranche": {
+      "mean": 0.7078104052810115,
+      "lo": 0.6562175554893178,
+      "hi": 0.7591073969762796,
+      "measured": 1.0
+    },
+    "second lien": {
+      "mean": 0.5450344432616859,
+      "lo": 0.4540173965088097,
+      "hi": 0.6373634324914367,
+      "measured": 1.0
+    },
+    "subordinated": {
+      "mean": 0.3,
+      "lo": 0.3,
+      "hi": 0.3,
+      "measured": 0.0
+    },
+    "unsecured": {
+      "mean": 0.3,
+      "lo": 0.3,
+      "hi": 0.3,
+      "measured": 0.0
+    }
+  },
+  "recovery_used_cost": {
+    "first lien": {
+      "mean": 0.7175134473642397,
+      "lo": 0.6927637567252957,
+      "hi": 0.7418360370361774,
+      "measured": 1.0
+    },
+    "unitranche": {
+      "mean": 0.7270093470300405,
+      "lo": 0.6725247167319507,
+      "hi": 0.7776322460721422,
+      "measured": 1.0
+    },
+    "second lien": {
+      "mean": 0.5717437366479811,
+      "lo": 0.4784279259224514,
+      "hi": 0.661082026213637,
+      "measured": 1.0
+    },
+    "subordinated": {
+      "mean": 0.3,
+      "lo": 0.3,
+      "hi": 0.3,
+      "measured": 0.0
+    },
+    "unsecured": {
+      "mean": 0.3,
+      "lo": 0.3,
+      "hi": 0.3,
+      "measured": 0.0
+    }
+  },
+  "ratio_k4": {
+    "assumed (Phase 3)": [
+      7.040422883434433,
+      6.252246452706997,
+      8.157479001636036
+    ],
+    "mark at the flag": [
+      10.537087605974458,
+      9.342957276735378,
+      12.241585283179841
+    ],
+    "mark at the flag, lower bound": [
+      9.33850188524069,
+      8.274129640602366,
+      10.835607760044073
+    ],
+    "mark at the flag, upper bound": [
+      11.983277274917748,
+      10.61492082808976,
+      13.932690823404235
+    ],
+    "fair value over cost at the flag": [
+      11.243764093915,
+      9.95744271659167,
+      13.066484955345445
+    ],
+    "fair value over cost at the flag, lower bound": [
+      9.921600594371535,
+      8.791354740381447,
+      11.510563094423366
+    ],
+    "fair value over cost at the flag, upper bound": [
+      12.808294112963658,
+      11.339680351335058,
+      14.869122178717413
+    ]
+  },
+  "mean_lq_k4": {
+    "assumed (Phase 3)": 0.16736932909925678,
+    "mark at the flag": 0.25049422633711643,
+    "mark at the flag, lower bound": 0.22200069814022771,
+    "mark at the flag, upper bound": 0.2848739502043907,
+    "fair value over cost at the flag": 0.2672937810847612,
+    "fair value over cost at the flag, lower bound": 0.2358624847632302,
+    "fair value over cost at the flag, upper bound": 0.3044867656510639
+  }
+}

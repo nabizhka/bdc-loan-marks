@@ -1,0 +1,56 @@
+{
+  "fund_quarters": 367,
+  "funds": 31,
+  "lambda_p_pooled_k4": 0.02377262444,
+  "median_inputs": {
+    "attach": 0.46465428019378496,
+    "mark_lq": 0.1692602797,
+    "lgd": 0.40703165381355055,
+    "target": 0.023338690554
+  },
+  "sim_check_passes": true,
+  "share_assumed_lgd_below_attach": 0.8310626702997275,
+  "share_marks_lgd_below_attach": 1.0,
+  "implied_corr": [
+    {
+      "intensity": "mark-implied intensity",
+      "structure": "all liabilities as one tranche",
+      "fund_quarters": 367,
+      "share_no_root": 1.0,
+      "share_two_roots": 0.0,
+      "rho_median": NaN,
+      "rho_q25": NaN,
+      "rho_q75": NaN
+    },
+    {
+      "intensity": "mark-implied intensity",
+      "structure": "notes below an assumed 25% secured share of debt",
+      "fund_quarters": 367,
+      "share_no_root": 0.997275204359673,
+      "share_two_roots": 0.0,
+      "rho_median": 0.974414796826017,
+      "rho_q25": 0.974414796826017,
+      "rho_q75": 0.974414796826017
+    },
+    {
+      "intensity": "realized intensity (pooled)",
+      "structure": "all liabilities as one tranche",
+      "fund_quarters": 367,
+      "share_no_root": 1.0,
+      "share_two_roots": 0.0,
+      "rho_median": NaN,
+      "rho_q25": NaN,
+      "rho_q75": NaN
+    },
+    {
+      "intensity": "realized intensity (pooled)",
+      "structure": "notes below an assumed 25% secured share of debt",
+      "fund_quarters": 367,
+      "share_no_root": 1.0,
+      "share_two_roots": 0.0,
+      "rho_median": NaN,
+      "rho_q25": NaN,
+      "rho_q75": NaN
+    }
+  ]
+}

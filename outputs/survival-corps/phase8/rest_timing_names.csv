@@ -1,0 +1,35 @@
+borrower_key,funds,rows,lien,quarters_with_bond,lead_pairs,trace_issuer,plain_match,counts
+abbottlaboratories,BCRED,9,unsecured,9,8,ABBOTT LABORATORIES,True,True
+abbvie,BCRED,9,unsecured,9,8,ABBVIE INC,True,True
+airlease,BCRED,1,second lien,1,0,AIR LEASE CORP,True,False
+amgen,BCRED,9,unsecured,9,8,AMGEN INC,True,True
+apple,"ARCC, ASIF, BCRED, GSCR",19,first lien,19,13,APPLE INC,True,True
+avnet,BCRED,1,second lien,0,0,AVNET INC,False,False
+bectondickinson,BCRED,6,unsecured,6,5,BECTON DICKINSON; BECTON DICKINSON & CO,True,True
+biogen,BCRED,9,unsecured,9,8,BIOGEN INC,True,True
+bostonscientific,BCRED,9,unsecured,9,8,BOSTON SCIENTIFIC CORP,True,True
+bristolmyerssquibb,BCRED,9,unsecured,9,8,BRISTOL-MYERS SQUIBB CO,True,True
+buckeyepartners,"ADS, BCRED, GSCR",20,first lien,18,16,BUCKEYE PARTNERS; BUCKEYE PARTNERS LP,True,True
+campbellsoup,BCRED,1,second lien,1,0,CAMPBELL SOUP CO,True,False
+conagrabrands,BCRED,1,second lien,1,0,CONAGRA BRANDS INC,True,False
+dishdbs,HLEND,2,first lien,2,1,DISH DBS CORP,True,True
+drhorton,BCRED,1,second lien,1,0,D.R. HORTON INC,True,False
+elililly,BCRED,9,unsecured,9,8,ELI LILLY & CO,True,True
+freeportmcmoran,BCRED,1,second lien,1,0,FREEPORT-MCMORAN INC,True,False
+gileadsciences,BCRED,9,unsecured,9,8,GILEAD SCIENCES INC,True,True
+hca,BCRED,1,second lien,1,0,HCA INC,True,False
+hess,BCRED,1,second lien,1,0,HESS CORP,True,False
+johnsonjohnson,BCRED,9,unsecured,9,8,JOHNSON & JOHNSON,True,True
+lennar,"BCRED, FSK, KFIT",9,second lien,9,6,LENNAR CORP,True,True
+menswearhouse,"ADS, MFIC",17,first lien,0,0,MENS WEARHOUSE INC,False,False
+merck,BCRED,9,unsecured,9,8,MERCK & CO INC,True,True
+motorolasolutions,BCRED,1,second lien,1,0,MOTOROLA SOLUTIONS INC,True,False
+novartiscapital,BCRED,9,unsecured,9,8,NOVARTIS CAPITAL CORP,True,True
+oneok,BCRED,1,second lien,1,0,ONEOK INC; ONEOK LLC,True,False
+oracle,BCRED,1,second lien,1,0,ORACLE CORP,True,False
+pfizer,BCRED,9,unsecured,9,8,PFIZER INC,True,True
+rydersystem,BCRED,1,second lien,1,0,RYDER SYSTEM INC,True,False
+steeldynamics,BCRED,1,second lien,1,0,STEEL DYNAMICS INC,True,False
+tenethealthcare,HLEND,13,first lien,13,11,TENET HEALTHCARE CORP,True,True
+thermofisherscientific,BCRED,9,unsecured,9,8,THERMO FISHER SCIENTIFIC,True,True
+yumbrands,BCRED,1,second lien,1,0,YUM! BRANDS INC,True,False

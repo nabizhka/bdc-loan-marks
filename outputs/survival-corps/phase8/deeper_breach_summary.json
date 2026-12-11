@@ -1,0 +1,167 @@
+{
+  "never_below_2": [
+    "GSCR",
+    "KBDC",
+    "KFIT",
+    "NHPIF",
+    "OSCF",
+    "PSEC"
+  ],
+  "sim_passes": true,
+  "rows": [
+    {
+      "outcome": "writedown_pts",
+      "spec": "base (Phase 5)",
+      "rows": 302,
+      "coef": 0.1378742047093282,
+      "lo95": -0.1683121697550266,
+      "hi95": 0.444060579173683,
+      "p_boot": 0.35043504350435045,
+      "supported": false
+    },
+    {
+      "outcome": "writedown_pts",
+      "spec": "asset coverage minus 1.5",
+      "rows": 302,
+      "coef": -0.02318788550801499,
+      "lo95": -0.02803126124323211,
+      "hi95": -0.01834450977279787,
+      "p_boot": 0.0,
+      "supported": true
+    },
+    {
+      "outcome": "writedown_pts",
+      "spec": "naive breach probability",
+      "rows": 302,
+      "coef": 0.1554951385365129,
+      "lo95": -0.1529243557791166,
+      "hi95": 0.4639146328521424,
+      "p_boot": 0.29262926292629265,
+      "supported": false
+    },
+    {
+      "outcome": "writedown_pts",
+      "spec": "modeled implied vol out",
+      "rows": 296,
+      "coef": 0.12464855075014314,
+      "lo95": -0.1882378615788522,
+      "hi95": 0.4375349630791385,
+      "p_boot": 0.4006400640064006,
+      "supported": false
+    },
+    {
+      "outcome": "writedown_pts",
+      "spec": "funds never below 2.0 coverage out",
+      "rows": 281,
+      "coef": 0.0604582060748934,
+      "lo95": -0.23572586723487937,
+      "hi95": 0.35664227938466614,
+      "p_boot": 0.664966496649665,
+      "supported": false
+    },
+    {
+      "outcome": "writedown_pts",
+      "spec": "diagnostic: asset coverage minus 1.5, largest-coverage row out",
+      "rows": 301,
+      "coef": 0.09960450447509991,
+      "lo95": -0.9187818718157337,
+      "hi95": 1.1179908807659336,
+      "p_boot": 0.5028502850285028,
+      "supported": false
+    },
+    {
+      "outcome": "new_na_rate",
+      "spec": "base (Phase 5)",
+      "rows": 302,
+      "coef": 0.003923436703223961,
+      "lo95": -0.007312866210730934,
+      "hi95": 0.015159739617178855,
+      "p_boot": 0.43824382438243825,
+      "supported": false
+    },
+    {
+      "outcome": "new_na_rate",
+      "spec": "asset coverage minus 1.5",
+      "rows": 302,
+      "coef": -0.0001340631663686755,
+      "lo95": -0.0003928843346800502,
+      "hi95": 0.00012475800194269922,
+      "p_boot": 0.30803080308030806,
+      "supported": false
+    },
+    {
+      "outcome": "new_na_rate",
+      "spec": "naive breach probability",
+      "rows": 302,
+      "coef": 0.00438039480650213,
+      "lo95": -0.009674174380604255,
+      "hi95": 0.018434963993608514,
+      "p_boot": 0.48304830483048306,
+      "supported": false
+    },
+    {
+      "outcome": "new_na_rate",
+      "spec": "modeled implied vol out",
+      "rows": 296,
+      "coef": 0.0038546444691491756,
+      "lo95": -0.007059409608118676,
+      "hi95": 0.014768698546417026,
+      "p_boot": 0.43404340434043404,
+      "supported": false
+    },
+    {
+      "outcome": "new_na_rate",
+      "spec": "funds never below 2.0 coverage out",
+      "rows": 281,
+      "coef": 0.0009929962314449462,
+      "lo95": -0.006673742251365249,
+      "hi95": 0.008659734714255142,
+      "p_boot": 0.7768776877687769,
+      "supported": false
+    },
+    {
+      "outcome": "new_na_rate",
+      "spec": "diagnostic: asset coverage minus 1.5, largest-coverage row out",
+      "rows": 301,
+      "coef": -0.0005801713735345819,
+      "lo95": -0.001540423134158752,
+      "hi95": 0.0003800803870895881,
+      "p_boot": 0.2373237323732373,
+      "supported": false
+    }
+  ],
+  "sim": [
+    {
+      "outcome": "writedown_pts",
+      "planted": 0.0,
+      "datasets": 1000,
+      "boot_reps": 999,
+      "miss_rate": 0.04500000000000004,
+      "passes": true
+    },
+    {
+      "outcome": "writedown_pts",
+      "planted": 0.4056116354,
+      "datasets": 1000,
+      "boot_reps": 999,
+      "miss_rate": 0.04500000000000004,
+      "passes": true
+    },
+    {
+      "outcome": "new_na_rate",
+      "planted": 0.0,
+      "datasets": 1000,
+      "boot_reps": 999,
+      "miss_rate": 0.04200000000000004,
+      "passes": true
+    },
+    {
+      "outcome": "new_na_rate",
+      "planted": 0.01245766164,
+      "datasets": 1000,
+      "boot_reps": 999,
+      "miss_rate": 0.06299999999999994,
+      "passes": true
+    }
+  ]
+}

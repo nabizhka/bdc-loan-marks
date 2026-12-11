@@ -1,0 +1,13 @@
+{
+  "rule": "supported if the k = 1 Firth slope on D has its 95% borrower-resample interval above 0; a description only if the simulation gate failed",
+  "gate_passed": true,
+  "method": "firth logit, percentile interval over borrower resamples",
+  "beta": 0.01688372253777317,
+  "ci_lo": -0.028352019183409637,
+  "ci_hi": 0.07130838030523284,
+  "p": 0.3303303303303303,
+  "odds_ratio_per_sd": 1.0479365983580387,
+  "rows": 10251,
+  "events": 86,
+  "supported": false
+}

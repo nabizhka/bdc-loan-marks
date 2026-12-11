@@ -1,0 +1,11 @@
+step,rows
+bond-weeks in sample,1658324
+2014 to 2025,1655428
+linked to a CRSP firm that week,1584524
+"semiannual, coupon above 0",1584250
+senior unsecured,1584250
+"0.5 to 30 years left, clean price 20 to 150",1487404
+"screening spread -100 to 3,000bp",1464655
+bonds on the issuer's last week of the month,335069
+issuer-months,29722
+issuer-months with lambda-P (covariates at t),24809

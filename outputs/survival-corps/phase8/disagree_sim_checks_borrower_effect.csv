@@ -1,0 +1,10 @@
+method,check,planted,datasets,rate,passes,failed_fits
+"firth, warp-speed borrower resample","size (slope 0, borrower effect)",0,1000,0.04,True,0
+"firth, warp-speed borrower resample",coverage (planted slope),0.1462811151,1000,0.938,True,0
+"firth, warp-speed borrower resample","smallest detectable slope, per point of D",,1000,0.08067418987,True,0
+"firth, warp-speed borrower resample",smallest detectable odds ratio per SD of D,,1000,1.250588745,True,0
+"firth, warp-speed borrower resample",mean simulated events,,1000,57.569,True,0
+"firth, warp-speed borrower resample",mean slope under the planted slope,0.1462811151,1000,0.1451465371,True,0
+"firth, warp-speed borrower resample",resamples with no event,,1000,0,True,0
+"firth, full bootstrap (cross-check)","size (slope 0, borrower effect)",0,100,0.07,True,0
+"firth, full bootstrap (cross-check)",coverage (planted slope),0.1462811151,100,0.95,True,0

@@ -1,0 +1,5 @@
+check,planted,datasets,rate,passes
+across managers size,0,1000,0.223,False
+across managers coverage,1,1000,0.777,False
+within managers size,0,1000,0.076,True
+within managers coverage,1,1000,0.924,True

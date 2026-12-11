@@ -1,0 +1,27 @@
+outcome,spec,term,coef,se
+writedown_pts,base,breach_1y,0.1378742047,0.1448612984
+writedown_pts,base,p_nav,-0.126545754,0.113151326
+writedown_pts,base,leverage,-0.6408939346,0.2332040261
+writedown_pts,base,div_coverage,0.299389338,0.3290599633
+writedown_pts,base,at_barrier,0.4575922395,0.1219331461
+writedown_pts,base,const,0.6417224428,0.414827381
+writedown_pts,put skew,breach_1y,0.1233186677,0.1497162593
+writedown_pts,put skew,p_nav,-0.1268120905,0.1141622522
+writedown_pts,put skew,leverage,-0.7603687703,0.2473138217
+writedown_pts,put skew,div_coverage,0.3138339714,0.3253053994
+writedown_pts,put skew,put_skew,-0.0006564711113,0.005577132141
+writedown_pts,put skew,at_barrier,0.4676132663,0.1207848736
+writedown_pts,put skew,const,0.6864324047,0.4220132064
+new_na_rate,base,breach_1y,0.003923436703,0.004449164873
+new_na_rate,base,p_nav,-0.0040682466,0.004786677512
+new_na_rate,base,leverage,-0.01009609236,0.01444886318
+new_na_rate,base,div_coverage,0.01225496441,0.009099913871
+new_na_rate,base,at_barrier,-0.005172103063,0.004816780935
+new_na_rate,base,const,0.001985359523,0.0102650275
+new_na_rate,put skew,breach_1y,0.004191307629,0.004594388512
+new_na_rate,put skew,p_nav,-0.004262968126,0.00474104211
+new_na_rate,put skew,leverage,-0.01105674895,0.01827501068
+new_na_rate,put skew,div_coverage,0.01229357123,0.008905231418
+new_na_rate,put skew,put_skew,0.0001661872736,0.0001345440488
+new_na_rate,put skew,at_barrier,-0.005099442303,0.004829956776
+new_na_rate,put skew,const,0.002145994911,0.01167372569

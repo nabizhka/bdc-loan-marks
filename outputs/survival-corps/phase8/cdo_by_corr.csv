@@ -1,0 +1,29 @@
+intensity,structure,rho,fund_quarters,loss_rate_median,loss_rate_q25,loss_rate_q75,share_at_or_above_notes
+mark-implied intensity,all liabilities as one tranche,0,367,0,0,0,0
+mark-implied intensity,all liabilities as one tranche,0.05,367,0,0,0,0
+mark-implied intensity,all liabilities as one tranche,0.1,367,0,0,0,0
+mark-implied intensity,all liabilities as one tranche,0.15,367,0,0,0,0
+mark-implied intensity,all liabilities as one tranche,0.2,367,0,0,0,0
+mark-implied intensity,all liabilities as one tranche,0.3,367,0,0,0,0
+mark-implied intensity,all liabilities as one tranche,0.5,367,0,0,0,0
+mark-implied intensity,notes below an assumed 25% secured share of debt,0,367,0,0,0,0
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.05,367,0,0,0,0
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.1,367,0,0,0,0
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.15,367,0,0,0,0
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.2,367,0,0,0,0
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.3,367,0,0,0,0
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.5,367,0,0,0,0
+realized intensity (pooled),all liabilities as one tranche,0,367,0,0,0,0
+realized intensity (pooled),all liabilities as one tranche,0.05,367,0,0,0,0
+realized intensity (pooled),all liabilities as one tranche,0.1,367,0,0,0,0
+realized intensity (pooled),all liabilities as one tranche,0.15,367,0,0,0,0
+realized intensity (pooled),all liabilities as one tranche,0.2,367,0,0,0,0
+realized intensity (pooled),all liabilities as one tranche,0.3,367,0,0,0,0
+realized intensity (pooled),all liabilities as one tranche,0.5,367,0,0,0,0
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0,367,0,0,0,0
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.05,367,0,0,0,0
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.1,367,0,0,0,0
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.15,367,0,0,0,0
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.2,367,0,0,0,0
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.3,367,0,0,0,0
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.5,367,0,0,0,0

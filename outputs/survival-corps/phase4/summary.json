@@ -1,0 +1,39 @@
+{
+  "tag": "2026-11-25b",
+  "issuer_months": 24809,
+  "issuers": 187,
+  "h3_pooled_base": {
+    "1y": {
+      "mean_lq": 0.015903822445501745,
+      "mean_lp": 0.000881838772049195,
+      "ratio": 18.034841458087445,
+      "ratio_lo95": 13.198440743273235,
+      "ratio_hi95": 23.87205643728263
+    },
+    "3y": {
+      "mean_lq": 0.01183591467464088,
+      "mean_lp": 0.0024066452855115382,
+      "ratio": 4.918013778721498,
+      "ratio_lo95": 3.9440132948314512,
+      "ratio_hi95": 6.063320256236196
+    },
+    "5y": {
+      "mean_lq": 0.020264005880294554,
+      "mean_lp": 0.0030039336180411893,
+      "ratio": 6.745823462473297,
+      "ratio_lo95": 5.5088237353202185,
+      "ratio_hi95": 8.106732136338573
+    }
+  },
+  "h3_supported_by_horizon": {
+    "1y": true,
+    "3y": true,
+    "5y": true
+  },
+  "h2_loan_above_bond_pooled": false,
+  "benchmark_sanity": {
+    "benchmark_issuers_in_crsp": 188,
+    "benchmark_defaults_broad_2014_2025": 1,
+    "expected_defaults_from_model": 0.25801763068050887
+  }
+}

@@ -1,0 +1,29 @@
+event_set,mark_below,exits,k,rows,events,first_non_accrual,first_pik_switch,first_exit
+non-accrual (Phase 3),0.9,any,1,81058,420,420,0,0
+non-accrual (Phase 3),0.9,any,2,69755,396,396,0,0
+non-accrual (Phase 3),0.9,any,3,59651,368,368,0,0
+non-accrual (Phase 3),0.9,any,4,50496,337,337,0,0
+non-accrual + PIK switch,0.9,any,1,80343,542,359,183,0
+non-accrual + PIK switch,0.9,any,2,69021,498,331,167,0
+non-accrual + PIK switch,0.9,any,3,58921,461,303,158,0
+non-accrual + PIK switch,0.9,any,4,49777,411,274,137,0
+non-accrual + PIK switch,0.8,any,1,80879,457,395,62,0
+non-accrual + PIK switch,0.8,any,2,69568,428,370,58,0
+non-accrual + PIK switch,0.8,any,3,59461,397,340,57,0
+non-accrual + PIK switch,0.8,any,4,50302,356,308,48,0
+broad,0.9,any,1,80581,866,358,182,326
+broad,0.9,any,2,69198,735,331,166,238
+broad,0.9,any,3,59072,659,303,157,199
+broad,0.9,any,4,49919,587,274,136,177
+broad,0.8,any,1,81003,614,394,62,158
+broad,0.8,any,2,69671,555,370,58,127
+broad,0.8,any,3,59546,501,340,57,104
+broad,0.8,any,4,50379,447,308,48,91
+broad,0.9,final,1,80641,840,359,183,298
+broad,0.9,final,2,69237,714,331,167,216
+broad,0.9,final,3,59100,640,303,158,179
+broad,0.9,final,4,49936,570,274,137,159
+broad,0.8,final,1,81025,603,395,62,146
+broad,0.8,final,2,69683,543,370,58,115
+broad,0.8,final,3,59555,491,340,57,94
+broad,0.8,final,4,50385,439,308,48,83

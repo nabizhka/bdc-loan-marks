@@ -1,0 +1,29 @@
+intensity,structure,rho,fund_quarters,share_none,lgd_median,lgd_q25,lgd_q75,recovery_median
+mark-implied intensity,all liabilities as one tranche,0,367,0.3297002725,0.8777694067,0.7815531434,0.9406512468,0.1222305933
+mark-implied intensity,all liabilities as one tranche,0.05,367,0.2588555858,0.868564399,0.7805018115,0.9258406258,0.131435601
+mark-implied intensity,all liabilities as one tranche,0.1,367,0.2016348774,0.84709205,0.7704587946,0.9132916027,0.15290795
+mark-implied intensity,all liabilities as one tranche,0.15,367,0.1471389646,0.8326131387,0.7630850541,0.8945315546,0.1673868613
+mark-implied intensity,all liabilities as one tranche,0.2,367,0.1198910082,0.8136371752,0.7485586963,0.8759426396,0.1863628248
+mark-implied intensity,all liabilities as one tranche,0.3,367,0.05722070845,0.7827012767,0.719687937,0.8456692686,0.2172987233
+mark-implied intensity,all liabilities as one tranche,0.5,367,0.01907356948,0.7229222797,0.6728679612,0.7833240835,0.2770777203
+mark-implied intensity,notes below an assumed 25% secured share of debt,0,367,0.2833787466,0.8667151075,0.7640734538,0.923173004,0.1332848925
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.05,367,0.2098092643,0.8442872098,0.7677047741,0.9032626446,0.1557127902
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.1,367,0.1389645777,0.8251245186,0.750553435,0.883493199,0.1748754814
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.15,367,0.1171662125,0.8037994376,0.7357742389,0.8581476832,0.1962005624
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.2,367,0.07356948229,0.7841087508,0.7186094312,0.8439837344,0.2158912492
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.3,367,0.03542234332,0.7456380016,0.6873744499,0.8076598337,0.2543619984
+mark-implied intensity,notes below an assumed 25% secured share of debt,0.5,367,0.005449591281,0.6873376279,0.6386692681,0.7439266893,0.3126623721
+realized intensity (pooled),all liabilities as one tranche,0,367,1,,,,
+realized intensity (pooled),all liabilities as one tranche,0.05,367,1,,,,
+realized intensity (pooled),all liabilities as one tranche,0.1,367,1,,,,
+realized intensity (pooled),all liabilities as one tranche,0.15,367,1,,,,
+realized intensity (pooled),all liabilities as one tranche,0.2,367,1,,,,
+realized intensity (pooled),all liabilities as one tranche,0.3,367,1,,,,
+realized intensity (pooled),all liabilities as one tranche,0.5,367,1,,,,
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0,367,1,,,,
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.05,367,1,,,,
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.1,367,1,,,,
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.15,367,1,,,,
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.2,367,1,,,,
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.3,367,1,,,,
+realized intensity (pooled),notes below an assumed 25% secured share of debt,0.5,367,1,,,,

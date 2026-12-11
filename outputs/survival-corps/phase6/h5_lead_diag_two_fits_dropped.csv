@@ -1,0 +1,7 @@
+spec,direction,x,y,h,quarter_effects,rows,funds,coef,se,lo95,hi95,p_boot,stat,supported
+note fits above 0.2 dropped (diagnostic),market leads,note_lq_5y,mark_lq,1,True,299,29,-0.6047454546,0.425908675,-1.405209943,0.1957190341,0.1704170417,"OLS b, wild cluster bootstrap-t",False
+note fits above 0.2 dropped (diagnostic),market leads,note_lq_5y,mark_lq,2,True,271,28,0.4490110159,0.4290331265,-0.3842995652,1.282321597,0.3722372237,"OLS b, wild cluster bootstrap-t",False
+note fits above 0.2 dropped (diagnostic),marks lead,mark_lq,note_lq_5y,1,True,292,29,0.01488358949,0.007520066355,0.001563466677,0.0282037123,0.01390139014,"OLS b, wild cluster bootstrap-t",True
+note fits above 0.2 dropped (diagnostic),market leads,breach_1y,mark_lq,1,True,258,20,-0.02519181788,0.0188226187,-0.05848028732,0.008096651566,0.200520052,"OLS b, wild cluster bootstrap-t",False
+note fits above 0.2 dropped (diagnostic),market leads,breach_1y,mark_lq,2,True,238,19,0.0761540959,0.04191996713,-0.01105243436,0.1633606262,0.09860986099,"OLS b, wild cluster bootstrap-t",False
+note fits above 0.2 dropped (diagnostic),marks lead,mark_lq,breach_1y,1,True,255,20,0.1235162905,0.2088197715,-0.2975722756,0.5446048567,0.5145514551,"OLS b, wild cluster bootstrap-t",False

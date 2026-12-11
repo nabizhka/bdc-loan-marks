@@ -1,0 +1,2 @@
+statistic,observed,units,non_traded_units,draws,p_one_sided,p_two_sided,draw_q025,draw_q975,rows,cells,phase7_wild_p
+"OLS non-traded coefficient, borrower-quarter effects",0.1112764705,32,10,9999,0.3102,0.616,-0.4347851296,0.4114533822,16417,5002,0.4849484948

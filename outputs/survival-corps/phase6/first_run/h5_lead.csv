@@ -1,0 +1,73 @@
+spec,direction,x,y,h,quarter_effects,rows,funds,coef,se,lo95,hi95,p_boot,stat,supported
+base,market leads,note_lq_5y,mark_lq,1,True,278,26,-0.002628661378,0.001467121231,-0.005467239239,0.0002099164817,0.08060806081,"OLS b, wild cluster bootstrap-t",False
+base,market leads,note_lq_5y,mark_lq,1,False,15,26,-0.285466638,,,,,corr of means,
+base,market leads,note_lq_5y,mark_lq,2,True,253,26,0.002085217325,0.001764674382,-0.001122725793,0.005293160443,0.299229923,"OLS b, wild cluster bootstrap-t",False
+base,market leads,note_lq_5y,mark_lq,2,False,14,26,0.285578136,,,,,corr of means,
+base,marks lead,mark_lq,note_lq_5y,1,True,275,26,0.1597672812,0.285110531,-0.2648167985,0.5843513608,0.5093509351,"OLS b, wild cluster bootstrap-t",False
+base,marks lead,mark_lq,note_lq_5y,1,False,15,26,0.355804657,,,,,corr of means,
+base,market leads,breach_1y,mark_lq,1,True,222,18,0.05178244971,0.03369773829,-0.009729130649,0.1132940301,0.1340134013,"OLS b, wild cluster bootstrap-t",False
+base,market leads,breach_1y,mark_lq,1,False,15,18,0.1754878649,,,,,corr of means,
+base,market leads,breach_1y,mark_lq,2,True,204,18,-0.04403365025,0.05780239837,-0.1532675751,0.06520027463,0.596759676,"OLS b, wild cluster bootstrap-t",False
+base,market leads,breach_1y,mark_lq,2,False,14,18,0.1401997711,,,,,corr of means,
+base,marks lead,mark_lq,breach_1y,1,True,216,18,-0.003665714931,0.1263543855,-0.229386662,0.2220552321,0.9779977998,"OLS b, wild cluster bootstrap-t",False
+base,marks lead,mark_lq,breach_1y,1,False,15,18,-0.1446151368,,,,,corr of means,
+note 1y,market leads,note_lq_5y,mark_lq,1,True,278,26,-0.002107612757,0.001046795581,-0.00431273709,9.751157568e-05,0.06470647065,"OLS b, wild cluster bootstrap-t",False
+note 1y,market leads,note_lq_5y,mark_lq,1,False,15,26,-0.3828755444,,,,,corr of means,
+note 1y,market leads,note_lq_5y,mark_lq,2,True,253,26,0.001166011042,0.001914858131,-0.002350791177,0.004682813261,0.7510751075,"OLS b, wild cluster bootstrap-t",False
+note 1y,market leads,note_lq_5y,mark_lq,2,False,14,26,0.3706700145,,,,,corr of means,
+note 1y,marks lead,mark_lq,note_lq_5y,1,True,275,26,0.2108990768,0.4132171102,-0.5231125566,0.9449107102,0.5327532753,"OLS b, wild cluster bootstrap-t",False
+note 1y,marks lead,mark_lq,note_lq_5y,1,False,15,26,0.3982963238,,,,,corr of means,
+note 1y,market leads,breach_1y,mark_lq,1,True,222,18,0.05178244971,0.03369773829,-0.009729130649,0.1132940301,0.1340134013,"OLS b, wild cluster bootstrap-t",False
+note 1y,market leads,breach_1y,mark_lq,1,False,15,18,0.1754878649,,,,,corr of means,
+note 1y,market leads,breach_1y,mark_lq,2,True,204,18,-0.04403365025,0.05780239837,-0.1532675751,0.06520027463,0.596759676,"OLS b, wild cluster bootstrap-t",False
+note 1y,market leads,breach_1y,mark_lq,2,False,14,18,0.1401997711,,,,,corr of means,
+note 1y,marks lead,mark_lq,breach_1y,1,True,216,18,-0.003665714931,0.1263543855,-0.229386662,0.2220552321,0.9779977998,"OLS b, wild cluster bootstrap-t",False
+note 1y,marks lead,mark_lq,breach_1y,1,False,15,18,-0.1446151368,,,,,corr of means,
+book mark,market leads,note_lq_5y,mark_lq,1,True,305,32,0.001057129031,0.000427824417,0.0004395589588,0.001674699103,0.002600260026,"OLS b, wild cluster bootstrap-t",True
+book mark,market leads,note_lq_5y,mark_lq,1,False,15,32,-0.03540530284,,,,,corr of means,
+book mark,market leads,note_lq_5y,mark_lq,2,True,275,31,-0.0006959984702,0.0006315590631,-0.001653895446,0.0002618985058,0.200320032,"OLS b, wild cluster bootstrap-t",False
+book mark,market leads,note_lq_5y,mark_lq,2,False,14,31,-0.1856541818,,,,,corr of means,
+book mark,marks lead,mark_lq,note_lq_5y,1,True,300,31,-0.9070986863,0.9251660805,-2.297353525,0.4831561528,0.2603260326,"OLS b, wild cluster bootstrap-t",False
+book mark,marks lead,mark_lq,note_lq_5y,1,False,15,31,0.396710428,,,,,corr of means,
+book mark,market leads,breach_1y,mark_lq,1,True,286,23,0.009443492967,0.004146834386,0.0005403115863,0.01834667435,0.03730373037,"OLS b, wild cluster bootstrap-t",True
+book mark,market leads,breach_1y,mark_lq,1,False,15,23,0.4088398287,,,,,corr of means,
+book mark,market leads,breach_1y,mark_lq,2,True,264,23,-0.002296474685,0.005985690326,-0.01416095136,0.009568001987,0.7808780878,"OLS b, wild cluster bootstrap-t",False
+book mark,market leads,breach_1y,mark_lq,2,False,14,23,0.7764814177,,,,,corr of means,
+book mark,marks lead,mark_lq,breach_1y,1,True,277,23,0.1496838783,0.8492606456,-1.647655484,1.947023241,0.8687868787,"OLS b, wild cluster bootstrap-t",False
+book mark,marks lead,mark_lq,breach_1y,1,False,15,23,-0.05946086994,,,,,corr of means,
+institutional notes,market leads,note_lq_5y,mark_lq,1,True,125,10,-0.002414503028,0.001609035821,-0.005192518898,0.0003635128428,0.1236123612,"OLS b, wild cluster bootstrap-t",False
+institutional notes,market leads,note_lq_5y,mark_lq,1,False,15,10,-0.05507131203,,,,,corr of means,
+institutional notes,market leads,note_lq_5y,mark_lq,2,True,117,10,0.00157520575,0.002120454899,-0.003197026576,0.006347438075,0.4904490449,"OLS b, wild cluster bootstrap-t",False
+institutional notes,market leads,note_lq_5y,mark_lq,2,False,14,10,0.2623129481,,,,,corr of means,
+institutional notes,marks lead,mark_lq,note_lq_5y,1,True,122,10,-0.1427865742,0.6204673191,-1.035304512,0.7497313636,0.8369836984,"OLS b, wild cluster bootstrap-t",False
+institutional notes,marks lead,mark_lq,note_lq_5y,1,False,15,10,0.4713870263,,,,,corr of means,
+institutional notes,market leads,breach_1y,mark_lq,1,True,222,18,0.05178244971,0.03369773829,-0.009729130649,0.1132940301,0.1340134013,"OLS b, wild cluster bootstrap-t",False
+institutional notes,market leads,breach_1y,mark_lq,1,False,15,18,0.1754878649,,,,,corr of means,
+institutional notes,market leads,breach_1y,mark_lq,2,True,204,18,-0.04403365025,0.05780239837,-0.1532675751,0.06520027463,0.596759676,"OLS b, wild cluster bootstrap-t",False
+institutional notes,market leads,breach_1y,mark_lq,2,False,14,18,0.1401997711,,,,,corr of means,
+institutional notes,marks lead,mark_lq,breach_1y,1,True,216,18,-0.003665714931,0.1263543855,-0.229386662,0.2220552321,0.9779977998,"OLS b, wild cluster bootstrap-t",False
+institutional notes,marks lead,mark_lq,breach_1y,1,False,15,18,-0.1446151368,,,,,corr of means,
+PSEC dropped,market leads,note_lq_5y,mark_lq,1,True,263,25,-0.002670730545,0.001593413637,-0.006021870394,0.0006804093042,0.1619161916,"OLS b, wild cluster bootstrap-t",False
+PSEC dropped,market leads,note_lq_5y,mark_lq,1,False,15,25,-0.2862186859,,,,,corr of means,
+PSEC dropped,market leads,note_lq_5y,mark_lq,2,True,239,25,0.001863199455,0.001892259961,-0.001581643009,0.005308041919,0.4425442544,"OLS b, wild cluster bootstrap-t",False
+PSEC dropped,market leads,note_lq_5y,mark_lq,2,False,14,25,0.3250486629,,,,,corr of means,
+PSEC dropped,marks lead,mark_lq,note_lq_5y,1,True,260,25,0.1691429093,0.311738842,-0.3048526045,0.6431384231,0.5168516852,"OLS b, wild cluster bootstrap-t",False
+PSEC dropped,marks lead,mark_lq,note_lq_5y,1,False,15,25,0.3197247132,,,,,corr of means,
+PSEC dropped,market leads,breach_1y,mark_lq,1,True,207,17,0.04858236266,0.03788968448,-0.01953020108,0.1166949264,0.2623262326,"OLS b, wild cluster bootstrap-t",False
+PSEC dropped,market leads,breach_1y,mark_lq,1,False,15,17,0.07373899757,,,,,corr of means,
+PSEC dropped,market leads,breach_1y,mark_lq,2,True,190,17,-0.05409850929,0.06350208562,-0.1789753054,0.07077828683,0.5315531553,"OLS b, wild cluster bootstrap-t",False
+PSEC dropped,market leads,breach_1y,mark_lq,2,False,14,17,0.1278574745,,,,,corr of means,
+PSEC dropped,marks lead,mark_lq,breach_1y,1,True,201,17,0.02631532597,0.1053268641,-0.1160396231,0.1686702751,0.799179918,"OLS b, wild cluster bootstrap-t",False
+PSEC dropped,marks lead,mark_lq,breach_1y,1,False,15,17,-0.2137344715,,,,,corr of means,
+from 2023Q4,market leads,note_lq_5y,mark_lq,1,True,242,26,-0.002072816826,0.00253467275,-0.006642927584,0.002497293932,0.5093509351,"OLS b, wild cluster bootstrap-t",False
+from 2023Q4,market leads,note_lq_5y,mark_lq,1,False,11,26,-0.03850166384,,,,,corr of means,
+from 2023Q4,market leads,note_lq_5y,mark_lq,2,True,217,26,0.001186476049,0.001217508802,-0.001145614785,0.003518566884,0.2942294229,"OLS b, wild cluster bootstrap-t",False
+from 2023Q4,market leads,note_lq_5y,mark_lq,2,False,10,26,-0.2409601115,,,,,corr of means,
+from 2023Q4,marks lead,mark_lq,note_lq_5y,1,True,239,26,-0.08530596874,0.1015758794,-0.2541924684,0.08358053092,0.3570357036,"OLS b, wild cluster bootstrap-t",False
+from 2023Q4,marks lead,mark_lq,note_lq_5y,1,False,11,26,0.4732694103,,,,,corr of means,
+from 2023Q4,market leads,breach_1y,mark_lq,1,True,170,18,0.09057787659,0.04785894499,0.0007401405444,0.1804156126,0.04720472047,"OLS b, wild cluster bootstrap-t",True
+from 2023Q4,market leads,breach_1y,mark_lq,1,False,11,18,0.2773166225,,,,,corr of means,
+from 2023Q4,market leads,breach_1y,mark_lq,2,True,152,18,-0.09192247544,0.07321425696,-0.2366089871,0.0527640362,0.298729873,"OLS b, wild cluster bootstrap-t",False
+from 2023Q4,market leads,breach_1y,mark_lq,2,False,10,18,0.171167068,,,,,corr of means,
+from 2023Q4,marks lead,mark_lq,breach_1y,1,True,165,18,-0.02495588619,0.1097132214,-0.2105394771,0.1606277047,0.8241824182,"OLS b, wild cluster bootstrap-t",False
+from 2023Q4,marks lead,mark_lq,breach_1y,1,False,11,18,-0.2467312604,,,,,corr of means,

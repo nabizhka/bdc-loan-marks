@@ -1,0 +1,487 @@
+rule,rating_group,shape,noise_pts,horizon_y,draws,mean_bias_rel,median_abs_rel_error,subset
+Phase 4 rule,A,falling (distress),0,1,200,0.003587645636,6.050715484e-15,all draws
+Phase 4 rule,A,falling (distress),0,3,200,-0.001839176091,9.325873407e-15,all draws
+Phase 4 rule,A,falling (distress),0,5,200,-0.0003163555231,3.108624469e-15,all draws
+Phase 4 rule,A,falling (distress),0.03,1,200,0.01228011536,0.002407464515,all draws
+Phase 4 rule,A,falling (distress),0.03,3,200,-0.001964548959,0.001033971883,all draws
+Phase 4 rule,A,falling (distress),0.03,5,200,-0.0004150446648,0.0005790615642,all draws
+Phase 4 rule,A,falling (distress),0.1,1,200,0.01792949184,0.00851977928,all draws
+Phase 4 rule,A,falling (distress),0.1,3,200,-0.002163686782,0.002764805066,all draws
+Phase 4 rule,A,falling (distress),0.1,5,200,-0.0004958236508,0.001792452641,all draws
+Phase 4 rule,A,flat 1%,0,1,200,0,0,all draws
+Phase 4 rule,A,flat 1%,0,3,200,0,0,all draws
+Phase 4 rule,A,flat 1%,0,5,200,0,0,all draws
+Phase 4 rule,A,flat 1%,0.03,1,200,0.05047556811,0.04966773201,all draws
+Phase 4 rule,A,flat 1%,0.03,3,200,-0.000984069066,0.009311284324,all draws
+Phase 4 rule,A,flat 1%,0.03,5,200,-5.271431958e-05,0.004636051599,all draws
+Phase 4 rule,A,flat 1%,0.1,1,200,-0.02246656233,0.1726822745,all draws
+Phase 4 rule,A,flat 1%,0.1,3,200,-0.003153439753,0.03147846903,all draws
+Phase 4 rule,A,flat 1%,0.1,5,200,-0.0001788781323,0.01408123452,all draws
+Phase 4 rule,A,rising,0,1,200,-0.004766338783,9.255809452e-10,all draws
+Phase 4 rule,A,rising,0,3,200,0.01736384881,4.076411431e-11,all draws
+Phase 4 rule,A,rising,0,5,200,0.001039103795,8.851419597e-12,all draws
+Phase 4 rule,A,rising,0.03,1,200,0.06892746983,0.1314973518,all draws
+Phase 4 rule,A,rising,0.03,3,200,0.01426109448,0.01110047854,all draws
+Phase 4 rule,A,rising,0.03,5,200,3.577033453e-05,0.002908557913,all draws
+Phase 4 rule,A,rising,0.1,1,200,0.4128240106,0.4353938978,all draws
+Phase 4 rule,A,rising,0.1,3,200,0.006487363586,0.03622506641,all draws
+Phase 4 rule,A,rising,0.1,5,200,-0.001148223165,0.008662378113,all draws
+Phase 4 rule,AAA to AA,falling (distress),0,1,200,-3.689765093e-10,4.107825191e-15,all draws
+Phase 4 rule,AAA to AA,falling (distress),0,3,200,1.037107344e-11,1.598721155e-14,all draws
+Phase 4 rule,AAA to AA,falling (distress),0,5,200,1.306017294e-11,3.330669074e-15,all draws
+Phase 4 rule,AAA to AA,falling (distress),0.03,1,200,-1.662282193e-05,0.001943667402,all draws
+Phase 4 rule,AAA to AA,falling (distress),0.03,3,200,-0.0001105947888,0.0008758575357,all draws
+Phase 4 rule,AAA to AA,falling (distress),0.03,5,200,-5.378803561e-05,0.0004626350015,all draws
+Phase 4 rule,AAA to AA,falling (distress),0.1,1,200,-0.0003345798972,0.006375886191,all draws
+Phase 4 rule,AAA to AA,falling (distress),0.1,3,200,0.0008237125035,0.00250565637,all draws
+Phase 4 rule,AAA to AA,falling (distress),0.1,5,200,0.0005353587491,0.001428402756,all draws
+Phase 4 rule,AAA to AA,flat 1%,0,1,200,0,0,all draws
+Phase 4 rule,AAA to AA,flat 1%,0,3,200,0,0,all draws
+Phase 4 rule,AAA to AA,flat 1%,0,5,200,0,0,all draws
+Phase 4 rule,AAA to AA,flat 1%,0.03,1,200,0.03160350954,0.03164028216,all draws
+Phase 4 rule,AAA to AA,flat 1%,0.03,3,200,-0.003007637185,0.009347454051,all draws
+Phase 4 rule,AAA to AA,flat 1%,0.03,5,200,-0.001425014953,0.003660661299,all draws
+Phase 4 rule,AAA to AA,flat 1%,0.1,1,200,0.0177120476,0.1191139084,all draws
+Phase 4 rule,AAA to AA,flat 1%,0.1,3,200,0.00426437064,0.02931619653,all draws
+Phase 4 rule,AAA to AA,flat 1%,0.1,5,200,0.001685445453,0.01238138852,all draws
+Phase 4 rule,AAA to AA,rising,0,1,200,4.078165781e-07,5.911869994e-09,all draws
+Phase 4 rule,AAA to AA,rising,0,3,200,-5.47357465e-09,3.205039567e-10,all draws
+Phase 4 rule,AAA to AA,rising,0,5,200,-1.60398431e-09,7.042189054e-11,all draws
+Phase 4 rule,AAA to AA,rising,0.03,1,200,0.1196752596,0.08357960528,all draws
+Phase 4 rule,AAA to AA,rising,0.03,3,200,-0.001862158247,0.009318666538,all draws
+Phase 4 rule,AAA to AA,rising,0.03,5,200,-0.0005530348696,0.00215736664,all draws
+Phase 4 rule,AAA to AA,rising,0.1,1,200,0.115070083,0.2753808783,all draws
+Phase 4 rule,AAA to AA,rising,0.1,3,200,-0.006486690781,0.03194944794,all draws
+Phase 4 rule,AAA to AA,rising,0.1,5,200,-0.001350770206,0.00739068521,all draws
+Phase 4 rule,B and below,falling (distress),0,1,200,0.03338041179,4.287681321e-13,all draws
+Phase 4 rule,B and below,falling (distress),0,3,200,-0.008349651321,1.091848834e-12,all draws
+Phase 4 rule,B and below,falling (distress),0,5,200,0.007098791682,1.015409978e-12,all draws
+Phase 4 rule,B and below,falling (distress),0.03,1,200,0.03347491611,0.004519067968,all draws
+Phase 4 rule,B and below,falling (distress),0.03,3,200,-0.008339223779,0.002016091158,all draws
+Phase 4 rule,B and below,falling (distress),0.03,5,200,0.006986928022,0.001178814664,all draws
+Phase 4 rule,B and below,falling (distress),0.1,1,200,0.04613563427,0.01427150474,all draws
+Phase 4 rule,B and below,falling (distress),0.1,3,200,-0.008680080653,0.006678787839,all draws
+Phase 4 rule,B and below,falling (distress),0.1,5,200,0.006373904611,0.003310162495,all draws
+Phase 4 rule,B and below,flat 1%,0,1,200,0,0,all draws
+Phase 4 rule,B and below,flat 1%,0,3,200,0,0,all draws
+Phase 4 rule,B and below,flat 1%,0,5,200,0,0,all draws
+Phase 4 rule,B and below,flat 1%,0.03,1,200,0.01381572737,0.04949071045,all draws
+Phase 4 rule,B and below,flat 1%,0.03,3,200,-0.001256668877,0.01236413919,all draws
+Phase 4 rule,B and below,flat 1%,0.03,5,200,-0.001249834107,0.005688992638,all draws
+Phase 4 rule,B and below,flat 1%,0.1,1,200,0.003905128257,0.2025304637,all draws
+Phase 4 rule,B and below,flat 1%,0.1,3,200,-0.007296590364,0.04071004312,all draws
+Phase 4 rule,B and below,flat 1%,0.1,5,200,0.0005332398418,0.01826912778,all draws
+Phase 4 rule,B and below,rising,0,1,200,-0.1002795518,2.202278659e-08,all draws
+Phase 4 rule,B and below,rising,0,3,200,0.122797194,1.628546797e-09,all draws
+Phase 4 rule,B and below,rising,0,5,200,-0.003207256943,1.215030299e-10,all draws
+Phase 4 rule,B and below,rising,0.03,1,200,0.03949384009,0.1983438795,all draws
+Phase 4 rule,B and below,rising,0.03,3,200,0.1195040209,0.02258074067,all draws
+Phase 4 rule,B and below,rising,0.03,5,200,-0.004092937556,0.00382525732,all draws
+Phase 4 rule,B and below,rising,0.1,1,200,0.2165234687,0.560954207,all draws
+Phase 4 rule,B and below,rising,0.1,3,200,0.114622189,0.06738712616,all draws
+Phase 4 rule,B and below,rising,0.1,5,200,-0.004812459923,0.01266640445,all draws
+Phase 4 rule,BB,falling (distress),0,1,200,0.01201902624,1.946220962e-13,all draws
+Phase 4 rule,BB,falling (distress),0,3,200,-0.002651145364,6.022959909e-14,all draws
+Phase 4 rule,BB,falling (distress),0,5,200,-0.0001633001409,3.552713679e-14,all draws
+Phase 4 rule,BB,falling (distress),0.03,1,200,-0.002175916561,0.009580298546,all draws
+Phase 4 rule,BB,falling (distress),0.03,3,200,-0.000411033874,0.001826100144,all draws
+Phase 4 rule,BB,falling (distress),0.03,5,200,0.001178736178,0.001011043492,all draws
+Phase 4 rule,BB,falling (distress),0.1,1,200,0.02235225719,0.02527552966,all draws
+Phase 4 rule,BB,falling (distress),0.1,3,200,-0.002464139246,0.005382168089,all draws
+Phase 4 rule,BB,falling (distress),0.1,5,200,2.221013919e-05,0.003425128821,all draws
+Phase 4 rule,BB,flat 1%,0,1,200,0,0,all draws
+Phase 4 rule,BB,flat 1%,0,3,200,0,0,all draws
+Phase 4 rule,BB,flat 1%,0,5,200,0,0,all draws
+Phase 4 rule,BB,flat 1%,0.03,1,200,0.1138036079,0.0962648186,all draws
+Phase 4 rule,BB,flat 1%,0.03,3,200,-0.003475558875,0.01987789271,all draws
+Phase 4 rule,BB,flat 1%,0.03,5,200,-0.00235542851,0.008347950363,all draws
+Phase 4 rule,BB,flat 1%,0.1,1,200,0.04002015038,0.3139198499,all draws
+Phase 4 rule,BB,flat 1%,0.1,3,200,-0.004613724855,0.04319876762,all draws
+Phase 4 rule,BB,flat 1%,0.1,5,200,-0.002683911837,0.01851381326,all draws
+Phase 4 rule,BB,rising,0,1,200,-0.0120304717,1.155972984e-09,all draws
+Phase 4 rule,BB,rising,0,3,200,0.04142753326,2.433403479e-11,all draws
+Phase 4 rule,BB,rising,0,5,200,0.004409819265,5.904943201e-12,all draws
+Phase 4 rule,BB,rising,0.03,1,200,0.3984225585,0.341697437,all draws
+Phase 4 rule,BB,rising,0.03,3,200,0.03578760221,0.0161529151,all draws
+Phase 4 rule,BB,rising,0.03,5,200,0.002422921991,0.003531072434,all draws
+Phase 4 rule,BB,rising,0.1,1,200,0.487766757,0.9999998507,all draws
+Phase 4 rule,BB,rising,0.1,3,200,0.02516737113,0.04748540409,all draws
+Phase 4 rule,BB,rising,0.1,5,200,0.0001412583081,0.01005610543,all draws
+Phase 4 rule,BBB,falling (distress),0,1,200,-0.005213834366,1.387778781e-14,all draws
+Phase 4 rule,BBB,falling (distress),0,3,200,-0.00450545011,1.876276912e-14,all draws
+Phase 4 rule,BBB,falling (distress),0,5,200,0.0006160594727,7.605027719e-15,all draws
+Phase 4 rule,BBB,falling (distress),0.03,1,200,-0.002118160413,0.002709027389,all draws
+Phase 4 rule,BBB,falling (distress),0.03,3,200,-0.004652433005,0.001263878862,all draws
+Phase 4 rule,BBB,falling (distress),0.03,5,200,0.0005812360663,0.0007629485678,all draws
+Phase 4 rule,BBB,falling (distress),0.1,1,200,-0.01115170462,0.00983240095,all draws
+Phase 4 rule,BBB,falling (distress),0.1,3,200,-0.002033602612,0.003516851005,all draws
+Phase 4 rule,BBB,falling (distress),0.1,5,200,0.002392613213,0.002003589614,all draws
+Phase 4 rule,BBB,flat 1%,0,1,200,0,0,all draws
+Phase 4 rule,BBB,flat 1%,0,3,200,0,0,all draws
+Phase 4 rule,BBB,flat 1%,0,5,200,0,0,all draws
+Phase 4 rule,BBB,flat 1%,0.03,1,200,0.03670037021,0.05136730553,all draws
+Phase 4 rule,BBB,flat 1%,0.03,3,200,0.0004991548818,0.01087740126,all draws
+Phase 4 rule,BBB,flat 1%,0.03,5,200,0.000857629309,0.005248096133,all draws
+Phase 4 rule,BBB,flat 1%,0.1,1,200,0.07959238599,0.1810595839,all draws
+Phase 4 rule,BBB,flat 1%,0.1,3,200,-0.001030759346,0.02999193796,all draws
+Phase 4 rule,BBB,flat 1%,0.1,5,200,0.004628661704,0.01520206851,all draws
+Phase 4 rule,BBB,rising,0,1,200,0.0486660586,9.972886961e-10,all draws
+Phase 4 rule,BBB,rising,0,3,200,0.02424921228,5.760014687e-11,all draws
+Phase 4 rule,BBB,rising,0,5,200,-0.001098952318,1.231448277e-11,all draws
+Phase 4 rule,BBB,rising,0.03,1,200,0.3464614779,0.1330422551,all draws
+Phase 4 rule,BBB,rising,0.03,3,200,0.0195073565,0.01094218051,all draws
+Phase 4 rule,BBB,rising,0.03,5,200,-0.002990243944,0.002555950376,all draws
+Phase 4 rule,BBB,rising,0.1,1,200,0.4699618752,0.4657624828,all draws
+Phase 4 rule,BBB,rising,0.1,3,200,0.01405241681,0.04181898012,all draws
+Phase 4 rule,BBB,rising,0.1,5,200,-0.004076381833,0.009185721792,all draws
+Phase 4 rule,unrated,falling (distress),0,1,200,0.01034284335,3.602673715e-14,all draws
+Phase 4 rule,unrated,falling (distress),0,3,200,0.002598966723,5.223599331e-14,all draws
+Phase 4 rule,unrated,falling (distress),0,5,200,0.01829837151,1.565414465e-14,all draws
+Phase 4 rule,unrated,falling (distress),0.03,1,200,0.007188887832,0.005005244638,all draws
+Phase 4 rule,unrated,falling (distress),0.03,3,200,0.003007147675,0.001807941341,all draws
+Phase 4 rule,unrated,falling (distress),0.03,5,200,0.01847795798,0.001099856339,all draws
+Phase 4 rule,unrated,falling (distress),0.1,1,200,0.00254373023,0.01261027003,all draws
+Phase 4 rule,unrated,falling (distress),0.1,3,200,0.002214087126,0.004691374234,all draws
+Phase 4 rule,unrated,falling (distress),0.1,5,200,0.01848542584,0.003620248377,all draws
+Phase 4 rule,unrated,flat 1%,0,1,200,0,0,all draws
+Phase 4 rule,unrated,flat 1%,0,3,200,0,0,all draws
+Phase 4 rule,unrated,flat 1%,0,5,200,0,0,all draws
+Phase 4 rule,unrated,flat 1%,0.03,1,200,0.0265942361,0.06533683165,all draws
+Phase 4 rule,unrated,flat 1%,0.03,3,200,0.00121358435,0.01376043469,all draws
+Phase 4 rule,unrated,flat 1%,0.03,5,200,0.0001765439494,0.006160163377,all draws
+Phase 4 rule,unrated,flat 1%,0.1,1,200,0.0752971243,0.2527990525,all draws
+Phase 4 rule,unrated,flat 1%,0.1,3,200,-0.01499315134,0.04563539836,all draws
+Phase 4 rule,unrated,flat 1%,0.1,5,200,-0.008313221478,0.01845243022,all draws
+Phase 4 rule,unrated,rising,0,1,200,0.004088309511,1.747672895e-09,all draws
+Phase 4 rule,unrated,rising,0,3,200,0.05276297184,6.639128136e-11,all draws
+Phase 4 rule,unrated,rising,0,5,200,-0.01570029954,1.254907289e-11,all draws
+Phase 4 rule,unrated,rising,0.03,1,200,0.2211802084,0.1991294399,all draws
+Phase 4 rule,unrated,rising,0.03,3,200,0.04790198972,0.01433446443,all draws
+Phase 4 rule,unrated,rising,0.03,5,200,-0.01627499565,0.003614515695,all draws
+Phase 4 rule,unrated,rising,0.1,1,200,0.4500116311,0.7504450916,all draws
+Phase 4 rule,unrated,rising,0.1,3,200,0.05352336234,0.05249485646,all draws
+Phase 4 rule,unrated,rising,0.1,5,200,-0.01598939628,0.01292710938,all draws
+reach rule,A,falling (distress),0,1,200,0.003613483178,6.217248938e-15,all draws
+reach rule,A,falling (distress),0,3,200,-0.002047337914,1.015854068e-14,all draws
+reach rule,A,falling (distress),0,5,200,0.0001432349969,3.108624469e-15,all draws
+reach rule,A,falling (distress),0.03,1,200,0.0123035621,0.002451138729,all draws
+reach rule,A,falling (distress),0.03,3,200,-0.002153417826,0.001033971883,all draws
+reach rule,A,falling (distress),0.03,5,200,2.031743094e-06,0.0005790615642,all draws
+reach rule,A,falling (distress),0.1,1,200,0.01794747668,0.00851977928,all draws
+reach rule,A,falling (distress),0.1,3,200,-0.002308138396,0.002764805066,all draws
+reach rule,A,falling (distress),0.1,5,200,-0.0001780658685,0.001792452641,all draws
+reach rule,A,flat 1%,0,1,200,0,0,all draws
+reach rule,A,flat 1%,0,3,200,0,0,all draws
+reach rule,A,flat 1%,0,5,200,0,0,all draws
+reach rule,A,flat 1%,0.03,1,200,0.05048505758,0.04966773201,all draws
+reach rule,A,flat 1%,0.03,3,200,-0.0010320922,0.009300665604,all draws
+reach rule,A,flat 1%,0.03,5,200,2.471592309e-05,0.004636051599,all draws
+reach rule,A,flat 1%,0.1,1,200,-0.02236797873,0.1726822745,all draws
+reach rule,A,flat 1%,0.1,3,200,-0.003652395816,0.03147846903,all draws
+reach rule,A,flat 1%,0.1,5,200,0.0006253513045,0.01408123452,all draws
+reach rule,A,rising,0,1,200,-0.005387430223,9.255809452e-10,all draws
+reach rule,A,rising,0,3,200,0.01871275397,4.076411431e-11,all draws
+reach rule,A,rising,0,5,200,-0.0001197253801,8.851419597e-12,all draws
+reach rule,A,rising,0.03,1,200,0.06829487672,0.1317256342,all draws
+reach rule,A,rising,0.03,3,200,0.01563489383,0.01110047854,all draws
+reach rule,A,rising,0.03,5,200,-0.001144392074,0.002969382499,all draws
+reach rule,A,rising,0.1,1,200,0.4117972694,0.4353938978,all draws
+reach rule,A,rising,0.1,3,200,0.008715261003,0.03622506641,all draws
+reach rule,A,rising,0.1,5,200,-0.003061458339,0.008662378113,all draws
+reach rule,AAA to AA,falling (distress),0,1,200,-3.689765093e-10,4.107825191e-15,all draws
+reach rule,AAA to AA,falling (distress),0,3,200,1.037107344e-11,1.598721155e-14,all draws
+reach rule,AAA to AA,falling (distress),0,5,200,1.306017294e-11,3.330669074e-15,all draws
+reach rule,AAA to AA,falling (distress),0.03,1,200,-1.662282193e-05,0.001943667402,all draws
+reach rule,AAA to AA,falling (distress),0.03,3,200,-0.0001105947888,0.0008758575357,all draws
+reach rule,AAA to AA,falling (distress),0.03,5,200,-5.378803561e-05,0.0004626350015,all draws
+reach rule,AAA to AA,falling (distress),0.1,1,200,-0.0003345798972,0.006375886191,all draws
+reach rule,AAA to AA,falling (distress),0.1,3,200,0.0008237125035,0.00250565637,all draws
+reach rule,AAA to AA,falling (distress),0.1,5,200,0.0005353587491,0.001428402756,all draws
+reach rule,AAA to AA,flat 1%,0,1,200,0,0,all draws
+reach rule,AAA to AA,flat 1%,0,3,200,0,0,all draws
+reach rule,AAA to AA,flat 1%,0,5,200,0,0,all draws
+reach rule,AAA to AA,flat 1%,0.03,1,200,0.03160350954,0.03164028216,all draws
+reach rule,AAA to AA,flat 1%,0.03,3,200,-0.003007637185,0.009347454051,all draws
+reach rule,AAA to AA,flat 1%,0.03,5,200,-0.001425014953,0.003660661299,all draws
+reach rule,AAA to AA,flat 1%,0.1,1,200,0.0177120476,0.1191139084,all draws
+reach rule,AAA to AA,flat 1%,0.1,3,200,0.00426437064,0.02931619653,all draws
+reach rule,AAA to AA,flat 1%,0.1,5,200,0.001685445453,0.01238138852,all draws
+reach rule,AAA to AA,rising,0,1,200,4.078165781e-07,5.911869994e-09,all draws
+reach rule,AAA to AA,rising,0,3,200,-5.47357465e-09,3.205039567e-10,all draws
+reach rule,AAA to AA,rising,0,5,200,-1.60398431e-09,7.042189054e-11,all draws
+reach rule,AAA to AA,rising,0.03,1,200,0.1196752596,0.08357960528,all draws
+reach rule,AAA to AA,rising,0.03,3,200,-0.001862158247,0.009318666538,all draws
+reach rule,AAA to AA,rising,0.03,5,200,-0.0005530348696,0.00215736664,all draws
+reach rule,AAA to AA,rising,0.1,1,200,0.115070083,0.2753808783,all draws
+reach rule,AAA to AA,rising,0.1,3,200,-0.006486690781,0.03194944794,all draws
+reach rule,AAA to AA,rising,0.1,5,200,-0.001350770206,0.00739068521,all draws
+reach rule,B and below,falling (distress),0,1,200,0.03338041179,4.287681321e-13,all draws
+reach rule,B and below,falling (distress),0,3,200,-0.008349651321,1.091848834e-12,all draws
+reach rule,B and below,falling (distress),0,5,200,0.007098791682,1.015409978e-12,all draws
+reach rule,B and below,falling (distress),0.03,1,200,0.03347491611,0.004519067968,all draws
+reach rule,B and below,falling (distress),0.03,3,200,-0.008339223779,0.002016091158,all draws
+reach rule,B and below,falling (distress),0.03,5,200,0.006986928022,0.001178814664,all draws
+reach rule,B and below,falling (distress),0.1,1,200,0.04613563427,0.01427150474,all draws
+reach rule,B and below,falling (distress),0.1,3,200,-0.008680080653,0.006678787839,all draws
+reach rule,B and below,falling (distress),0.1,5,200,0.006373904611,0.003310162495,all draws
+reach rule,B and below,flat 1%,0,1,200,0,0,all draws
+reach rule,B and below,flat 1%,0,3,200,0,0,all draws
+reach rule,B and below,flat 1%,0,5,200,0,0,all draws
+reach rule,B and below,flat 1%,0.03,1,200,0.01381572737,0.04949071045,all draws
+reach rule,B and below,flat 1%,0.03,3,200,-0.001256668877,0.01236413919,all draws
+reach rule,B and below,flat 1%,0.03,5,200,-0.001249834107,0.005688992638,all draws
+reach rule,B and below,flat 1%,0.1,1,200,0.003905128257,0.2025304637,all draws
+reach rule,B and below,flat 1%,0.1,3,200,-0.007296590364,0.04071004312,all draws
+reach rule,B and below,flat 1%,0.1,5,200,0.0005332398418,0.01826912778,all draws
+reach rule,B and below,rising,0,1,200,-0.1002795518,2.202278659e-08,all draws
+reach rule,B and below,rising,0,3,200,0.122797194,1.628546797e-09,all draws
+reach rule,B and below,rising,0,5,200,-0.003207256943,1.215030299e-10,all draws
+reach rule,B and below,rising,0.03,1,200,0.03949384009,0.1983438795,all draws
+reach rule,B and below,rising,0.03,3,200,0.1195040209,0.02258074067,all draws
+reach rule,B and below,rising,0.03,5,200,-0.004092937556,0.00382525732,all draws
+reach rule,B and below,rising,0.1,1,200,0.2165234687,0.560954207,all draws
+reach rule,B and below,rising,0.1,3,200,0.114622189,0.06738712616,all draws
+reach rule,B and below,rising,0.1,5,200,-0.004812459923,0.01266640445,all draws
+reach rule,BB,falling (distress),0,1,200,0.01201902624,1.946220962e-13,all draws
+reach rule,BB,falling (distress),0,3,200,-0.002651145364,6.022959909e-14,all draws
+reach rule,BB,falling (distress),0,5,200,-0.0001633001409,3.552713679e-14,all draws
+reach rule,BB,falling (distress),0.03,1,200,-0.002175916561,0.009580298546,all draws
+reach rule,BB,falling (distress),0.03,3,200,-0.000411033874,0.001826100144,all draws
+reach rule,BB,falling (distress),0.03,5,200,0.001178736178,0.001011043492,all draws
+reach rule,BB,falling (distress),0.1,1,200,0.02235225719,0.02527552966,all draws
+reach rule,BB,falling (distress),0.1,3,200,-0.002464139246,0.005382168089,all draws
+reach rule,BB,falling (distress),0.1,5,200,2.221013919e-05,0.003425128821,all draws
+reach rule,BB,flat 1%,0,1,200,0,0,all draws
+reach rule,BB,flat 1%,0,3,200,0,0,all draws
+reach rule,BB,flat 1%,0,5,200,0,0,all draws
+reach rule,BB,flat 1%,0.03,1,200,0.1138036079,0.0962648186,all draws
+reach rule,BB,flat 1%,0.03,3,200,-0.003475558875,0.01987789271,all draws
+reach rule,BB,flat 1%,0.03,5,200,-0.00235542851,0.008347950363,all draws
+reach rule,BB,flat 1%,0.1,1,200,0.04002015038,0.3139198499,all draws
+reach rule,BB,flat 1%,0.1,3,200,-0.004613724855,0.04319876762,all draws
+reach rule,BB,flat 1%,0.1,5,200,-0.002683911837,0.01851381326,all draws
+reach rule,BB,rising,0,1,200,-0.0120304717,1.155972984e-09,all draws
+reach rule,BB,rising,0,3,200,0.04142753326,2.433403479e-11,all draws
+reach rule,BB,rising,0,5,200,0.004409819265,5.904943201e-12,all draws
+reach rule,BB,rising,0.03,1,200,0.3984225585,0.341697437,all draws
+reach rule,BB,rising,0.03,3,200,0.03578760221,0.0161529151,all draws
+reach rule,BB,rising,0.03,5,200,0.002422921991,0.003531072434,all draws
+reach rule,BB,rising,0.1,1,200,0.487766757,0.9999998507,all draws
+reach rule,BB,rising,0.1,3,200,0.02516737113,0.04748540409,all draws
+reach rule,BB,rising,0.1,5,200,0.0001412583081,0.01005610543,all draws
+reach rule,BBB,falling (distress),0,1,200,-0.00503310805,1.770805724e-14,all draws
+reach rule,BBB,falling (distress),0,3,200,-0.004882644152,2.181588243e-14,all draws
+reach rule,BBB,falling (distress),0,5,200,0.003132199568,8.493206138e-15,all draws
+reach rule,BBB,falling (distress),0.03,1,200,-0.001938089361,0.002782794622,all draws
+reach rule,BBB,falling (distress),0.03,3,200,-0.005022093474,0.001263878862,all draws
+reach rule,BBB,falling (distress),0.03,5,200,0.003008114739,0.0007702778386,all draws
+reach rule,BBB,falling (distress),0.1,1,200,-0.01098345337,0.00980308311,all draws
+reach rule,BBB,falling (distress),0.1,3,200,-0.002393074261,0.003678059364,all draws
+reach rule,BBB,falling (distress),0.1,5,200,0.0047474311,0.002051288208,all draws
+reach rule,BBB,flat 1%,0,1,200,0,0,all draws
+reach rule,BBB,flat 1%,0,3,200,0,0,all draws
+reach rule,BBB,flat 1%,0,5,200,0,0,all draws
+reach rule,BBB,flat 1%,0.03,1,200,0.03654226298,0.05136730553,all draws
+reach rule,BBB,flat 1%,0.03,3,200,0.0005701810838,0.01103878108,all draws
+reach rule,BBB,flat 1%,0.03,5,200,0.0002794280285,0.005248096133,all draws
+reach rule,BBB,flat 1%,0.1,1,200,0.07873771016,0.1796188401,all draws
+reach rule,BBB,flat 1%,0.1,3,200,-0.0009306602885,0.02999193796,all draws
+reach rule,BBB,flat 1%,0.1,5,200,0.002628381319,0.01483654381,all draws
+reach rule,BBB,rising,0,1,200,0.04424613293,1.194975341e-09,all draws
+reach rule,BBB,rising,0,3,200,0.02669022801,6.146405607e-11,all draws
+reach rule,BBB,rising,0,5,200,-0.007526491715,1.325711763e-11,all draws
+reach rule,BBB,rising,0.03,1,200,0.3430324736,0.1341831388,all draws
+reach rule,BBB,rising,0.03,3,200,0.02170989843,0.01097458934,all draws
+reach rule,BBB,rising,0.03,5,200,-0.008857678644,0.002555950376,all draws
+reach rule,BBB,rising,0.1,1,200,0.4668442202,0.4729172251,all draws
+reach rule,BBB,rising,0.1,3,200,0.01666633608,0.04181898012,all draws
+reach rule,BBB,rising,0.1,5,200,-0.01106680011,0.009185721792,all draws
+reach rule,unrated,falling (distress),0,1,200,0.01043217675,3.641531521e-14,all draws
+reach rule,unrated,falling (distress),0,3,200,0.002433128491,5.578870699e-14,all draws
+reach rule,unrated,falling (distress),0,5,200,0.01879860196,1.698641228e-14,all draws
+reach rule,unrated,falling (distress),0.03,1,200,0.007282517002,0.005066188088,all draws
+reach rule,unrated,falling (distress),0.03,3,200,0.00283332674,0.001847222975,all draws
+reach rule,unrated,falling (distress),0.03,5,200,0.01900195906,0.001099856339,all draws
+reach rule,unrated,falling (distress),0.1,1,200,0.00264325072,0.01236305213,all draws
+reach rule,unrated,falling (distress),0.1,3,200,0.002028827574,0.004691374234,all draws
+reach rule,unrated,falling (distress),0.1,5,200,0.01904527807,0.003660512059,all draws
+reach rule,unrated,flat 1%,0,1,200,0,0,all draws
+reach rule,unrated,flat 1%,0,3,200,0,0,all draws
+reach rule,unrated,flat 1%,0,5,200,0,0,all draws
+reach rule,unrated,flat 1%,0.03,1,200,0.0265869547,0.06533683165,all draws
+reach rule,unrated,flat 1%,0.03,3,200,0.001222038979,0.01376043469,all draws
+reach rule,unrated,flat 1%,0.03,5,200,0.0001576033831,0.006160163377,all draws
+reach rule,unrated,flat 1%,0.1,1,200,0.07537802905,0.2527990525,all draws
+reach rule,unrated,flat 1%,0.1,3,200,-0.01508722363,0.04563539836,all draws
+reach rule,unrated,flat 1%,0.1,5,200,-0.008102236782,0.01848842104,all draws
+reach rule,unrated,rising,0,1,200,0.001959292324,1.95274108e-09,all draws
+reach rule,unrated,rising,0,3,200,0.05382546427,7.362166432e-11,all draws
+reach rule,unrated,rising,0,5,200,-0.01697284903,1.324873544e-11,all draws
+reach rule,unrated,rising,0.03,1,200,0.2188870741,0.2037032478,all draws
+reach rule,unrated,rising,0.03,3,200,0.0490463556,0.01438911473,all draws
+reach rule,unrated,rising,0.03,5,200,-0.01764607445,0.003614515695,all draws
+reach rule,unrated,rising,0.1,1,200,0.4473745344,0.7504450916,all draws
+reach rule,unrated,rising,0.1,3,200,0.054839325,0.05249485646,all draws
+reach rule,unrated,rising,0.1,5,200,-0.01756723806,0.01292710938,all draws
+Phase 4 rule,A,falling (distress),0,1,1,-9.992007222e-16,9.992007222e-16,draws the rule changes
+Phase 4 rule,A,falling (distress),0,3,1,3.330669074e-15,3.330669074e-15,draws the rule changes
+Phase 4 rule,A,falling (distress),0,5,1,-4.218847494e-15,4.218847494e-15,draws the rule changes
+Phase 4 rule,A,falling (distress),0.03,1,1,-1.523738669e-05,1.523738669e-05,draws the rule changes
+Phase 4 rule,A,falling (distress),0.03,3,1,-0.004004509996,0.004004509996,draws the rule changes
+Phase 4 rule,A,falling (distress),0.03,5,1,0.008471630646,0.008471630646,draws the rule changes
+Phase 4 rule,A,falling (distress),0.1,1,1,0.002581408798,0.002581408798,draws the rule changes
+Phase 4 rule,A,falling (distress),0.1,3,1,-0.02586378759,0.02586378759,draws the rule changes
+Phase 4 rule,A,falling (distress),0.1,5,1,0.007553804858,0.007553804858,draws the rule changes
+Phase 4 rule,A,flat 1%,0,1,1,0,0,draws the rule changes
+Phase 4 rule,A,flat 1%,0,3,1,0,0,draws the rule changes
+Phase 4 rule,A,flat 1%,0,5,1,0,0,draws the rule changes
+Phase 4 rule,A,flat 1%,0.03,1,1,0.006140852977,0.006140852977,draws the rule changes
+Phase 4 rule,A,flat 1%,0.03,3,1,0.01716677369,0.01716677369,draws the rule changes
+Phase 4 rule,A,flat 1%,0.03,5,1,-0.008019221723,0.008019221723,draws the rule changes
+Phase 4 rule,A,flat 1%,0.1,1,1,-0.1122343685,0.1122343685,draws the rule changes
+Phase 4 rule,A,flat 1%,0.1,3,1,0.06568179839,0.06568179839,draws the rule changes
+Phase 4 rule,A,flat 1%,0.1,5,1,-0.1832736549,0.1832736549,draws the rule changes
+Phase 4 rule,A,rising,0,1,1,7.356934795e-08,7.356934795e-08,draws the rule changes
+Phase 4 rule,A,rising,0,3,1,-3.616517896e-08,3.616517896e-08,draws the rule changes
+Phase 4 rule,A,rising,0,5,1,2.339012584e-08,2.339012584e-08,draws the rule changes
+Phase 4 rule,A,rising,0.03,1,1,-0.06872209985,0.06872209985,draws the rule changes
+Phase 4 rule,A,rising,0.03,3,1,-0.01858085889,0.01858085889,draws the rule changes
+Phase 4 rule,A,rising,0.03,5,1,-0.001160841662,0.001160841662,draws the rule changes
+Phase 4 rule,A,rising,0.1,1,1,0.2752467795,0.2752467795,draws the rule changes
+Phase 4 rule,A,rising,0.1,3,1,-0.1948682291,0.1948682291,draws the rule changes
+Phase 4 rule,A,rising,0.1,5,1,0.1299224449,0.1299224449,draws the rule changes
+Phase 4 rule,BBB,falling (distress),0,1,4,1.665334537e-16,2.331468352e-15,draws the rule changes
+Phase 4 rule,BBB,falling (distress),0,3,4,-1.165734176e-15,1.276756478e-15,draws the rule changes
+Phase 4 rule,BBB,falling (distress),0,5,4,7.410738689e-15,9.93649607e-15,draws the rule changes
+Phase 4 rule,BBB,falling (distress),0.03,1,4,0.0005226494785,0.001646746832,draws the rule changes
+Phase 4 rule,BBB,falling (distress),0.03,3,4,-0.0004851937947,0.002673782585,draws the rule changes
+Phase 4 rule,BBB,falling (distress),0.03,5,4,0.004099870458,0.005745331131,draws the rule changes
+Phase 4 rule,BBB,falling (distress),0.1,1,4,-0.007215874937,0.007881096246,draws the rule changes
+Phase 4 rule,BBB,falling (distress),0.1,3,4,-0.001792547769,0.001803429162,draws the rule changes
+Phase 4 rule,BBB,falling (distress),0.1,5,4,0.009767074783,0.00975786483,draws the rule changes
+Phase 4 rule,BBB,flat 1%,0,1,4,0,0,draws the rule changes
+Phase 4 rule,BBB,flat 1%,0,3,4,0,0,draws the rule changes
+Phase 4 rule,BBB,flat 1%,0,5,4,0,0,draws the rule changes
+Phase 4 rule,BBB,flat 1%,0.03,1,4,-0.04283581325,0.04734732652,draws the rule changes
+Phase 4 rule,BBB,flat 1%,0.03,3,4,0.009118301887,0.00799004844,draws the rule changes
+Phase 4 rule,BBB,flat 1%,0.03,5,4,0.05426183333,0.05907712512,draws the rule changes
+Phase 4 rule,BBB,flat 1%,0.1,1,4,-0.06054646531,0.05107265908,draws the rule changes
+Phase 4 rule,BBB,flat 1%,0.1,3,4,0.00288535134,0.03221825726,draws the rule changes
+Phase 4 rule,BBB,flat 1%,0.1,5,4,0.1301384357,0.3457472687,draws the rule changes
+Phase 4 rule,BBB,rising,0,1,4,9.695831249e-08,4.988088464e-08,draws the rule changes
+Phase 4 rule,BBB,rising,0,3,4,-1.026123783e-08,3.311492025e-09,draws the rule changes
+Phase 4 rule,BBB,rising,0,5,4,1.803584837e-08,1.995814847e-09,draws the rule changes
+Phase 4 rule,BBB,rising,0.03,1,4,-0.03364236914,0.1879723982,draws the rule changes
+Phase 4 rule,BBB,rising,0.03,3,4,0.01310734343,0.02871460014,draws the rule changes
+Phase 4 rule,BBB,rising,0.03,5,4,-0.02797486774,0.01981276876,draws the rule changes
+Phase 4 rule,BBB,rising,0.1,1,4,0.2791889222,0.4123383338,draws the rule changes
+Phase 4 rule,BBB,rising,0.1,3,4,0.01670139937,0.0590512901,draws the rule changes
+Phase 4 rule,BBB,rising,0.1,5,4,0.02862350083,0.1082500308,draws the rule changes
+Phase 4 rule,unrated,falling (distress),0,1,1,-5.551115123e-16,5.551115123e-16,draws the rule changes
+Phase 4 rule,unrated,falling (distress),0,3,1,-5.551115123e-16,5.551115123e-16,draws the rule changes
+Phase 4 rule,unrated,falling (distress),0,5,1,-4.440892099e-16,4.440892099e-16,draws the rule changes
+Phase 4 rule,unrated,falling (distress),0.03,1,1,-0.002568564676,0.002568564676,draws the rule changes
+Phase 4 rule,unrated,falling (distress),0.03,3,1,0.0003889362126,0.0003889362126,draws the rule changes
+Phase 4 rule,unrated,falling (distress),0.03,5,1,-0.005954284184,0.005954284184,draws the rule changes
+Phase 4 rule,unrated,falling (distress),0.1,1,1,-0.01732262473,0.01732262473,draws the rule changes
+Phase 4 rule,unrated,falling (distress),0.1,3,1,0.005340957692,0.005340957692,draws the rule changes
+Phase 4 rule,unrated,falling (distress),0.1,5,1,-0.003592829896,0.003592829896,draws the rule changes
+Phase 4 rule,unrated,flat 1%,0,1,1,0,0,draws the rule changes
+Phase 4 rule,unrated,flat 1%,0,3,1,0,0,draws the rule changes
+Phase 4 rule,unrated,flat 1%,0,5,1,0,0,draws the rule changes
+Phase 4 rule,unrated,flat 1%,0.03,1,1,0.03965869164,0.03965869164,draws the rule changes
+Phase 4 rule,unrated,flat 1%,0.03,3,1,-0.008775524533,0.008775524533,draws the rule changes
+Phase 4 rule,unrated,flat 1%,0.03,5,1,-0.01235388735,0.01235388735,draws the rule changes
+Phase 4 rule,unrated,flat 1%,0.1,1,1,-0.1719668901,0.1719668901,draws the rule changes
+Phase 4 rule,unrated,flat 1%,0.1,3,1,0.02217115758,0.02217115758,draws the rule changes
+Phase 4 rule,unrated,flat 1%,0.1,5,1,-0.0070117118,0.0070117118,draws the rule changes
+Phase 4 rule,unrated,rising,0,1,1,1.830757768e-12,1.830757768e-12,draws the rule changes
+Phase 4 rule,unrated,rising,0,3,1,-1.720845688e-13,1.720845688e-13,draws the rule changes
+Phase 4 rule,unrated,rising,0,5,1,7.727152251e-14,7.727152251e-14,draws the rule changes
+Phase 4 rule,unrated,rising,0.03,1,1,0.04467856833,0.04467856833,draws the rule changes
+Phase 4 rule,unrated,rising,0.03,3,1,-0.0109460409,0.0109460409,draws the rule changes
+Phase 4 rule,unrated,rising,0.03,5,1,0.02262158573,0.02262158573,draws the rule changes
+Phase 4 rule,unrated,rising,0.1,1,1,-0.1627664881,0.1627664881,draws the rule changes
+Phase 4 rule,unrated,rising,0.1,3,1,-0.07587588117,0.07587588117,draws the rule changes
+Phase 4 rule,unrated,rising,0.1,5,1,0.05705103529,0.05705103529,draws the rule changes
+reach rule,A,falling (distress),0,1,1,0.005167508435,0.005167508435,draws the rule changes
+reach rule,A,falling (distress),0,3,1,-0.04163236466,0.04163236466,draws the rule changes
+reach rule,A,falling (distress),0,5,1,0.091918104,0.091918104,draws the rule changes
+reach rule,A,falling (distress),0.03,1,1,0.00467411053,0.00467411053,draws the rule changes
+reach rule,A,falling (distress),0.03,3,1,-0.04177828333,0.04177828333,draws the rule changes
+reach rule,A,falling (distress),0.03,5,1,0.09188691223,0.09188691223,draws the rule changes
+reach rule,A,falling (distress),0.1,1,1,0.006178376731,0.006178376731,draws the rule changes
+reach rule,A,falling (distress),0.1,3,1,-0.0547541104,0.0547541104,draws the rule changes
+reach rule,A,falling (distress),0.1,5,1,0.07110536132,0.07110536132,draws the rule changes
+reach rule,A,flat 1%,0,1,1,0,0,draws the rule changes
+reach rule,A,flat 1%,0,3,1,0,0,draws the rule changes
+reach rule,A,flat 1%,0,5,1,0,0,draws the rule changes
+reach rule,A,flat 1%,0.03,1,1,0.00803874729,0.00803874729,draws the rule changes
+reach rule,A,flat 1%,0.03,3,1,0.007562146891,0.007562146891,draws the rule changes
+reach rule,A,flat 1%,0.03,5,1,0.007466826811,0.007466826811,draws the rule changes
+reach rule,A,flat 1%,0.1,1,1,-0.09251764853,0.09251764853,draws the rule changes
+reach rule,A,flat 1%,0.1,3,1,-0.03410941434,0.03410941434,draws the rule changes
+reach rule,A,flat 1%,0.1,5,1,-0.02242776751,0.02242776751,draws the rule changes
+reach rule,A,rising,0,1,1,-0.1242182145,0.1242182145,draws the rule changes
+reach rule,A,rising,0,3,1,0.2697809949,0.2697809949,draws the rule changes
+reach rule,A,rising,0,5,1,-0.2317658117,0.2317658117,draws the rule changes
+reach rule,A,rising,0.03,1,1,-0.1952407228,0.1952407228,draws the rule changes
+reach rule,A,rising,0.03,3,1,0.2561790115,0.2561790115,draws the rule changes
+reach rule,A,rising,0.03,5,1,-0.2371933235,0.2371933235,draws the rule changes
+reach rule,A,rising,0.1,1,1,0.06989853732,0.06989853732,draws the rule changes
+reach rule,A,rising,0.1,3,1,0.2507112543,0.2507112543,draws the rule changes
+reach rule,A,rising,0.1,5,1,-0.2527245899,0.2527245899,draws the rule changes
+reach rule,BBB,falling (distress),0,1,4,0.009036315779,0.004171165726,draws the rule changes
+reach rule,BBB,falling (distress),0,3,4,-0.0188597021,0.01864718003,draws the rule changes
+reach rule,BBB,falling (distress),0,5,4,0.1258070048,0.1242069795,draws the rule changes
+reach rule,BBB,falling (distress),0.03,1,4,0.009526202105,0.005861189695,draws the rule changes
+reach rule,BBB,falling (distress),0.03,3,4,-0.01896821724,0.01737213357,draws the rule changes
+reach rule,BBB,falling (distress),0.03,5,4,0.1254438041,0.1264722309,draws the rule changes
+reach rule,BBB,falling (distress),0.1,1,4,0.001196687418,0.003841513607,draws the rule changes
+reach rule,BBB,falling (distress),0.1,3,4,-0.01976613019,0.0199322001,draws the rule changes
+reach rule,BBB,falling (distress),0.1,5,4,0.1275079691,0.1252503521,draws the rule changes
+reach rule,BBB,flat 1%,0,1,4,0,0,draws the rule changes
+reach rule,BBB,flat 1%,0,3,4,0,0,draws the rule changes
+reach rule,BBB,flat 1%,0,5,4,0,0,draws the rule changes
+reach rule,BBB,flat 1%,0.03,1,4,-0.05074117464,0.05251171537,draws the rule changes
+reach rule,BBB,flat 1%,0.03,3,4,0.01266961199,0.01174766316,draws the rule changes
+reach rule,BBB,flat 1%,0.03,5,4,0.02535176931,0.02287969508,draws the rule changes
+reach rule,BBB,flat 1%,0.1,1,4,-0.1032802568,0.1208880244,draws the rule changes
+reach rule,BBB,flat 1%,0.1,3,4,0.007890304201,0.02852705942,draws the rule changes
+reach rule,BBB,flat 1%,0.1,5,4,0.0301244164,0.01709797347,draws the rule changes
+reach rule,BBB,rising,0,1,4,-0.2209961864,0.1154214561,draws the rule changes
+reach rule,BBB,rising,0,3,4,0.1220507767,0.1181758719,draws the rule changes
+reach rule,BBB,rising,0,5,4,-0.3213769518,0.3190439489,draws the rule changes
+reach rule,BBB,rising,0.03,1,4,-0.2050925844,0.1912786553,draws the rule changes
+reach rule,BBB,rising,0.03,3,4,0.1232344397,0.1340465279,draws the rule changes
+reach rule,BBB,rising,0.03,5,4,-0.3213466027,0.3035173285,draws the rule changes
+reach rule,BBB,rising,0.1,1,4,0.1233061695,0.4934362539,draws the rule changes
+reach rule,BBB,rising,0.1,3,4,0.1473973632,0.1548456392,draws the rule changes
+reach rule,BBB,rising,0.1,5,4,-0.3208974129,0.3122976689,draws the rule changes
+reach rule,unrated,falling (distress),0,1,1,0.01786668023,0.01786668023,draws the rule changes
+reach rule,unrated,falling (distress),0,3,1,-0.03316764641,0.03316764641,draws the rule changes
+reach rule,unrated,falling (distress),0,5,1,0.1000460896,0.1000460896,draws the rule changes
+reach rule,unrated,falling (distress),0.03,1,1,0.01615726931,0.01615726931,draws the rule changes
+reach rule,unrated,falling (distress),0.03,3,1,-0.03437525063,0.03437525063,draws the rule changes
+reach rule,unrated,falling (distress),0.03,5,1,0.09884593182,0.09884593182,draws the rule changes
+reach rule,unrated,falling (distress),0.1,1,1,0.002581473273,0.002581473273,draws the rule changes
+reach rule,unrated,falling (distress),0.1,3,1,-0.03171095269,0.03171095269,draws the rule changes
+reach rule,unrated,falling (distress),0.1,5,1,0.108377616,0.108377616,draws the rule changes
+reach rule,unrated,flat 1%,0,1,1,0,0,draws the rule changes
+reach rule,unrated,flat 1%,0,3,1,0,0,draws the rule changes
+reach rule,unrated,flat 1%,0,5,1,0,0,draws the rule changes
+reach rule,unrated,flat 1%,0.03,1,1,0.03820241057,0.03820241057,draws the rule changes
+reach rule,unrated,flat 1%,0.03,3,1,-0.007084598743,0.007084598743,draws the rule changes
+reach rule,unrated,flat 1%,0.03,5,1,-0.0161420006,0.0161420006,draws the rule changes
+reach rule,unrated,flat 1%,0.1,1,1,-0.1557859405,0.1557859405,draws the rule changes
+reach rule,unrated,flat 1%,0.1,3,1,0.003356699384,0.003356699384,draws the rule changes
+reach rule,unrated,flat 1%,0.1,5,1,0.03518522735,0.03518522735,draws the rule changes
+reach rule,unrated,rising,0,1,1,-0.4258034375,0.4258034375,draws the rule changes
+reach rule,unrated,rising,0,3,1,0.2124984863,0.2124984863,draws the rule changes
+reach rule,unrated,rising,0,5,1,-0.2545098979,0.2545098979,draws the rule changes
+reach rule,unrated,rising,0.03,1,1,-0.4139483006,0.4139483006,draws the rule changes
+reach rule,unrated,rising,0.03,3,1,0.2179271346,0.2179271346,draws the rule changes
+reach rule,unrated,rising,0.03,5,1,-0.2515941734,0.2515941734,draws the rule changes
+reach rule,unrated,rising,0.1,1,1,-0.6901858283,0.6901858283,draws the rule changes
+reach rule,unrated,rising,0.1,3,1,0.1873166501,0.1873166501,draws the rule changes
+reach rule,unrated,rising,0.1,5,1,-0.2585173214,0.2585173214,draws the rule changes

@@ -1,0 +1,721 @@
+macro,text,value,file,column,where,agg,format,note,file_sha256
+LoanRowsDerived,"94,702",94702,phase3/sample.csv,rows,"{""step"": ""derived lambda-Q rows""}",,int,,21143b80d9f557bad49bbf24b3b4563fca04a37d429605f8ffb7bb1c92b326c5
+LoanRows,"81,058",81058,phase3/sample.csv,rows,"{""step"": ""observed at least one step""}",,int,,21143b80d9f557bad49bbf24b3b4563fca04a37d429605f8ffb7bb1c92b326c5
+LoanRowsFour,"50,496",50496,phase3/sample.csv,rows,"{""step"": ""horizon 4: observed at step 4""}",,int,,21143b80d9f557bad49bbf24b3b4563fca04a37d429605f8ffb7bb1c92b326c5
+LoanRowsOne,"77,308",77308,phase3/h1_logit.csv,rows,"{""k"": 1, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanEventsOne,407,407,phase3/h1_logit.csv,events,"{""k"": 1, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanBorrowers,"5,193",5193,phase3/h1_logit.csv,clusters,"{""k"": 1, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanOddsSdOne,2.69,2.694231898,phase3/h1_logit.csv,odds_ratio_per_sd,"{""k"": 1, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanAucOne,0.90,0.8988946572,phase3/h1_logit.csv,auc_x_alone,"{""k"": 1, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanSlopeOne,1.89,1.885126589,phase3/h1_logit.csv,beta,"{""k"": 1, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanSlopeOneLo,1.71,1.705664082,phase3/h1_logit.csv,ci_lo,"{""k"": 1, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanSlopeOneHi,2.06,2.064589095,phase3/h1_logit.csv,ci_hi,"{""k"": 1, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanRatioOne,8.1,8.0544316,phase3/summary.json,h2_pooled_base/1/ratio,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanRatioOneLo,7.2,7.178191484,phase3/summary.json,h2_pooled_base/1/ratio_lo95,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanRatioOneHi,9.2,9.151940262,phase3/summary.json,h2_pooled_base/1/ratio_hi95,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanSlopeTwo,1.66,1.658765007,phase3/h1_logit.csv,beta,"{""k"": 2, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanSlopeTwoLo,1.46,1.462440781,phase3/h1_logit.csv,ci_lo,"{""k"": 2, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanSlopeTwoHi,1.86,1.855089233,phase3/h1_logit.csv,ci_hi,"{""k"": 2, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanRatioTwo,7.7,7.685859686,phase3/summary.json,h2_pooled_base/2/ratio,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanRatioTwoLo,6.8,6.838995953,phase3/summary.json,h2_pooled_base/2/ratio_lo95,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanRatioTwoHi,8.8,8.768479323,phase3/summary.json,h2_pooled_base/2/ratio_hi95,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanSlopeThree,1.59,1.591222727,phase3/h1_logit.csv,beta,"{""k"": 3, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanSlopeThreeLo,1.37,1.371444873,phase3/h1_logit.csv,ci_lo,"{""k"": 3, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanSlopeThreeHi,1.81,1.811000581,phase3/h1_logit.csv,ci_hi,"{""k"": 3, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanRatioThree,7.4,7.3508797,phase3/summary.json,h2_pooled_base/3/ratio,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanRatioThreeLo,6.5,6.518317451,phase3/summary.json,h2_pooled_base/3/ratio_lo95,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanRatioThreeHi,8.4,8.448406328,phase3/summary.json,h2_pooled_base/3/ratio_hi95,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanSlopeFour,1.35,1.346736183,phase3/h1_logit.csv,beta,"{""k"": 4, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanSlopeFourLo,1.12,1.121384797,phase3/h1_logit.csv,ci_lo,"{""k"": 4, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanSlopeFourHi,1.57,1.572087569,phase3/h1_logit.csv,ci_hi,"{""k"": 4, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+LoanRatioFour,7.0,7.040422883,phase3/summary.json,h2_pooled_base/4/ratio,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanRatioFourLo,6.3,6.252246453,phase3/summary.json,h2_pooled_base/4/ratio_lo95,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanRatioFourHi,8.2,8.157479002,phase3/summary.json,h2_pooled_base/4/ratio_hi95,{},,d1,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LoanRatioBktFourEight,23.9,23.90814258,phase3/h2_by_bucket.csv,ratio,"{""bucket_lo"": 0.04, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktFourEightLo,13.4,13.40388605,phase3/h2_by_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.04, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktFourEightHi,64.9,64.90070277,phase3/h2_by_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.04, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanEventsBktFourEight,13,13,phase3/h2_by_bucket.csv,events_through_k,"{""bucket_lo"": 0.04, ""k"": 4}",,int,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktEightSixteen,21.2,21.19231721,phase3/h2_by_bucket.csv,ratio,"{""bucket_lo"": 0.08, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktEightSixteenLo,16.9,16.87409105,phase3/h2_by_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.08, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktEightSixteenHi,27.9,27.85808085,phase3/h2_by_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.08, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanEventsBktEightSixteen,227,227,phase3/h2_by_bucket.csv,events_through_k,"{""bucket_lo"": 0.08, ""k"": 4}",,int,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktSixteenThirtyTwo,4.8,4.804149993,phase3/h2_by_bucket.csv,ratio,"{""bucket_lo"": 0.16, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktSixteenThirtyTwoLo,4.0,4.049848377,phase3/h2_by_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.16, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktSixteenThirtyTwoHi,5.8,5.812657619,phase3/h2_by_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.16, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanEventsBktSixteenThirtyTwo,635,635,phase3/h2_by_bucket.csv,events_through_k,"{""bucket_lo"": 0.16, ""k"": 4}",,int,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktThirtyTwoUp,3.3,3.305335815,phase3/h2_by_bucket.csv,ratio,"{""bucket_lo"": 0.32, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktThirtyTwoUpLo,2.7,2.733252394,phase3/h2_by_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.32, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanRatioBktThirtyTwoUpHi,4.1,4.066057301,phase3/h2_by_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.32, ""k"": 4}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LoanEventsBktThirtyTwoUp,633,633,phase3/h2_by_bucket.csv,events_through_k,"{""bucket_lo"": 0.32, ""k"": 4}",,int,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+LateCellsBelowOne,0,0,phase3/summary.json,late_test_cells_below_1,{},,int,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LateCells,8,8,phase3/summary.json,late_test_cells,{},,int,,20aa1cde0691bb4bf36f3b17623e317a9fff23f6190aa85444fb7ef228d96874
+LateLowest,3.03,3.029563954,phase3/h2_late_test.csv,ratio,"{""bucket_lo"": 0.32, ""k"": 1}",,d2,,260e5d3070b4e55e79aa1afed3aaf5fe6d330c3f698c2f14cd4b39a5aaf62276
+LateLowestLo,2.52,2.519679389,phase3/h2_late_test.csv,ratio_lo95,"{""bucket_lo"": 0.32, ""k"": 1}",,d2,,260e5d3070b4e55e79aa1afed3aaf5fe6d330c3f698c2f14cd4b39a5aaf62276
+LateLowestHi,3.63,3.626566327,phase3/h2_late_test.csv,ratio_hi95,"{""bucket_lo"": 0.32, ""k"": 1}",,d2,,260e5d3070b4e55e79aa1afed3aaf5fe6d330c3f698c2f14cd4b39a5aaf62276
+LoanMeanImplied,16.7,0.1673693291,phase8/components_ratio_pooled.csv,mean_lq,"{""k"": 4, ""variant"": ""base (Phase 3)""}",,pct1,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+LoanRealizedFour,2.3,0.02349228149,phase8/components_ratio_pooled.csv,realized_pd,"{""k"": 4, ""variant"": ""base (Phase 3)""}",,pct1,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+LoanMeanMark,0.982,0.9815040281,phase8/components_ratio_pooled.csv,mean_mark,"{""k"": 4, ""variant"": ""base (Phase 3)""}",,d3,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+BondIssuerMonths,"24,809",24809,phase4/summary.json,issuer_months,{},,int,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondIssuers,187,187,phase4/summary.json,issuers,{},,int,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondDefaultsSeen,1,1,phase4/summary.json,benchmark_sanity/benchmark_defaults_broad_2014_2025,{},,int,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondDefaultsModel,0.26,0.2580176307,phase4/summary.json,benchmark_sanity/expected_defaults_from_model,{},,d2,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioOne,18.0,18.03484146,phase4/summary.json,h3_pooled_base/1y/ratio,{},,d1,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioOneLo,13.2,13.19844074,phase4/summary.json,h3_pooled_base/1y/ratio_lo95,{},,d1,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioOneHi,23.9,23.87205644,phase4/summary.json,h3_pooled_base/1y/ratio_hi95,{},,d1,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioNoBoundOne,13.8,13.78347432,phase8/curveid_bond_ratio.csv,ratio,"{""horizon"": ""1y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,d1,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+BondRatioNoBoundOneLo,10.5,10.54995778,phase8/curveid_bond_ratio.csv,ratio_lo95,"{""horizon"": ""1y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,d1,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+BondRatioNoBoundOneHi,17.7,17.6727712,phase8/curveid_bond_ratio.csv,ratio_hi95,"{""horizon"": ""1y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,d1,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+BondRatioThree,4.9,4.918013779,phase4/summary.json,h3_pooled_base/3y/ratio,{},,d1,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioThreeLo,3.9,3.944013295,phase4/summary.json,h3_pooled_base/3y/ratio_lo95,{},,d1,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioThreeHi,6.1,6.063320256,phase4/summary.json,h3_pooled_base/3y/ratio_hi95,{},,d1,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioNoBoundThree,5.3,5.298055947,phase8/curveid_bond_ratio.csv,ratio,"{""horizon"": ""3y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,d1,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+BondRatioNoBoundThreeLo,4.3,4.265079164,phase8/curveid_bond_ratio.csv,ratio_lo95,"{""horizon"": ""3y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,d1,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+BondRatioNoBoundThreeHi,6.5,6.482778935,phase8/curveid_bond_ratio.csv,ratio_hi95,"{""horizon"": ""3y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,d1,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+BondRatioFive,6.7,6.745823462,phase4/summary.json,h3_pooled_base/5y/ratio,{},,d1,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioFiveLo,5.5,5.508823735,phase4/summary.json,h3_pooled_base/5y/ratio_lo95,{},,d1,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioFiveHi,8.1,8.106732136,phase4/summary.json,h3_pooled_base/5y/ratio_hi95,{},,d1,,fb8b95dc66a88890e33c5edde0cbbb09929910cd04ae71bba47ddeb5562a0811
+BondRatioNoBoundFive,6.9,6.851548423,phase8/curveid_bond_ratio.csv,ratio,"{""horizon"": ""5y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,d1,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+BondRatioNoBoundFiveLo,5.6,5.57238975,phase8/curveid_bond_ratio.csv,ratio_lo95,"{""horizon"": ""5y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,d1,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+BondRatioNoBoundFiveHi,8.3,8.280309556,phase8/curveid_bond_ratio.csv,ratio_hi95,"{""horizon"": ""5y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,d1,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+BondNoBoundMonths,"14,549",14549,phase8/curveid_bond_ratio.csv,issuer_months,"{""horizon"": ""1y"", ""rating_group"": null, ""rule"": ""Phase 4 rule"", ""sample"": ""fits at a bound out""}",,int,,18335c6cfb2c526e09315b8961aaa000532902fbf11d94c72dd69ac085ac1c61
+LoanVsBondLoan,7.0,7.040422883,phase4/h2_vs_bonds.csv,loan_ratio_1y,"{""comparison"": ""pooled""}",,d1,,649b638706697777d88f426534ff8ea55765d70642aedb2df2229d11fea85506
+LoanVsBondBond,18.0,18.03484146,phase4/h2_vs_bonds.csv,bond_ratio_1y,"{""comparison"": ""pooled""}",,d1,,649b638706697777d88f426534ff8ea55765d70642aedb2df2229d11fea85506
+LoanVsBondLogGap,\ensuremath{-}0.94,-0.9406372865,phase4/h2_vs_bonds.csv,log_diff,"{""comparison"": ""pooled""}",,d2,,649b638706697777d88f426534ff8ea55765d70642aedb2df2229d11fea85506
+LoanVsBondLogGapLo,\ensuremath{-}1.24,-1.23946389,phase4/h2_vs_bonds.csv,log_diff_lo95,"{""comparison"": ""pooled""}",,d2,,649b638706697777d88f426534ff8ea55765d70642aedb2df2229d11fea85506
+LoanVsBondLogGapHi,\ensuremath{-}0.62,-0.6210841776,phase4/h2_vs_bonds.csv,log_diff_hi95,"{""comparison"": ""pooled""}",,d2,,649b638706697777d88f426534ff8ea55765d70642aedb2df2229d11fea85506
+BreachRows,302,302,phase5/summary.json,rows,{},,int,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+BreachFunds,22,22,phase5/summary.json,funds,{},,int,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+BreachWritedown,0.14,0.1378742047,phase5/summary.json,base/writedown_pts/coef,{},,d2,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+BreachWritedownLo,\ensuremath{-}0.17,-0.1683121698,phase5/summary.json,base/writedown_pts/lo95,{},,d2,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+BreachWritedownHi,0.44,0.4440605792,phase5/summary.json,base/writedown_pts/hi95,{},,d2,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+BreachWritedownP,0.35,0.3504350435,phase5/summary.json,base/writedown_pts/p_boot,{},,p,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+BreachNewNa,0.0039,0.003923436703,phase5/summary.json,base/new_na_rate/coef,{},,d4,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+BreachNewNaLo,\ensuremath{-}0.0073,-0.007312866211,phase5/summary.json,base/new_na_rate/lo95,{},,d4,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+BreachNewNaHi,0.0152,0.01515973962,phase5/summary.json,base/new_na_rate/hi95,{},,d4,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+BreachNewNaP,0.44,0.4382438244,phase5/summary.json,base/new_na_rate/p_boot,{},,p,,f4ee253526e4025c04cad779f4e0bb51739e094c3a9ca082b4efc6e203552cc2
+RankNotesBreach,0.16,0.1636631614,phase6/h5_rank.csv,mean_rho,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesBreachLo,\ensuremath{-}0.04,-0.04254255162,phase6/h5_rank.csv,lo95,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesBreachHi,0.37,0.3724461832,phase6/h5_rank.csv,hi95,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesBreachP,0.12,0.1188,phase6/h5_rank.csv,p_perm,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""base""}",,p,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesMarks,0.05,0.0460384026,phase6/h5_rank.csv,mean_rho,"{""a"": ""note_lq_5y"", ""b"": ""mark_lq"", ""sample"": ""listed"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesMarksLo,\ensuremath{-}0.17,-0.1748120991,phase6/h5_rank.csv,lo95,"{""a"": ""note_lq_5y"", ""b"": ""mark_lq"", ""sample"": ""listed"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesMarksHi,0.28,0.2833194712,phase6/h5_rank.csv,hi95,"{""a"": ""note_lq_5y"", ""b"": ""mark_lq"", ""sample"": ""listed"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesMarksP,0.39,0.3879,phase6/h5_rank.csv,p_perm,"{""a"": ""note_lq_5y"", ""b"": ""mark_lq"", ""sample"": ""listed"", ""spec"": ""base""}",,p,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankBreachMarks,0.17,0.1679459247,phase6/h5_rank.csv,mean_rho,"{""a"": ""breach_1y"", ""b"": ""mark_lq"", ""sample"": ""listed"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankBreachMarksLo,\ensuremath{-}0.20,-0.1970705546,phase6/h5_rank.csv,lo95,"{""a"": ""breach_1y"", ""b"": ""mark_lq"", ""sample"": ""listed"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankBreachMarksHi,0.52,0.5225726262,phase6/h5_rank.csv,hi95,"{""a"": ""breach_1y"", ""b"": ""mark_lq"", ""sample"": ""listed"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankBreachMarksP,0.15,0.1528,phase6/h5_rank.csv,p_perm,"{""a"": ""breach_1y"", ""b"": ""mark_lq"", ""sample"": ""listed"", ""spec"": ""base""}",,p,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesBreachLate,0.26,0.2591224187,phase6/h5_rank.csv,mean_rho,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""from 2023Q4""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesBreachLateLo,0.00,-0.001644442065,phase6/h5_rank.csv,lo95,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""from 2023Q4""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesBreachLateHi,0.48,0.4805174868,phase6/h5_rank.csv,hi95,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""from 2023Q4""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+RankNotesBreachLateP,0.044,0.0435,phase6/h5_rank.csv,p_perm,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""from 2023Q4""}",,p,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+LeadNotes,\ensuremath{-}0.010,-0.009607341887,phase6/h5_lead.csv,coef,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""note_lq_5y"", ""y"": ""mark_lq""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadNotesLo,\ensuremath{-}0.039,-0.03933983916,phase6/h5_lead.csv,lo95,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""note_lq_5y"", ""y"": ""mark_lq""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadNotesHi,0.020,0.02012515539,phase6/h5_lead.csv,hi95,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""note_lq_5y"", ""y"": ""mark_lq""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadNotesP,0.84,0.8440844084,phase6/h5_lead.csv,p_boot,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""note_lq_5y"", ""y"": ""mark_lq""}",,p,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadBreach,\ensuremath{-}0.025,-0.02519181787,phase6/h5_lead.csv,coef,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""breach_1y"", ""y"": ""mark_lq""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadBreachLo,\ensuremath{-}0.058,-0.05848028731,phase6/h5_lead.csv,lo95,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""breach_1y"", ""y"": ""mark_lq""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadBreachHi,0.008,0.008096651565,phase6/h5_lead.csv,hi95,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""breach_1y"", ""y"": ""mark_lq""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadBreachP,0.20,0.200520052,phase6/h5_lead.csv,p_boot,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""breach_1y"", ""y"": ""mark_lq""}",,p,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadMarksNotes,\ensuremath{-}0.011,-0.01122171042,phase6/h5_lead.csv,coef,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""mark_lq"", ""y"": ""note_lq_5y""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadMarksNotesLo,\ensuremath{-}0.054,-0.05405160592,phase6/h5_lead.csv,lo95,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""mark_lq"", ""y"": ""note_lq_5y""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadMarksNotesHi,0.032,0.03160818508,phase6/h5_lead.csv,hi95,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""mark_lq"", ""y"": ""note_lq_5y""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+LeadMarksNotesP,0.67,0.6745674567,phase6/h5_lead.csv,p_boot,"{""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""mark_lq"", ""y"": ""note_lq_5y""}",,p,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+BankRet,0.00023,0.0002288999682,phase7/banks_summary.json,returns_base/coef,{},,d5,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankRetLo,\ensuremath{-}0.00013,-0.0001271766751,phase7/banks_summary.json,returns_base/lo,{},,d5,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankRetHi,0.00058,0.0005849766114,phase7/banks_summary.json,returns_base/hi,{},,d5,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankRetP,0.20,0.202120212,phase7/banks_summary.json,returns_base/p,{},,p,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankRetRows,"38,593",38593,phase7/banks_summary.json,returns_base/n,{},,int,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankCount,169,169,phase7/banks_summary.json,returns_base/banks,{},,int,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankWeeks,254,254,phase7/banks_summary.json,returns_base/weeks,{},,int,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankCds,0.032,0.0319945845,phase7/banks_summary.json,cds_base/coef,{},,d3,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankCdsLo,\ensuremath{-}0.069,-0.06935658953,phase7/banks_summary.json,cds_base/lo,{},,d3,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankCdsHi,0.133,0.1333457585,phase7/banks_summary.json,cds_base/hi,{},,d3,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankCdsP,0.54,0.5411541154,phase7/banks_summary.json,cds_base/p,{},,p,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+BankCdsCount,25,25,phase7/banks_summary.json,cds_base/banks,{},,int,,230e04fc4d03680612c5df18142044c09060508e82630d90c35412b1026b84c4
+MarksWithin,0.02,0.02178698821,phase7/h7_marks.csv,coef,"{""sample"": ""within"", ""spec"": ""base""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksWithinLo,\ensuremath{-}0.09,-0.09437769432,phase7/h7_marks.csv,lo,"{""sample"": ""within"", ""spec"": ""base""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksWithinHi,0.14,0.1379516707,phase7/h7_marks.csv,hi,"{""sample"": ""within"", ""spec"": ""base""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksWithinP,0.67,0.6733673367,phase7/h7_marks.csv,p,"{""sample"": ""within"", ""spec"": ""base""}",,p,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksWithinRows,"36,165",36165,phase7/h7_marks.csv,n,"{""sample"": ""within"", ""spec"": ""base""}",,int,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksWithinManagers,9,9,phase7/h7_marks.csv,managers,"{""sample"": ""within"", ""spec"": ""base""}",,int,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksWithinFunds,19,19,phase7/h7_marks.csv,funds,"{""sample"": ""within"", ""spec"": ""base""}",,int,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksWithinRawGap,0.05,0.05188522227,phase7/h7_marks.csv,raw_gap,"{""sample"": ""within"", ""spec"": ""base""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksAcross,0.11,0.1112764705,phase7/h7_marks.csv,coef,"{""sample"": ""across"", ""spec"": ""base""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksAcrossLo,\ensuremath{-}0.23,-0.2308525175,phase7/h7_marks.csv,lo,"{""sample"": ""across"", ""spec"": ""base""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksAcrossHi,0.45,0.4500118533,phase7/h7_marks.csv,hi,"{""sample"": ""across"", ""spec"": ""base""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksAcrossP,0.48,0.4849484948,phase7/h7_marks.csv,p,"{""sample"": ""across"", ""spec"": ""base""}",,p,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksAcrossRows,"16,417",16417,phase7/h7_marks.csv,n,"{""sample"": ""across"", ""spec"": ""base""}",,int,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksAcrossManagers,23,23,phase7/h7_marks.csv,managers,"{""sample"": ""across"", ""spec"": ""base""}",,int,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksAcrossFunds,33,33,phase7/h7_marks.csv,funds,"{""sample"": ""across"", ""spec"": ""base""}",,int,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+MarksAcrossRawGap,0.42,0.4232106043,phase7/h7_marks.csv,raw_gap,"{""sample"": ""across"", ""spec"": ""base""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+DisSlope,0.017,0.01688372254,phase8/disagree.csv,beta,"{""k"": 1, ""spec"": ""base""}",,d3,,70d10b2f38a395b03eeebf517d168afd13796d94132624b55c3d2b1d3213fb89
+DisSlopeLo,\ensuremath{-}0.028,-0.02835201918,phase8/disagree.csv,ci_lo,"{""k"": 1, ""spec"": ""base""}",,d3,,70d10b2f38a395b03eeebf517d168afd13796d94132624b55c3d2b1d3213fb89
+DisSlopeHi,0.071,0.07130838031,phase8/disagree.csv,ci_hi,"{""k"": 1, ""spec"": ""base""}",,d3,,70d10b2f38a395b03eeebf517d168afd13796d94132624b55c3d2b1d3213fb89
+DisP,0.33,0.3303303303,phase8/disagree.csv,p,"{""k"": 1, ""spec"": ""base""}",,p,,70d10b2f38a395b03eeebf517d168afd13796d94132624b55c3d2b1d3213fb89
+DisOddsSd,1.05,1.047936598,phase8/disagree.csv,odds_ratio_per_sd,"{""k"": 1, ""spec"": ""base""}",,d2,,70d10b2f38a395b03eeebf517d168afd13796d94132624b55c3d2b1d3213fb89
+DisRows,"10,251",10251,phase8/disagree.csv,rows,"{""k"": 1, ""spec"": ""base""}",,int,,70d10b2f38a395b03eeebf517d168afd13796d94132624b55c3d2b1d3213fb89
+DisEvents,86,86,phase8/disagree.csv,events,"{""k"": 1, ""spec"": ""base""}",,int,,70d10b2f38a395b03eeebf517d168afd13796d94132624b55c3d2b1d3213fb89
+DisGateSize,4.0,0.04,phase8/disagree_sim_checks.csv,rate,"{""check"": ""size (slope 0, borrower effect)"", ""method"": ""firth, warp-speed borrower resample""}",,pct1,,3e6abe262b1df6721f214ff3eb8d883e102d7cfcea1b9e33f9019ce7fb2bad74
+DisGateCover,94.2,0.942,phase8/disagree_sim_checks.csv,rate,"{""check"": ""coverage (planted slope)"", ""method"": ""firth, warp-speed borrower resample""}",,pct1,,3e6abe262b1df6721f214ff3eb8d883e102d7cfcea1b9e33f9019ce7fb2bad74
+DisGateMdeOdds,1.25,1.250588745,phase8/disagree_sim_checks.csv,rate,"{""check"": ""smallest detectable odds ratio per SD of D"", ""method"": ""firth, warp-speed borrower resample""}",,d2,,3e6abe262b1df6721f214ff3eb8d883e102d7cfcea1b9e33f9019ce7fb2bad74
+BroadNaRatio,7.0,7.040422883,phase8/broad_ratio_pooled.csv,ratio,"{""event_set"": ""non-accrual (Phase 3)"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadNaRatioLo,6.3,6.252246453,phase8/broad_ratio_pooled.csv,ratio_lo95,"{""event_set"": ""non-accrual (Phase 3)"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadNaRatioHi,8.2,8.157479002,phase8/broad_ratio_pooled.csv,ratio_hi95,"{""event_set"": ""non-accrual (Phase 3)"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadNaEvents,"1,521",1521,phase8/broad_ratio_pooled.csv,events_through_k,"{""event_set"": ""non-accrual (Phase 3)"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,int,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadPikRatio,5.4,5.423466858,phase8/broad_ratio_pooled.csv,ratio,"{""event_set"": ""non-accrual + PIK switch"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadPikRatioLo,4.9,4.88367837,phase8/broad_ratio_pooled.csv,ratio_lo95,"{""event_set"": ""non-accrual + PIK switch"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadPikRatioHi,6.1,6.145145631,phase8/broad_ratio_pooled.csv,ratio_hi95,"{""event_set"": ""non-accrual + PIK switch"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadPikEvents,"1,912",1912,phase8/broad_ratio_pooled.csv,events_through_k,"{""event_set"": ""non-accrual + PIK switch"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,int,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadRatio,3.8,3.750598197,phase8/broad_ratio_pooled.csv,ratio,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadRatioLo,3.4,3.421073349,phase8/broad_ratio_pooled.csv,ratio_lo95,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadRatioHi,4.1,4.113313793,phase8/broad_ratio_pooled.csv,ratio_hi95,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadEvents,"2,847",2847,phase8/broad_ratio_pooled.csv,events_through_k,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,int,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadEightyRatio,5.1,5.120577464,phase8/broad_ratio_pooled.csv,ratio,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.8}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadEightyRatioLo,4.6,4.620505975,phase8/broad_ratio_pooled.csv,ratio_lo95,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.8}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadEightyRatioHi,5.7,5.687939006,phase8/broad_ratio_pooled.csv,ratio_hi95,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.8}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadEightyEvents,"2,117",2117,phase8/broad_ratio_pooled.csv,events_through_k,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.8}",,int,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadFinalRatio,3.9,3.868559181,phase8/broad_ratio_pooled.csv,ratio,"{""event_set"": ""broad"", ""exits"": ""final"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadFinalRatioLo,3.5,3.537552904,phase8/broad_ratio_pooled.csv,ratio_lo95,"{""event_set"": ""broad"", ""exits"": ""final"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadFinalRatioHi,4.2,4.240695014,phase8/broad_ratio_pooled.csv,ratio_hi95,"{""event_set"": ""broad"", ""exits"": ""final"", ""k"": 4, ""mark_below"": 0.9}",,d1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadFinalEvents,"2,764",2764,phase8/broad_ratio_pooled.csv,events_through_k,"{""event_set"": ""broad"", ""exits"": ""final"", ""k"": 4, ""mark_below"": 0.9}",,int,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadRealized,4.4,0.04355398148,phase8/broad_ratio_pooled.csv,realized_pd,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,pct1,,9915cb7955b6701c28206200105a18494d571a629204d34e72b1e8c45f6492b4
+BroadPikSlopeOne,2.08,2.082668259,phase8/broad_logit.csv,beta,"{""event_set"": ""non-accrual + PIK switch"", ""exits"": ""any"", ""k"": 1, ""mark_below"": 0.9}",,d2,,770c3865ad57a66fa009deb9971782e890d1db1522446c0c21d3adeb2270850f
+BroadPikSlopeOneLo,1.89,1.890978939,phase8/broad_logit.csv,ci_lo,"{""event_set"": ""non-accrual + PIK switch"", ""exits"": ""any"", ""k"": 1, ""mark_below"": 0.9}",,d2,,770c3865ad57a66fa009deb9971782e890d1db1522446c0c21d3adeb2270850f
+BroadPikSlopeOneHi,2.27,2.27435758,phase8/broad_logit.csv,ci_hi,"{""event_set"": ""non-accrual + PIK switch"", ""exits"": ""any"", ""k"": 1, ""mark_below"": 0.9}",,d2,,770c3865ad57a66fa009deb9971782e890d1db1522446c0c21d3adeb2270850f
+BroadSlopeFour,1.60,1.604686024,phase8/broad_logit.csv,beta,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d2,,770c3865ad57a66fa009deb9971782e890d1db1522446c0c21d3adeb2270850f
+BroadSlopeFourLo,1.37,1.366437566,phase8/broad_logit.csv,ci_lo,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d2,,770c3865ad57a66fa009deb9971782e890d1db1522446c0c21d3adeb2270850f
+BroadSlopeFourHi,1.84,1.842934483,phase8/broad_logit.csv,ci_hi,"{""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d2,,770c3865ad57a66fa009deb9971782e890d1db1522446c0c21d3adeb2270850f
+BroadBktFourEight,16.2,16.22829068,phase8/broad_ratio_bucket.csv,ratio,"{""bucket_lo"": 0.04, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktFourEightLo,10.0,9.979226895,phase8/broad_ratio_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.04, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktFourEightHi,36.8,36.79385077,phase8/broad_ratio_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.04, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktEightSixteen,11.5,11.47117367,phase8/broad_ratio_bucket.csv,ratio,"{""bucket_lo"": 0.08, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktEightSixteenLo,9.6,9.6481871,phase8/broad_ratio_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.08, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktEightSixteenHi,13.7,13.66148684,phase8/broad_ratio_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.08, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktSixteenThirtyTwo,2.4,2.388650938,phase8/broad_ratio_bucket.csv,ratio,"{""bucket_lo"": 0.16, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktSixteenThirtyTwoLo,2.1,2.113944341,phase8/broad_ratio_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.16, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktSixteenThirtyTwoHi,2.7,2.707942907,phase8/broad_ratio_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.16, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktThirtyTwoUp,1.7,1.683147275,phase8/broad_ratio_bucket.csv,ratio,"{""bucket_lo"": 0.32, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktThirtyTwoUpLo,1.4,1.4253747,phase8/broad_ratio_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.32, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadBktThirtyTwoUpHi,2.0,1.95620517,phase8/broad_ratio_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.32, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.9}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadEightyBktThirtyTwoUp,2.0,2.011991217,phase8/broad_ratio_bucket.csv,ratio,"{""bucket_lo"": 0.32, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.8}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadEightyBktThirtyTwoUpLo,1.7,1.744854887,phase8/broad_ratio_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.32, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.8}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+BroadEightyBktThirtyTwoUpHi,2.3,2.326767906,phase8/broad_ratio_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.32, ""event_set"": ""broad"", ""exits"": ""any"", ""k"": 4, ""mark_below"": 0.8}",,d1,,92925d631e26728c5251f180f13fc301464225a2931ec6bc5eb11d32ff9691d6
+CifKm,2.35,0.02349228149,phase8/broad_cif.csv,km,"{""competing"": ""exits with last mark at or above 0.90"", ""k"": 4}",,pct2,,add2fe611d19f85c50e5be5ecd4764c2a322bfe955a6f8e6f0cd8d6081cf60df
+CifKmLo,2.01,0.02008806918,phase8/broad_cif.csv,km_lo95,"{""competing"": ""exits with last mark at or above 0.90"", ""k"": 4}",,pct2,,add2fe611d19f85c50e5be5ecd4764c2a322bfe955a6f8e6f0cd8d6081cf60df
+CifKmHi,2.68,0.02680647367,phase8/broad_cif.csv,km_hi95,"{""competing"": ""exits with last mark at or above 0.90"", ""k"": 4}",,pct2,,add2fe611d19f85c50e5be5ecd4764c2a322bfe955a6f8e6f0cd8d6081cf60df
+CifAj,2.02,0.02023086906,phase8/broad_cif.csv,aj,"{""competing"": ""exits with last mark at or above 0.90"", ""k"": 4}",,pct2,,add2fe611d19f85c50e5be5ecd4764c2a322bfe955a6f8e6f0cd8d6081cf60df
+CifAjLo,1.73,0.01730099338,phase8/broad_cif.csv,aj_lo95,"{""competing"": ""exits with last mark at or above 0.90"", ""k"": 4}",,pct2,,add2fe611d19f85c50e5be5ecd4764c2a322bfe955a6f8e6f0cd8d6081cf60df
+CifAjHi,2.31,0.02305839993,phase8/broad_cif.csv,aj_hi95,"{""competing"": ""exits with last mark at or above 0.90"", ""k"": 4}",,pct2,,add2fe611d19f85c50e5be5ecd4764c2a322bfe955a6f8e6f0cd8d6081cf60df
+CifCompeting,20.6,0.2056726624,phase8/broad_cif.csv,aj_competing,"{""competing"": ""exits with last mark at or above 0.90"", ""k"": 4}",,pct1,,add2fe611d19f85c50e5be5ecd4764c2a322bfe955a6f8e6f0cd8d6081cf60df
+CifAjEveryExit,2.00,0.0200208036,phase8/broad_cif.csv,aj,"{""competing"": ""every exit"", ""k"": 4}",,pct2,,add2fe611d19f85c50e5be5ecd4764c2a322bfe955a6f8e6f0cd8d6081cf60df
+MatShorterRatio,7.8,7.765819838,phase8/maturity_ratio_pooled.csv,ratio,"{""k"": 4, ""maturities"": ""all"", ""shift_years"": -1}",,d1,,1198205fb9bfdd665b3bba6dd5ae6bcdc4c075273d07d65a6c60bc122d5ef9ad
+MatShorterRatioLo,6.9,6.901596363,phase8/maturity_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""maturities"": ""all"", ""shift_years"": -1}",,d1,,1198205fb9bfdd665b3bba6dd5ae6bcdc4c075273d07d65a6c60bc122d5ef9ad
+MatShorterRatioHi,9.0,8.972599598,phase8/maturity_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""maturities"": ""all"", ""shift_years"": -1}",,d1,,1198205fb9bfdd665b3bba6dd5ae6bcdc4c075273d07d65a6c60bc122d5ef9ad
+MatShorterImplied,18.5,0.1846139185,phase8/maturity_ratio_pooled.csv,mean_lq,"{""k"": 4, ""maturities"": ""all"", ""shift_years"": -1}",,pct1,,1198205fb9bfdd665b3bba6dd5ae6bcdc4c075273d07d65a6c60bc122d5ef9ad
+MatShorterSlope,1.60,1.600217725,phase8/maturity_logit.csv,beta,"{""k"": 1, ""maturities"": ""all"", ""shift_years"": -1}",,d2,,f0ef3b7a74a16e4ba150b1f9ce252073819755d45953b9a4a09a5464f2ab6d66
+MatShorterSlopeLo,1.46,1.455357734,phase8/maturity_logit.csv,ci_lo,"{""k"": 1, ""maturities"": ""all"", ""shift_years"": -1}",,d2,,f0ef3b7a74a16e4ba150b1f9ce252073819755d45953b9a4a09a5464f2ab6d66
+MatShorterSlopeHi,1.75,1.745077715,phase8/maturity_logit.csv,ci_hi,"{""k"": 1, ""maturities"": ""all"", ""shift_years"": -1}",,d2,,f0ef3b7a74a16e4ba150b1f9ce252073819755d45953b9a4a09a5464f2ab6d66
+MatShorterOddsSd,2.55,2.549308397,phase8/maturity_logit.csv,odds_ratio_per_sd,"{""k"": 1, ""maturities"": ""all"", ""shift_years"": -1}",,d2,,f0ef3b7a74a16e4ba150b1f9ce252073819755d45953b9a4a09a5464f2ab6d66
+MatLongerRatio,6.8,6.799215125,phase8/maturity_ratio_pooled.csv,ratio,"{""k"": 4, ""maturities"": ""all"", ""shift_years"": 1}",,d1,,1198205fb9bfdd665b3bba6dd5ae6bcdc4c075273d07d65a6c60bc122d5ef9ad
+MatLongerRatioLo,6.0,6.019900122,phase8/maturity_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""maturities"": ""all"", ""shift_years"": 1}",,d1,,1198205fb9bfdd665b3bba6dd5ae6bcdc4c075273d07d65a6c60bc122d5ef9ad
+MatLongerRatioHi,7.9,7.872249385,phase8/maturity_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""maturities"": ""all"", ""shift_years"": 1}",,d1,,1198205fb9bfdd665b3bba6dd5ae6bcdc4c075273d07d65a6c60bc122d5ef9ad
+MatLongerImplied,16.2,0.1616351876,phase8/maturity_ratio_pooled.csv,mean_lq,"{""k"": 4, ""maturities"": ""all"", ""shift_years"": 1}",,pct1,,1198205fb9bfdd665b3bba6dd5ae6bcdc4c075273d07d65a6c60bc122d5ef9ad
+MatLongerSlope,1.98,1.980675084,phase8/maturity_logit.csv,beta,"{""k"": 1, ""maturities"": ""all"", ""shift_years"": 1}",,d2,,f0ef3b7a74a16e4ba150b1f9ce252073819755d45953b9a4a09a5464f2ab6d66
+MatLongerSlopeLo,1.78,1.776877305,phase8/maturity_logit.csv,ci_lo,"{""k"": 1, ""maturities"": ""all"", ""shift_years"": 1}",,d2,,f0ef3b7a74a16e4ba150b1f9ce252073819755d45953b9a4a09a5464f2ab6d66
+MatLongerSlopeHi,2.18,2.184472862,phase8/maturity_logit.csv,ci_hi,"{""k"": 1, ""maturities"": ""all"", ""shift_years"": 1}",,d2,,f0ef3b7a74a16e4ba150b1f9ce252073819755d45953b9a4a09a5464f2ab6d66
+MatLongerOddsSd,2.72,2.717132852,phase8/maturity_logit.csv,odds_ratio_per_sd,"{""k"": 1, ""maturities"": ""all"", ""shift_years"": 1}",,d2,,f0ef3b7a74a16e4ba150b1f9ce252073819755d45953b9a4a09a5464f2ab6d66
+TwoWaySeBorrower,0.0916,0.09156250316,phase8/inference_two_way.csv,se_borrower,"{""k"": 1, ""spec"": ""base""}",,d4,,e8a769ebc98dd4a4cee4d662b9932d3587f42a42b8ffd56b87abd16f6b6b92a2
+TwoWaySe,0.0936,0.09360861127,phase8/inference_two_way.csv,se_two_way,"{""k"": 1, ""spec"": ""base""}",,d4,,e8a769ebc98dd4a4cee4d662b9932d3587f42a42b8ffd56b87abd16f6b6b92a2
+TwoWaySeRatioMin,0.97,0.9728862449,phase8/inference_two_way.csv,se_ratio,{},min,d2,,e8a769ebc98dd4a4cee4d662b9932d3587f42a42b8ffd56b87abd16f6b6b92a2
+TwoWaySeRatioMax,1.05,1.053796362,phase8/inference_two_way.csv,se_ratio,{},max,d2,,e8a769ebc98dd4a4cee4d662b9932d3587f42a42b8ffd56b87abd16f6b6b92a2
+BatchEvents,343,343,phase8/inference_drop_quarter.csv,events_k1,"{""left_out"": ""2024-03-31 (batch)""}",,int,,8cef876ae6850db00c43e69ff30cb6e4cebd42bb2ac5cf982225388ae09f69c1
+BatchSlope,1.89,1.887529425,phase8/inference_drop_quarter.csv,beta_k1,"{""left_out"": ""2024-03-31 (batch)""}",,d2,,8cef876ae6850db00c43e69ff30cb6e4cebd42bb2ac5cf982225388ae09f69c1
+BatchRatio,7.17,7.167244726,phase8/inference_drop_quarter.csv,ratio_k4,"{""left_out"": ""2024-03-31 (batch)""}",,d2,,8cef876ae6850db00c43e69ff30cb6e4cebd42bb2ac5cf982225388ae09f69c1
+BatchAds,40,40,phase8/inference_batch_funds.csv,events,"{""ticker"": ""ADS""}",,int,,eeb72b66fb83d20979d18cb3234fd8af30adb79fcb406e07bfa564e87649dd81
+BatchAdsShare,63,0.625,phase8/inference_batch_funds.csv,share,"{""ticker"": ""ADS""}",,pct0,,eeb72b66fb83d20979d18cb3234fd8af30adb79fcb406e07bfa564e87649dd81
+DropSlopeMin,1.84,1.838904235,phase8/inference_drop_quarter.csv,beta_k1,"{""!left_out"": [""none"", ""2024-03-31 (batch)""]}",min,d2,,8cef876ae6850db00c43e69ff30cb6e4cebd42bb2ac5cf982225388ae09f69c1
+DropSlopeMax,1.93,1.926818911,phase8/inference_drop_quarter.csv,beta_k1,"{""!left_out"": [""none"", ""2024-03-31 (batch)""]}",max,d2,,8cef876ae6850db00c43e69ff30cb6e4cebd42bb2ac5cf982225388ae09f69c1
+DropRatioMin,6.87,6.87289749,phase8/inference_drop_quarter.csv,ratio_k4,"{""!left_out"": [""none"", ""2024-03-31 (batch)""]}",min,d2,,8cef876ae6850db00c43e69ff30cb6e4cebd42bb2ac5cf982225388ae09f69c1
+DropRatioMax,7.17,7.167244726,phase8/inference_drop_quarter.csv,ratio_k4,"{""!left_out"": [""none"", ""2024-03-31 (batch)""]}",max,d2,,8cef876ae6850db00c43e69ff30cb6e4cebd42bb2ac5cf982225388ae09f69c1
+RmBelowStock,1,1,phase8/riskmatch_summary.json,rule_by_scoring/stock-market model/below_0,{},,int,,94c81de8ece3fa105fbb94306fede1e2901c590fb19d3df6c596eb1eb90c8f18
+RmBelowSp,0,0,phase8/riskmatch_summary.json,rule_by_scoring/S&P rates by rating/below_0,{},,int,,94c81de8ece3fa105fbb94306fede1e2901c590fb19d3df6c596eb1eb90c8f18
+RmStockZero,\ensuremath{-}2.85,-2.845721759,phase8/riskmatch.csv,log_diff,"{""bucket_lo"": 0.0, ""scoring"": ""stock-market model""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockZeroLo,\ensuremath{-}4.27,-4.272974326,phase8/riskmatch.csv,log_diff_lo95,"{""bucket_lo"": 0.0, ""scoring"": ""stock-market model""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockZeroHi,\ensuremath{\infty},inf,phase8/riskmatch.csv,log_diff_hi95,"{""bucket_lo"": 0.0, ""scoring"": ""stock-market model""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockZeroBond,2.16,2.161892542,phase8/riskmatch.csv,bond_ratio_1y,"{""bucket_lo"": 0.0, ""scoring"": ""stock-market model""}",,s3,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockTwoFour,\ensuremath{-}3.19,-3.187604458,phase8/riskmatch.csv,log_diff,"{""bucket_lo"": 0.02, ""scoring"": ""stock-market model""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockTwoFourLo,\ensuremath{-}3.95,-3.946029457,phase8/riskmatch.csv,log_diff_lo95,"{""bucket_lo"": 0.02, ""scoring"": ""stock-market model""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockTwoFourHi,\ensuremath{-}1.09,-1.089599271,phase8/riskmatch.csv,log_diff_hi95,"{""bucket_lo"": 0.02, ""scoring"": ""stock-market model""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockTwoFourBond,26.3,26.33891775,phase8/riskmatch.csv,bond_ratio_1y,"{""bucket_lo"": 0.02, ""scoring"": ""stock-market model""}",,s3,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockFourEight,\ensuremath{-}0.51,-0.5071272195,phase8/riskmatch.csv,log_diff,"{""bucket_lo"": 0.04, ""scoring"": ""stock-market model""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockFourEightLo,\ensuremath{-}1.11,-1.112252404,phase8/riskmatch.csv,log_diff_lo95,"{""bucket_lo"": 0.04, ""scoring"": ""stock-market model""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockFourEightHi,0.58,0.5804174175,phase8/riskmatch.csv,log_diff_hi95,"{""bucket_lo"": 0.04, ""scoring"": ""stock-market model""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmStockFourEightBond,39.7,39.69980652,phase8/riskmatch.csv,bond_ratio_1y,"{""bucket_lo"": 0.04, ""scoring"": ""stock-market model""}",,s3,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpZero,\ensuremath{-}1.93,-1.929745321,phase8/riskmatch.csv,log_diff,"{""bucket_lo"": 0.0, ""scoring"": ""S&P rates by rating""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpZeroLo,\ensuremath{-}3.48,-3.482364278,phase8/riskmatch.csv,log_diff_lo95,"{""bucket_lo"": 0.0, ""scoring"": ""S&P rates by rating""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpZeroHi,\ensuremath{\infty},inf,phase8/riskmatch.csv,log_diff_hi95,"{""bucket_lo"": 0.0, ""scoring"": ""S&P rates by rating""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpZeroBond,0.865,0.8650288473,phase8/riskmatch.csv,bond_ratio_1y,"{""bucket_lo"": 0.0, ""scoring"": ""S&P rates by rating""}",,s3,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpTwoFour,\ensuremath{-}1.18,-1.179525691,phase8/riskmatch.csv,log_diff,"{""bucket_lo"": 0.02, ""scoring"": ""S&P rates by rating""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpTwoFourLo,\ensuremath{-}2.41,-2.405703342,phase8/riskmatch.csv,log_diff_lo95,"{""bucket_lo"": 0.02, ""scoring"": ""S&P rates by rating""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpTwoFourHi,1.19,1.190780784,phase8/riskmatch.csv,log_diff_hi95,"{""bucket_lo"": 0.02, ""scoring"": ""S&P rates by rating""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpTwoFourBond,3.54,3.535903457,phase8/riskmatch.csv,bond_ratio_1y,"{""bucket_lo"": 0.02, ""scoring"": ""S&P rates by rating""}",,s3,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpFourEight,1.72,1.716165019,phase8/riskmatch.csv,log_diff,"{""bucket_lo"": 0.04, ""scoring"": ""S&P rates by rating""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpFourEightLo,0.53,0.5339610964,phase8/riskmatch.csv,log_diff_lo95,"{""bucket_lo"": 0.04, ""scoring"": ""S&P rates by rating""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpFourEightHi,2.87,2.871844873,phase8/riskmatch.csv,log_diff_hi95,"{""bucket_lo"": 0.04, ""scoring"": ""S&P rates by rating""}",,d2,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+RmSpFourEightBond,4.30,4.297588605,phase8/riskmatch.csv,bond_ratio_1y,"{""bucket_lo"": 0.04, ""scoring"": ""S&P rates by rating""}",,s3,,2d518a623f55485a990fbb8b90e25d6900164cfc48a3aebcadf064cef2d32497
+SpreadEl,5.4,5.449581604,phase8/riskmatch_spread_el.csv,spread_over_el,"{""bucket_lo"": null}",,d1,,4d8b2bf2478788aac2e0aae727dda90b2ba1677cae6a7e35365d8b5f5bdda32b
+SpreadElLo,4.8,4.813990263,phase8/riskmatch_spread_el.csv,spread_over_el_lo95,"{""bucket_lo"": null}",,d1,,4d8b2bf2478788aac2e0aae727dda90b2ba1677cae6a7e35365d8b5f5bdda32b
+SpreadElHi,6.3,6.341624632,phase8/riskmatch_spread_el.csv,spread_over_el_hi95,"{""bucket_lo"": null}",,d1,,4d8b2bf2478788aac2e0aae727dda90b2ba1677cae6a7e35365d8b5f5bdda32b
+SpreadElTop,0.53,0.5324202331,phase8/riskmatch_spread_el.csv,spread_over_el,"{""bucket_lo"": 0.32}",,d2,,4d8b2bf2478788aac2e0aae727dda90b2ba1677cae6a7e35365d8b5f5bdda32b
+SpreadElTopLo,0.45,0.4494071419,phase8/riskmatch_spread_el.csv,spread_over_el_lo95,"{""bucket_lo"": 0.32}",,d2,,4d8b2bf2478788aac2e0aae727dda90b2ba1677cae6a7e35365d8b5f5bdda32b
+SpreadElTopHi,0.64,0.6399251281,phase8/riskmatch_spread_el.csv,spread_over_el_hi95,"{""bucket_lo"": 0.32}",,d2,,4d8b2bf2478788aac2e0aae727dda90b2ba1677cae6a7e35365d8b5f5bdda32b
+HolmFamily,13,13,phase8/power_summary.json,family_size,{},,int,,f25f78740b3d3e90d30291de5430691636017822e09fb523bf8e01acf86a2e70
+HolmSupported,4,4,phase8/power_summary.json,holm_below_05,{},,int,,f25f78740b3d3e90d30291de5430691636017822e09fb523bf8e01acf86a2e70
+MdeWritedown,0.44,0.4374091064,phase8/power_mde.csv,mde_80,"{""test"": ""breach probability predicts the write-down""}",,d2,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+MdeNewNa,0.016,0.01605186131,phase8/power_mde.csv,mde_80,"{""test"": ""breach probability predicts the new non-accrual rate""}",,d3,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+MdeRank,0.30,0.2964205249,phase8/power_mde.csv,mde_80,"{""test"": ""funds rank alike: note_lq_5y vs breach_1y (listed)""}",,d2,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+MdeLeadBreach,0.048,0.04755495634,phase8/power_mde.csv,mde_80,"{""test"": ""breach_1y leads marks (h = 1)""}",,d3,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+MdeLeadNotes,0.042,0.04247499611,phase8/power_mde.csv,mde_80,"{""test"": ""note_lq_5y leads marks (h = 1)""}",,d3,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+MdeBankRet,0.00051,0.000508680919,phase8/power_mde.csv,mde_80,"{""test"": ""bank returns move with fund shocks, by exposure""}",,d5,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+MdeBankCds,0.14,0.1447873915,phase8/power_mde.csv,mde_80,"{""test"": ""bank CDS move with fund shocks, by exposure""}",,d2,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+MdeDis,0.071,0.07118599963,phase8/power_mde.csv,mde_80,"{""test"": ""disagreement predicts non-accrual (one quarter)""}",,d3,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+MdeLoanBond,0.44,0.4416997946,phase8/power_mde.csv,mde_80,"{""test"": ""loan ratio above the bond ratio (pooled)""}",,d2,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+CompRepayRatio,7.50,7.496904171,phase8/components_ratio_pooled.csv,ratio,"{""k"": 4, ""variant"": ""repayment 0.259 a year in the solve""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompRepayRatioLo,6.64,6.644158185,phase8/components_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""variant"": ""repayment 0.259 a year in the solve""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompRepayRatioHi,8.70,8.699021041,phase8/components_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""variant"": ""repayment 0.259 a year in the solve""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompRepayImplied,17.8,0.1782210873,phase8/components_ratio_pooled.csv,mean_lq,"{""k"": 4, ""variant"": ""repayment 0.259 a year in the solve""}",,pct1,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompCostRatio,6.35,6.347922829,phase8/components_ratio_pooled.csv,ratio,"{""k"": 4, ""variant"": ""fair value over cost""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompCostRatioLo,5.63,5.633287172,phase8/components_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""variant"": ""fair value over cost""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompCostRatioHi,7.31,7.314929226,phase8/components_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""variant"": ""fair value over cost""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompCostImplied,15.1,0.1509067854,phase8/components_ratio_pooled.csv,mean_lq,"{""k"": 4, ""variant"": ""fair value over cost""}",,pct1,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompFirstTwoRatio,6.70,6.700409611,phase8/components_ratio_pooled.csv,ratio,"{""k"": 4, ""variant"": ""first two quarters out""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompFirstTwoRatioLo,5.76,5.761386231,phase8/components_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""variant"": ""first two quarters out""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompFirstTwoRatioHi,7.65,7.647011242,phase8/components_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""variant"": ""first two quarters out""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompFirstTwoImplied,17.1,0.1706905035,phase8/components_ratio_pooled.csv,mean_lq,"{""k"": 4, ""variant"": ""first two quarters out""}",,pct1,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompCappedRatio,6.67,6.672890951,phase8/components_ratio_pooled.csv,ratio,"{""k"": 4, ""variant"": ""capped rows out""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompCappedRatioLo,5.87,5.869327486,phase8/components_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""variant"": ""capped rows out""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompCappedRatioHi,7.65,7.648533282,phase8/components_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""variant"": ""capped rows out""}",,d2,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompCappedImplied,15.4,0.1540974699,phase8/components_ratio_pooled.csv,mean_lq,"{""k"": 4, ""variant"": ""capped rows out""}",,pct1,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompCostMark,0.990,0.9904798338,phase8/components_ratio_pooled.csv,mean_mark,"{""k"": 4, ""variant"": ""fair value over cost""}",,d3,,b3e9e3040eab66f9c3dc924f9cd9cd90ba9df70a77737c2c6fd833175973c2d4
+CompProb,5.92,5.916409534,phase8/components_prob_median.csv,pd_ratio,"{""k"": 4}",,d2,,311484834ecf2316f7580bb7fed14222a48245d6fe6711d3c6b34c27d7a2a943
+CompProbLo,5.26,5.264067301,phase8/components_prob_median.csv,pd_ratio_lo95,"{""k"": 4}",,d2,,311484834ecf2316f7580bb7fed14222a48245d6fe6711d3c6b34c27d7a2a943
+CompProbHi,6.86,6.858276871,phase8/components_prob_median.csv,pd_ratio_hi95,"{""k"": 4}",,d2,,311484834ecf2316f7580bb7fed14222a48245d6fe6711d3c6b34c27d7a2a943
+CompMedian,5.61,5.610834531,phase8/components_prob_median.csv,median_ratio,"{""k"": 4}",,d2,,311484834ecf2316f7580bb7fed14222a48245d6fe6711d3c6b34c27d7a2a943
+CompMedianLo,4.96,4.960293,phase8/components_prob_median.csv,median_ratio_lo95,"{""k"": 4}",,d2,,311484834ecf2316f7580bb7fed14222a48245d6fe6711d3c6b34c27d7a2a943
+CompMedianHi,6.54,6.543032163,phase8/components_prob_median.csv,median_ratio_hi95,"{""k"": 4}",,d2,,311484834ecf2316f7580bb7fed14222a48245d6fe6711d3c6b34c27d7a2a943
+CompSpreadPart,1.94,1.939075737,phase8/components_logit.csv,beta,"{""k"": 1, ""term"": ""x_spread"", ""variant"": ""spread and mark parts""}",,d2,,d56fb78f908ceffc6e5b195f0a6206e5dc94ffdead972b21bbe1c34b47d671af
+CompSpreadPartLo,1.44,1.442270931,phase8/components_logit.csv,ci_lo,"{""k"": 1, ""term"": ""x_spread"", ""variant"": ""spread and mark parts""}",,d2,,d56fb78f908ceffc6e5b195f0a6206e5dc94ffdead972b21bbe1c34b47d671af
+CompSpreadPartHi,2.44,2.435880543,phase8/components_logit.csv,ci_hi,"{""k"": 1, ""term"": ""x_spread"", ""variant"": ""spread and mark parts""}",,d2,,d56fb78f908ceffc6e5b195f0a6206e5dc94ffdead972b21bbe1c34b47d671af
+CompMarkPart,1.88,1.883540241,phase8/components_logit.csv,beta,"{""k"": 1, ""term"": ""x_mark"", ""variant"": ""spread and mark parts""}",,d2,,d56fb78f908ceffc6e5b195f0a6206e5dc94ffdead972b21bbe1c34b47d671af
+CompMarkPartLo,1.70,1.703513744,phase8/components_logit.csv,ci_lo,"{""k"": 1, ""term"": ""x_mark"", ""variant"": ""spread and mark parts""}",,d2,,d56fb78f908ceffc6e5b195f0a6206e5dc94ffdead972b21bbe1c34b47d671af
+CompMarkPartHi,2.06,2.063566738,phase8/components_logit.csv,ci_hi,"{""k"": 1, ""term"": ""x_mark"", ""variant"": ""spread and mark parts""}",,d2,,d56fb78f908ceffc6e5b195f0a6206e5dc94ffdead972b21bbe1c34b47d671af
+ReachRank,0.20,0.2024856422,phase8/curveid_notes_rank.csv,mean_rho,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed""}",,d2,,2425801681e4332b7fb455477c6f3c7825e2ccb15e02a2ddcda85be9bc3ee7af
+ReachRankLo,0.00,-0.002800092966,phase8/curveid_notes_rank.csv,lo95,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed""}",,d2,,2425801681e4332b7fb455477c6f3c7825e2ccb15e02a2ddcda85be9bc3ee7af
+ReachRankHi,0.41,0.4062964284,phase8/curveid_notes_rank.csv,hi95,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed""}",,d2,,2425801681e4332b7fb455477c6f3c7825e2ccb15e02a2ddcda85be9bc3ee7af
+ReachRankP,0.068,0.0681,phase8/curveid_notes_rank.csv,p_perm,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed""}",,p,,2425801681e4332b7fb455477c6f3c7825e2ccb15e02a2ddcda85be9bc3ee7af
+ReachLeadNotes,\ensuremath{-}0.85,-0.8455810626,phase8/curveid_notes_lead.csv,coef,"{""h"": 1, ""quarter_effects"": true, ""x"": ""note_lq_5y"", ""y"": ""mark_lq""}",,d2,,9bbe0eafd9dca857e11899a77a6e4df784e43908f9cc9972dd9b74c7eeb9925c
+ReachLeadNotesLo,\ensuremath{-}1.67,-1.670585931,phase8/curveid_notes_lead.csv,lo95,"{""h"": 1, ""quarter_effects"": true, ""x"": ""note_lq_5y"", ""y"": ""mark_lq""}",,d2,,9bbe0eafd9dca857e11899a77a6e4df784e43908f9cc9972dd9b74c7eeb9925c
+ReachLeadNotesHi,\ensuremath{-}0.02,-0.02057619393,phase8/curveid_notes_lead.csv,hi95,"{""h"": 1, ""quarter_effects"": true, ""x"": ""note_lq_5y"", ""y"": ""mark_lq""}",,d2,,9bbe0eafd9dca857e11899a77a6e4df784e43908f9cc9972dd9b74c7eeb9925c
+ReachMarksLeadNotes,0.019,0.01932779136,phase8/curveid_notes_lead.csv,coef,"{""h"": 1, ""quarter_effects"": true, ""x"": ""mark_lq"", ""y"": ""note_lq_5y""}",,d3,,9bbe0eafd9dca857e11899a77a6e4df784e43908f9cc9972dd9b74c7eeb9925c
+ReachMarksLeadNotesLo,0.012,0.0116868461,phase8/curveid_notes_lead.csv,lo95,"{""h"": 1, ""quarter_effects"": true, ""x"": ""mark_lq"", ""y"": ""note_lq_5y""}",,d3,,9bbe0eafd9dca857e11899a77a6e4df784e43908f9cc9972dd9b74c7eeb9925c
+ReachMarksLeadNotesHi,0.027,0.02696873663,phase8/curveid_notes_lead.csv,hi95,"{""h"": 1, ""quarter_effects"": true, ""x"": ""mark_lq"", ""y"": ""note_lq_5y""}",,d3,,9bbe0eafd9dca857e11899a77a6e4df784e43908f9cc9972dd9b74c7eeb9925c
+SmoothAc,\ensuremath{-}0.36,-0.3604494457,phase8/deeper_smooth_ac.csv,slope,{},,d2,,01a015b22e4b71f8c5ac09404619f01af973277e97cc51e6580b4dad41c857f4
+SmoothAcLo,\ensuremath{-}0.49,-0.4899989249,phase8/deeper_smooth_ac.csv,lo95,{},,d2,,01a015b22e4b71f8c5ac09404619f01af973277e97cc51e6580b4dad41c857f4
+SmoothAcHi,\ensuremath{-}0.23,-0.2308999665,phase8/deeper_smooth_ac.csv,hi95,{},,d2,,01a015b22e4b71f8c5ac09404619f01af973277e97cc51e6580b4dad41c857f4
+SmoothPairs,"68,910",68910,phase8/deeper_smooth_ac.csv,rows,{},,int,,01a015b22e4b71f8c5ac09404619f01af973277e97cc51e6580b4dad41c857f4
+SmoothLoans,"10,001",10001,phase8/deeper_smooth_ac.csv,loans,{},,int,,01a015b22e4b71f8c5ac09404619f01af973277e97cc51e6580b4dad41c857f4
+SmoothZero,23,0.2297924829,phase8/deeper_smooth_ac.csv,share_zero_change,{},,pct0,,01a015b22e4b71f8c5ac09404619f01af973277e97cc51e6580b4dad41c857f4
+OtherOwnOneOwn,1.85,1.854016449,phase8/deeper_other_mark.csv,beta,"{""event"": ""this fund's first flag"", ""k"": 1, ""term"": ""x_base""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnOneOwnLo,1.40,1.400154974,phase8/deeper_other_mark.csv,ci_lo,"{""event"": ""this fund's first flag"", ""k"": 1, ""term"": ""x_base""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnOneOwnHi,2.31,2.307877925,phase8/deeper_other_mark.csv,ci_hi,"{""event"": ""this fund's first flag"", ""k"": 1, ""term"": ""x_base""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnOneOther,0.34,0.3416734268,phase8/deeper_other_mark.csv,beta,"{""event"": ""this fund's first flag"", ""k"": 1, ""term"": ""x_other""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnOneOtherLo,0.02,0.0156211148,phase8/deeper_other_mark.csv,ci_lo,"{""event"": ""this fund's first flag"", ""k"": 1, ""term"": ""x_other""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnOneOtherHi,0.67,0.6677257388,phase8/deeper_other_mark.csv,ci_hi,"{""event"": ""this fund's first flag"", ""k"": 1, ""term"": ""x_other""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnFourOwn,1.11,1.108687026,phase8/deeper_other_mark.csv,beta,"{""event"": ""this fund's first flag"", ""k"": 4, ""term"": ""x_base""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnFourOwnLo,0.62,0.6172915766,phase8/deeper_other_mark.csv,ci_lo,"{""event"": ""this fund's first flag"", ""k"": 4, ""term"": ""x_base""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnFourOwnHi,1.60,1.600082476,phase8/deeper_other_mark.csv,ci_hi,"{""event"": ""this fund's first flag"", ""k"": 4, ""term"": ""x_base""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnFourOther,0.50,0.4960079058,phase8/deeper_other_mark.csv,beta,"{""event"": ""this fund's first flag"", ""k"": 4, ""term"": ""x_other""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnFourOtherLo,0.20,0.2028370991,phase8/deeper_other_mark.csv,ci_lo,"{""event"": ""this fund's first flag"", ""k"": 4, ""term"": ""x_other""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherOwnFourOtherHi,0.79,0.7891787125,phase8/deeper_other_mark.csv,ci_hi,"{""event"": ""this fund's first flag"", ""k"": 4, ""term"": ""x_other""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherAnyOneOwn,0.96,0.9593467741,phase8/deeper_other_mark.csv,beta,"{""event"": ""first flag by any holder"", ""k"": 1, ""term"": ""x_base""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherAnyOneOwnLo,0.63,0.6302035683,phase8/deeper_other_mark.csv,ci_lo,"{""event"": ""first flag by any holder"", ""k"": 1, ""term"": ""x_base""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherAnyOneOwnHi,1.29,1.28848998,phase8/deeper_other_mark.csv,ci_hi,"{""event"": ""first flag by any holder"", ""k"": 1, ""term"": ""x_base""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherAnyOneOther,0.96,0.9560985761,phase8/deeper_other_mark.csv,beta,"{""event"": ""first flag by any holder"", ""k"": 1, ""term"": ""x_other""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherAnyOneOtherLo,0.69,0.6858031836,phase8/deeper_other_mark.csv,ci_lo,"{""event"": ""first flag by any holder"", ""k"": 1, ""term"": ""x_other""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+OtherAnyOneOtherHi,1.23,1.226393969,phase8/deeper_other_mark.csv,ci_hi,"{""event"": ""first flag by any holder"", ""k"": 1, ""term"": ""x_other""}",,d2,,23a94c34324c3862d270d7c66ffe5fa62f337e5ee135a9f4cc5c5d95b7091bd2
+NaiveWritedown,0.16,0.1554951385,phase8/deeper_breach.csv,coef,"{""outcome"": ""writedown_pts"", ""spec"": ""naive breach probability""}",,d2,,11661d157db150b7bcfb37568cde56cc6e09988baf9c23b59c278ff538965602
+NaiveWritedownLo,\ensuremath{-}0.15,-0.1529243558,phase8/deeper_breach.csv,lo95,"{""outcome"": ""writedown_pts"", ""spec"": ""naive breach probability""}",,d2,,11661d157db150b7bcfb37568cde56cc6e09988baf9c23b59c278ff538965602
+NaiveWritedownHi,0.46,0.4639146329,phase8/deeper_breach.csv,hi95,"{""outcome"": ""writedown_pts"", ""spec"": ""naive breach probability""}",,d2,,11661d157db150b7bcfb37568cde56cc6e09988baf9c23b59c278ff538965602
+BlockSizeWritedown,4.5,0.045,phase8/deeper_breach_sim.csv,miss_rate,"{""outcome"": ""writedown_pts"", ""planted"": 0.0}",,pct1,,ce9a76cc59855a8a2d30b5bd2f352017df0f333c04b013fe514db6cc25be438c
+NaiveNewNa,0.0044,0.004380394807,phase8/deeper_breach.csv,coef,"{""outcome"": ""new_na_rate"", ""spec"": ""naive breach probability""}",,d4,,11661d157db150b7bcfb37568cde56cc6e09988baf9c23b59c278ff538965602
+NaiveNewNaLo,\ensuremath{-}0.0097,-0.009674174381,phase8/deeper_breach.csv,lo95,"{""outcome"": ""new_na_rate"", ""spec"": ""naive breach probability""}",,d4,,11661d157db150b7bcfb37568cde56cc6e09988baf9c23b59c278ff538965602
+NaiveNewNaHi,0.0184,0.01843496399,phase8/deeper_breach.csv,hi95,"{""outcome"": ""new_na_rate"", ""spec"": ""naive breach probability""}",,d4,,11661d157db150b7bcfb37568cde56cc6e09988baf9c23b59c278ff538965602
+BlockSizeNewNa,4.2,0.042,phase8/deeper_breach_sim.csv,miss_rate,"{""outcome"": ""new_na_rate"", ""planted"": 0.0}",,pct1,,ce9a76cc59855a8a2d30b5bd2f352017df0f333c04b013fe514db6cc25be438c
+YearTwentyTwo,10.4,10.37052715,phase8/deeper_by_year.csv,ratio,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2022""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyTwoLo,7.7,7.7155321,phase8/deeper_by_year.csv,ratio_lo95,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2022""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyTwoHi,14.9,14.88595569,phase8/deeper_by_year.csv,ratio_hi95,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2022""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyThree,7.4,7.3838522,phase8/deeper_by_year.csv,ratio,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2023""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyThreeLo,6.1,6.122097762,phase8/deeper_by_year.csv,ratio_lo95,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2023""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyThreeHi,9.3,9.257146841,phase8/deeper_by_year.csv,ratio_hi95,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2023""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyFour,6.7,6.694550438,phase8/deeper_by_year.csv,ratio,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2024""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyFourLo,5.6,5.59781409,phase8/deeper_by_year.csv,ratio_lo95,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2024""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyFourHi,8.4,8.36763757,phase8/deeper_by_year.csv,ratio_hi95,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2024""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyFive,6.4,6.430112636,phase8/deeper_by_year.csv,ratio,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2025""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyFiveLo,5.3,5.296050314,phase8/deeper_by_year.csv,ratio_lo95,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2025""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+YearTwentyFiveHi,8.0,8.023743459,phase8/deeper_by_year.csv,ratio_hi95,"{""k"": 4, ""weighting"": ""each row once"", ""year"": ""2025""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+BorrowerOnce,4.1,4.083561904,phase8/deeper_by_year.csv,ratio,"{""k"": 4, ""weighting"": ""each borrower once"", ""year"": ""pooled""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+BorrowerOnceLo,3.6,3.641301553,phase8/deeper_by_year.csv,ratio_lo95,"{""k"": 4, ""weighting"": ""each borrower once"", ""year"": ""pooled""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+BorrowerOnceHi,4.6,4.638719945,phase8/deeper_by_year.csv,ratio_hi95,"{""k"": 4, ""weighting"": ""each borrower once"", ""year"": ""pooled""}",,d1,,7e879ea07325937b3f443ba0565287618746e74516eb311c0ed3c80d55f64a53
+PoolZeroRatioOne,13.4,13.41961893,phase8/rest_curves_ratio.csv,ratio,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 1}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolZeroRatioOneLo,12.0,11.97095366,phase8/rest_curves_ratio.csv,ratio_lo95,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 1}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolZeroRatioOneHi,15.3,15.30622036,phase8/rest_curves_ratio.csv,ratio_hi95,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 1}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolZeroRatioFour,11.7,11.73016259,phase8/rest_curves_ratio.csv,ratio,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 4}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolZeroRatioFourLo,10.4,10.35025888,phase8/rest_curves_ratio.csv,ratio_lo95,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 4}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolZeroRatioFourHi,13.7,13.6830489,phase8/rest_curves_ratio.csv,ratio_hi95,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 4}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolZeroSlope,\ensuremath{-}0.35,-0.3544370062,phase8/rest_curves_logit.csv,beta,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 1}",,d2,,838bf60885527b4bcf9c547f67cf7a839683a227f27b99a9075f4fd0431c51ee
+PoolZeroSlopeLo,\ensuremath{-}0.63,-0.6331441393,phase8/rest_curves_logit.csv,ci_lo,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 1}",,d2,,838bf60885527b4bcf9c547f67cf7a839683a227f27b99a9075f4fd0431c51ee
+PoolZeroSlopeHi,\ensuremath{-}0.08,-0.07572987309,phase8/rest_curves_logit.csv,ci_hi,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 1}",,d2,,838bf60885527b4bcf9c547f67cf7a839683a227f27b99a9075f4fd0431c51ee
+PoolZeroAuc,0.53,0.5323912438,phase8/rest_curves_logit.csv,auc_x_alone,"{""intensity"": ""pooled curve, annuity at zero intensity"", ""k"": 1}",,d2,,838bf60885527b4bcf9c547f67cf7a839683a227f27b99a9075f4fd0431c51ee
+PoolWrittenRatioOne,48.1,48.10688244,phase8/rest_curves_ratio.csv,ratio,"{""intensity"": ""pooled curve, as written"", ""k"": 1}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolWrittenRatioOneLo,43.0,42.96586294,phase8/rest_curves_ratio.csv,ratio_lo95,"{""intensity"": ""pooled curve, as written"", ""k"": 1}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolWrittenRatioOneHi,54.8,54.77566935,phase8/rest_curves_ratio.csv,ratio_hi95,"{""intensity"": ""pooled curve, as written"", ""k"": 1}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolWrittenRatioFour,42.1,42.05049007,phase8/rest_curves_ratio.csv,ratio,"{""intensity"": ""pooled curve, as written"", ""k"": 4}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolWrittenRatioFourLo,37.3,37.27775768,phase8/rest_curves_ratio.csv,ratio_lo95,"{""intensity"": ""pooled curve, as written"", ""k"": 4}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolWrittenRatioFourHi,48.8,48.84584972,phase8/rest_curves_ratio.csv,ratio_hi95,"{""intensity"": ""pooled curve, as written"", ""k"": 4}",,d1,,6d09d3a18c0bfff4cb102e22d56d44a96970fa71a8a4ffaf9c327c9b2a13837d
+PoolWrittenSlope,\ensuremath{-}0.17,-0.1700963436,phase8/rest_curves_logit.csv,beta,"{""intensity"": ""pooled curve, as written"", ""k"": 1}",,d2,,838bf60885527b4bcf9c547f67cf7a839683a227f27b99a9075f4fd0431c51ee
+PoolWrittenSlopeLo,\ensuremath{-}0.38,-0.3822878799,phase8/rest_curves_logit.csv,ci_lo,"{""intensity"": ""pooled curve, as written"", ""k"": 1}",,d2,,838bf60885527b4bcf9c547f67cf7a839683a227f27b99a9075f4fd0431c51ee
+PoolWrittenSlopeHi,0.04,0.04209519275,phase8/rest_curves_logit.csv,ci_hi,"{""intensity"": ""pooled curve, as written"", ""k"": 1}",,d2,,838bf60885527b4bcf9c547f67cf7a839683a227f27b99a9075f4fd0431c51ee
+PoolWrittenAuc,0.48,0.4807381929,phase8/rest_curves_logit.csv,auc_x_alone,"{""intensity"": ""pooled curve, as written"", ""k"": 1}",,d2,,838bf60885527b4bcf9c547f67cf7a839683a227f27b99a9075f4fd0431c51ee
+PoolZeroMeanErr,\ensuremath{-}0.16,-0.1621167305,phase8/rest_curves_summary.json,fit/0/median_mean_err_pts,{},,d2,,bf0b4d0a19acc07dfa632344277a70134fcd902e27758a66f346b137b4449c5f
+PoolZeroAtBound,23,23,phase8/rest_curves_summary.json,fit/0/at_bound,{},,int,,bf0b4d0a19acc07dfa632344277a70134fcd902e27758a66f346b137b4449c5f
+PoolWrittenMeanErr,\ensuremath{-}7.41,-7.409691395,phase8/rest_curves_summary.json,fit/1/median_mean_err_pts,{},,d2,,bf0b4d0a19acc07dfa632344277a70134fcd902e27758a66f346b137b4449c5f
+PoolWrittenAtBound,53,53,phase8/rest_curves_summary.json,fit/1/at_bound,{},,int,,bf0b4d0a19acc07dfa632344277a70134fcd902e27758a66f346b137b4449c5f
+PoolCells,80,80,phase8/rest_curves_summary.json,fit/0/cells,{},,int,,bf0b4d0a19acc07dfa632344277a70134fcd902e27758a66f346b137b4449c5f
+ListBefore,0.22,0.2198856315,phase8/rest_listing.csv,coef,"{""spec"": ""mean gap before""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListBeforeLo,\ensuremath{-}0.39,-0.3868883126,phase8/rest_listing.csv,lo95,"{""spec"": ""mean gap before""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListBeforeHi,0.83,0.8266595755,phase8/rest_listing.csv,hi95,"{""spec"": ""mean gap before""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListBeforeRows,438,438,phase8/rest_listing.csv,rows,"{""spec"": ""mean gap before""}",,int,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListAfter,0.19,0.1862458069,phase8/rest_listing.csv,coef,"{""spec"": ""mean gap after""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListAfterLo,\ensuremath{-}0.17,-0.1746344771,phase8/rest_listing.csv,lo95,"{""spec"": ""mean gap after""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListAfterHi,0.55,0.547126091,phase8/rest_listing.csv,hi95,"{""spec"": ""mean gap after""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListAfterRows,"1,599",1599,phase8/rest_listing.csv,rows,"{""spec"": ""mean gap after""}",,int,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListChange,\ensuremath{-}0.03,-0.03363982451,phase8/rest_listing.csv,coef,"{""spec"": ""after minus before""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListChangeLo,\ensuremath{-}0.63,-0.6345146421,phase8/rest_listing.csv,lo95,"{""spec"": ""after minus before""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListChangeHi,0.57,0.5672349931,phase8/rest_listing.csv,hi95,"{""spec"": ""after minus before""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListChangeRows,"2,037",2037,phase8/rest_listing.csv,rows,"{""spec"": ""after minus before""}",,int,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListChangeFe,\ensuremath{-}0.05,-0.05488074856,phase8/rest_listing.csv,coef,"{""spec"": ""after minus before, borrower effects""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListChangeFeLo,\ensuremath{-}0.72,-0.71793259,phase8/rest_listing.csv,lo95,"{""spec"": ""after minus before, borrower effects""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListChangeFeHi,0.61,0.6081710928,phase8/rest_listing.csv,hi95,"{""spec"": ""after minus before, borrower effects""}",,d2,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+ListChangeFeRows,"1,523",1523,phase8/rest_listing.csv,rows,"{""spec"": ""after minus before, borrower effects""}",,int,,30921752db3438e946f1c1530e5eae62ec2575e000eb32e2a0b194d9be185ec6
+RiObserved,0.11,0.1112764705,phase8/rest_funds_summary.json,ri/observed,{},,d2,,48d8cc5dd01dc39dda3bcd3e37c68bbc22704f939955b9a9e3938624e39a9205
+RiPOne,0.31,0.3102,phase8/rest_funds_summary.json,ri/p_one_sided,{},,p,,48d8cc5dd01dc39dda3bcd3e37c68bbc22704f939955b9a9e3938624e39a9205
+RiPTwo,0.62,0.616,phase8/rest_funds_summary.json,ri/p_two_sided,{},,p,,48d8cc5dd01dc39dda3bcd3e37c68bbc22704f939955b9a9e3938624e39a9205
+RiDrawLo,\ensuremath{-}0.43,-0.4347851296,phase8/rest_funds_summary.json,ri/draw_q025,{},,d2,,48d8cc5dd01dc39dda3bcd3e37c68bbc22704f939955b9a9e3938624e39a9205
+RiDrawHi,0.41,0.4114533822,phase8/rest_funds_summary.json,ri/draw_q975,{},,d2,,48d8cc5dd01dc39dda3bcd3e37c68bbc22704f939955b9a9e3938624e39a9205
+RiUnits,32,32,phase8/rest_funds_summary.json,ri/units,{},,int,,48d8cc5dd01dc39dda3bcd3e37c68bbc22704f939955b9a9e3938624e39a9205
+RiUnitsNt,10,10,phase8/rest_funds_summary.json,ri/non_traded_units,{},,int,,48d8cc5dd01dc39dda3bcd3e37c68bbc22704f939955b9a9e3938624e39a9205
+TimingPlain,32,32,phase8/rest_funds_summary.json,timing_plain_matches,{},,int,,48d8cc5dd01dc39dda3bcd3e37c68bbc22704f939955b9a9e3938624e39a9205
+TimingUsable,19,19,phase8/rest_funds_summary.json,timing_usable_borrowers,{},,int,,48d8cc5dd01dc39dda3bcd3e37c68bbc22704f939955b9a9e3938624e39a9205
+RecovFirst,0.70,0.7034140597,phase8/recovery_at_flag.csv,mean,"{""lien"": ""first lien"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovFirstLo,0.68,0.6790547168,phase8/recovery_at_flag.csv,mean_lo95,"{""lien"": ""first lien"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovFirstHi,0.73,0.7280753728,phase8/recovery_at_flag.csv,mean_hi95,"{""lien"": ""first lien"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovFirstFlags,378,378,phase8/recovery_at_flag.csv,flags,"{""lien"": ""first lien"", ""measure"": ""rec_par""}",,int,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovFirstMedian,0.72,0.7223752269,phase8/recovery_at_flag.csv,median,"{""lien"": ""first lien"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovSecond,0.55,0.5450344433,phase8/recovery_at_flag.csv,mean,"{""lien"": ""second lien"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovSecondLo,0.45,0.4540173965,phase8/recovery_at_flag.csv,mean_lo95,"{""lien"": ""second lien"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovSecondHi,0.64,0.6373634325,phase8/recovery_at_flag.csv,mean_hi95,"{""lien"": ""second lien"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovSecondFlags,38,38,phase8/recovery_at_flag.csv,flags,"{""lien"": ""second lien"", ""measure"": ""rec_par""}",,int,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovSecondMedian,0.55,0.5526043699,phase8/recovery_at_flag.csv,median,"{""lien"": ""second lien"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovUni,0.71,0.7078104053,phase8/recovery_at_flag.csv,mean,"{""lien"": ""unitranche"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovUniLo,0.66,0.6562175555,phase8/recovery_at_flag.csv,mean_lo95,"{""lien"": ""unitranche"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovUniHi,0.76,0.759107397,phase8/recovery_at_flag.csv,mean_hi95,"{""lien"": ""unitranche"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovUniFlags,36,36,phase8/recovery_at_flag.csv,flags,"{""lien"": ""unitranche"", ""measure"": ""rec_par""}",,int,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovUniMedian,0.69,0.6909373978,phase8/recovery_at_flag.csv,median,"{""lien"": ""unitranche"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovAll,0.69,0.6881061189,phase8/recovery_at_flag.csv,mean,"{""lien"": ""all liens"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovAllLo,0.67,0.6664622962,phase8/recovery_at_flag.csv,mean_lo95,"{""lien"": ""all liens"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovAllHi,0.71,0.7111693664,phase8/recovery_at_flag.csv,mean_hi95,"{""lien"": ""all liens"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovAllFlags,458,458,phase8/recovery_at_flag.csv,flags,"{""lien"": ""all liens"", ""measure"": ""rec_par""}",,int,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovAllMedian,0.71,0.7116032722,phase8/recovery_at_flag.csv,median,"{""lien"": ""all liens"", ""measure"": ""rec_par""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovCostFirst,0.72,0.7175134474,phase8/recovery_at_flag.csv,mean,"{""lien"": ""first lien"", ""measure"": ""rec_cost""}",,d2,,d9136419db804acad50cc937e827fdd23c4d44e2497a1a7ea6541628d6d5e4f3
+RecovRatio,10.5,10.53708761,phase8/recovery_ratio_pooled.csv,ratio,"{""k"": 4, ""version"": ""mark at the flag""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovRatioLo,9.3,9.342957277,phase8/recovery_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""version"": ""mark at the flag""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovRatioHi,12.2,12.24158528,phase8/recovery_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""version"": ""mark at the flag""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovRatioLow,9.3,9.338501885,phase8/recovery_ratio_pooled.csv,ratio,"{""k"": 4, ""version"": ""mark at the flag, lower bound""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovRatioLowLo,8.3,8.274129641,phase8/recovery_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""version"": ""mark at the flag, lower bound""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovRatioLowHi,10.8,10.83560776,phase8/recovery_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""version"": ""mark at the flag, lower bound""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovRatioHigh,12.0,11.98327727,phase8/recovery_ratio_pooled.csv,ratio,"{""k"": 4, ""version"": ""mark at the flag, upper bound""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovRatioHighLo,10.6,10.61492083,phase8/recovery_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""version"": ""mark at the flag, upper bound""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovRatioHighHi,13.9,13.93269082,phase8/recovery_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""version"": ""mark at the flag, upper bound""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovCostRatio,11.2,11.24376409,phase8/recovery_ratio_pooled.csv,ratio,"{""k"": 4, ""version"": ""fair value over cost at the flag""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovCostRatioLo,10.0,9.957442717,phase8/recovery_ratio_pooled.csv,ratio_lo95,"{""k"": 4, ""version"": ""fair value over cost at the flag""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovCostRatioHi,13.1,13.06648496,phase8/recovery_ratio_pooled.csv,ratio_hi95,"{""k"": 4, ""version"": ""fair value over cost at the flag""}",,d1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+RecovImplied,25.0,0.2504942263,phase8/recovery_ratio_pooled.csv,mean_lq,"{""k"": 4, ""version"": ""mark at the flag""}",,pct1,,dd86d1c3d05d97ca864629a4ec1c220bfe21b910f7a4d09998dd4842cc277d61
+GridThirty,3.8,3.826605587,phase3/h2_pooled_by_recovery.csv,ratio,"{""k"": 4, ""recovery"": ""r30""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridThirtyLo,3.4,3.392170624,phase3/h2_pooled_by_recovery.csv,ratio_lo95,"{""k"": 4, ""recovery"": ""r30""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridThirtyHi,4.4,4.418561545,phase3/h2_pooled_by_recovery.csv,ratio_hi95,"{""k"": 4, ""recovery"": ""r30""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridForty,4.6,4.552227074,phase3/h2_pooled_by_recovery.csv,ratio,"{""k"": 4, ""recovery"": ""r40""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridFortyLo,4.0,4.039962638,phase3/h2_pooled_by_recovery.csv,ratio_lo95,"{""k"": 4, ""recovery"": ""r40""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridFortyHi,5.3,5.262513918,phase3/h2_pooled_by_recovery.csv,ratio_hi95,"{""k"": 4, ""recovery"": ""r40""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridFifty,5.6,5.606934653,phase3/h2_pooled_by_recovery.csv,ratio,"{""k"": 4, ""recovery"": ""r50""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridFiftyLo,5.0,4.970186268,phase3/h2_pooled_by_recovery.csv,ratio_lo95,"{""k"": 4, ""recovery"": ""r50""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridFiftyHi,6.5,6.48473528,phase3/h2_pooled_by_recovery.csv,ratio_hi95,"{""k"": 4, ""recovery"": ""r50""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridSixty,7.4,7.382451886,phase3/h2_pooled_by_recovery.csv,ratio,"{""k"": 4, ""recovery"": ""r60""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridSixtyLo,6.6,6.56615923,phase3/h2_pooled_by_recovery.csv,ratio_lo95,"{""k"": 4, ""recovery"": ""r60""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridSixtyHi,8.6,8.551395288,phase3/h2_pooled_by_recovery.csv,ratio_hi95,"{""k"": 4, ""recovery"": ""r60""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridSeventy,10.9,10.91249917,phase3/h2_pooled_by_recovery.csv,ratio,"{""k"": 4, ""recovery"": ""r70""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridSeventyLo,9.7,9.700854237,phase3/h2_pooled_by_recovery.csv,ratio_lo95,"{""k"": 4, ""recovery"": ""r70""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+GridSeventyHi,12.7,12.67462807,phase3/h2_pooled_by_recovery.csv,ratio_hi95,"{""k"": 4, ""recovery"": ""r70""}",,d1,,dcc77484c7eb53c815b68107dd00518ecd5cb84a764e7a51d462f00ca7f46428
+CdoFundQuarters,367,367,phase8/cdo_summary.json,fund_quarters,{},,int,,df7b96548fd1be19a62ff2ba80cce8452eda2cb2c86462f1b98459375e6b3b8c
+CdoFunds,31,31,phase8/cdo_summary.json,funds,{},,int,,df7b96548fd1be19a62ff2ba80cce8452eda2cb2c86462f1b98459375e6b3b8c
+CdoLgdBelowAttach,83,0.8310626703,phase8/cdo_summary.json,share_assumed_lgd_below_attach,{},,pct0,,df7b96548fd1be19a62ff2ba80cce8452eda2cb2c86462f1b98459375e6b3b8c
+CdoAttach,0.46,0.4646542802,phase8/cdo_inputs.csv,median,"{""funds"": ""all"", ""input"": ""attach""}",,d2,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoAttachLo,0.44,0.43962824,phase8/cdo_inputs.csv,q25,"{""funds"": ""all"", ""input"": ""attach""}",,d2,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoAttachHi,0.51,0.5067059125,phase8/cdo_inputs.csv,q75,"{""funds"": ""all"", ""input"": ""attach""}",,d2,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoLgd,0.41,0.4070316538,phase8/cdo_inputs.csv,median,"{""funds"": ""all"", ""input"": ""lgd""}",,d2,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoLgdLo,0.40,0.4013748583,phase8/cdo_inputs.csv,q25,"{""funds"": ""all"", ""input"": ""lgd""}",,d2,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoLgdHi,0.42,0.4236912003,phase8/cdo_inputs.csv,q75,"{""funds"": ""all"", ""input"": ""lgd""}",,d2,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoMarkRec,0.70,0.6978457066,phase8/cdo_inputs.csv,median,"{""funds"": ""all"", ""input"": ""mark_rec""}",,d2,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoMarkRecLo,0.68,0.6809977385,phase8/cdo_inputs.csv,q25,"{""funds"": ""all"", ""input"": ""mark_rec""}",,d2,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoMarkRecHi,0.70,0.702535873,phase8/cdo_inputs.csv,q75,"{""funds"": ""all"", ""input"": ""mark_rec""}",,d2,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoNoteRate,2.3,0.02333869055,phase8/cdo_inputs.csv,median,"{""funds"": ""all"", ""input"": ""target""}",,pct1,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoNoteRateLo,2.0,0.01959437325,phase8/cdo_inputs.csv,q25,"{""funds"": ""all"", ""input"": ""target""}",,pct1,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoNoteRateHi,2.9,0.02938602027,phase8/cdo_inputs.csv,q75,"{""funds"": ""all"", ""input"": ""target""}",,pct1,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoPoolIntensity,16.9,0.1692602797,phase8/cdo_inputs.csv,median,"{""funds"": ""all"", ""input"": ""mark_lq""}",,pct1,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoPoolIntensityLo,14.9,0.1494341698,phase8/cdo_inputs.csv,q25,"{""funds"": ""all"", ""input"": ""mark_lq""}",,pct1,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoPoolIntensityHi,19.6,0.1962726977,phase8/cdo_inputs.csv,q75,"{""funds"": ""all"", ""input"": ""mark_lq""}",,pct1,,65fa37b22dfd461d96518d55cbfbb3ff88148454c365200c60d7cc7157876690
+CdoNeedRecZero,12,0.1222305933,phase8/cdo_implied_lgd.csv,recovery_median,"{""intensity"": ""mark-implied intensity"", ""rho"": 0.0, ""structure"": ""all liabilities as one tranche""}",,pct0,,d11d201bd28a8881f06f30e5ee8969075489745557350b6e514655af93922d5f
+CdoNeedNoneZero,33,0.3297002725,phase8/cdo_implied_lgd.csv,share_none,"{""intensity"": ""mark-implied intensity"", ""rho"": 0.0, ""structure"": ""all liabilities as one tranche""}",,pct0,,d11d201bd28a8881f06f30e5ee8969075489745557350b6e514655af93922d5f
+CdoNeedRecTen,15,0.15290795,phase8/cdo_implied_lgd.csv,recovery_median,"{""intensity"": ""mark-implied intensity"", ""rho"": 0.1, ""structure"": ""all liabilities as one tranche""}",,pct0,,d11d201bd28a8881f06f30e5ee8969075489745557350b6e514655af93922d5f
+CdoNeedNoneTen,20,0.2016348774,phase8/cdo_implied_lgd.csv,share_none,"{""intensity"": ""mark-implied intensity"", ""rho"": 0.1, ""structure"": ""all liabilities as one tranche""}",,pct0,,d11d201bd28a8881f06f30e5ee8969075489745557350b6e514655af93922d5f
+CdoNeedRecTwenty,19,0.1863628248,phase8/cdo_implied_lgd.csv,recovery_median,"{""intensity"": ""mark-implied intensity"", ""rho"": 0.2, ""structure"": ""all liabilities as one tranche""}",,pct0,,d11d201bd28a8881f06f30e5ee8969075489745557350b6e514655af93922d5f
+CdoNeedNoneTwenty,12,0.1198910082,phase8/cdo_implied_lgd.csv,share_none,"{""intensity"": ""mark-implied intensity"", ""rho"": 0.2, ""structure"": ""all liabilities as one tranche""}",,pct0,,d11d201bd28a8881f06f30e5ee8969075489745557350b6e514655af93922d5f
+CdoNeedRecFifty,28,0.2770777203,phase8/cdo_implied_lgd.csv,recovery_median,"{""intensity"": ""mark-implied intensity"", ""rho"": 0.5, ""structure"": ""all liabilities as one tranche""}",,pct0,,d11d201bd28a8881f06f30e5ee8969075489745557350b6e514655af93922d5f
+CdoNeedNoneFifty,2,0.01907356948,phase8/cdo_implied_lgd.csv,share_none,"{""intensity"": ""mark-implied intensity"", ""rho"": 0.5, ""structure"": ""all liabilities as one tranche""}",,pct0,,d11d201bd28a8881f06f30e5ee8969075489745557350b6e514655af93922d5f
+RateAaaRatio,4.6,4.611048255,phase4/h3_by_rating.csv,ratio,"{""horizon"": ""5y"", ""rating_group"": ""AAA to AA""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateAaaRatioLo,3.4,3.351282885,phase4/h3_by_rating.csv,ratio_lo95,"{""horizon"": ""5y"", ""rating_group"": ""AAA to AA""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateAaaRatioHi,6.2,6.158573359,phase4/h3_by_rating.csv,ratio_hi95,"{""horizon"": ""5y"", ""rating_group"": ""AAA to AA""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateAaaLq,1.0,0.0100451,phase4/lambda_p_vs_sp.csv,mean_lq,"{""horizon"": ""5y"", ""rating_group"": ""AAA to AA""}",,pct1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateAaaLp,0.22,0.00217849,phase4/lambda_p_vs_sp.csv,mean_lp,"{""horizon"": ""5y"", ""rating_group"": ""AAA to AA""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateAaaSp,0.06,0.000620963,phase4/lambda_p_vs_sp.csv,sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""AAA to AA""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateAaaOverSp,16.2,16.1767,phase4/lambda_p_vs_sp.csv,lq_over_sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""AAA to AA""}",,d1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateAaaMonths,"1,998",1998,phase4/h3_by_rating.csv,rows,"{""horizon"": ""5y"", ""rating_group"": ""AAA to AA""}",,int,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateARatio,5.1,5.140320802,phase4/h3_by_rating.csv,ratio,"{""horizon"": ""5y"", ""rating_group"": ""A""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateARatioLo,4.1,4.053926876,phase4/h3_by_rating.csv,ratio_lo95,"{""horizon"": ""5y"", ""rating_group"": ""A""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateARatioHi,6.3,6.307334907,phase4/h3_by_rating.csv,ratio_hi95,"{""horizon"": ""5y"", ""rating_group"": ""A""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateALq,1.3,0.0128947,phase4/lambda_p_vs_sp.csv,mean_lq,"{""horizon"": ""5y"", ""rating_group"": ""A""}",,pct1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateALp,0.25,0.00250853,phase4/lambda_p_vs_sp.csv,mean_lp,"{""horizon"": ""5y"", ""rating_group"": ""A""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateASp,0.08,0.000781525,phase4/lambda_p_vs_sp.csv,sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""A""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateAOverSp,16.5,16.4994,phase4/lambda_p_vs_sp.csv,lq_over_sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""A""}",,d1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateAMonths,"7,646",7646,phase4/h3_by_rating.csv,rows,"{""horizon"": ""5y"", ""rating_group"": ""A""}",,int,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBbbRatio,6.7,6.684596502,phase4/h3_by_rating.csv,ratio,"{""horizon"": ""5y"", ""rating_group"": ""BBB""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBbbRatioLo,5.5,5.488486421,phase4/h3_by_rating.csv,ratio_lo95,"{""horizon"": ""5y"", ""rating_group"": ""BBB""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBbbRatioHi,8.0,8.013008572,phase4/h3_by_rating.csv,ratio_hi95,"{""horizon"": ""5y"", ""rating_group"": ""BBB""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBbbLq,2.1,0.0208402,phase4/lambda_p_vs_sp.csv,mean_lq,"{""horizon"": ""5y"", ""rating_group"": ""BBB""}",,pct1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBbbLp,0.31,0.00311765,phase4/lambda_p_vs_sp.csv,mean_lp,"{""horizon"": ""5y"", ""rating_group"": ""BBB""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBbbSp,0.27,0.00273867,phase4/lambda_p_vs_sp.csv,sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""BBB""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBbbOverSp,7.6,7.60963,phase4/lambda_p_vs_sp.csv,lq_over_sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""BBB""}",,d1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBbbMonths,"11,011",11011,phase4/h3_by_rating.csv,rows,"{""horizon"": ""5y"", ""rating_group"": ""BBB""}",,int,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBbRatio,10.5,10.523112,phase4/h3_by_rating.csv,ratio,"{""horizon"": ""5y"", ""rating_group"": ""BB""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBbRatioLo,8.8,8.808198662,phase4/h3_by_rating.csv,ratio_lo95,"{""horizon"": ""5y"", ""rating_group"": ""BB""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBbRatioHi,12.5,12.46269559,phase4/h3_by_rating.csv,ratio_hi95,"{""horizon"": ""5y"", ""rating_group"": ""BB""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBbLq,4.5,0.0447587,phase4/lambda_p_vs_sp.csv,mean_lq,"{""horizon"": ""5y"", ""rating_group"": ""BB""}",,pct1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBbLp,0.43,0.00425337,phase4/lambda_p_vs_sp.csv,mean_lp,"{""horizon"": ""5y"", ""rating_group"": ""BB""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBbSp,1.18,0.0118439,phase4/lambda_p_vs_sp.csv,sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""BB""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBbOverSp,3.8,3.77906,phase4/lambda_p_vs_sp.csv,lq_over_sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""BB""}",,d1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBbMonths,"1,803",1803,phase4/h3_by_rating.csv,rows,"{""horizon"": ""5y"", ""rating_group"": ""BB""}",,int,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBRatio,11.1,11.14691337,phase4/h3_by_rating.csv,ratio,"{""horizon"": ""5y"", ""rating_group"": ""B and below""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBRatioLo,8.0,7.964041053,phase4/h3_by_rating.csv,ratio_lo95,"{""horizon"": ""5y"", ""rating_group"": ""B and below""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBRatioHi,13.3,13.34284596,phase4/h3_by_rating.csv,ratio_hi95,"{""horizon"": ""5y"", ""rating_group"": ""B and below""}",,d1,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+RateBLq,6.4,0.0638216,phase4/lambda_p_vs_sp.csv,mean_lq,"{""horizon"": ""5y"", ""rating_group"": ""B and below""}",,pct1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBLp,0.57,0.00572549,phase4/lambda_p_vs_sp.csv,mean_lp,"{""horizon"": ""5y"", ""rating_group"": ""B and below""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBSp,7.44,0.0744012,phase4/lambda_p_vs_sp.csv,sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""B and below""}",,pct2,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBOverSp,0.9,0.857803,phase4/lambda_p_vs_sp.csv,lq_over_sp_lp,"{""horizon"": ""5y"", ""rating_group"": ""B and below""}",,d1,,8de8ee8d4f8ad7c7e67d2d33de33c5035447ecd223c8935badb75a803198c500
+RateBMonths,323,323,phase4/h3_by_rating.csv,rows,"{""horizon"": ""5y"", ""rating_group"": ""B and below""}",,int,,e639966fdf2c75459eb2effce28ab0dd8659f00ba890e1036597afb26427c69e
+LoanFunds,35,35,db/coverage_2026-11-25b.csv,entities,"{""column"": ""fair_value"", ""panel"": ""loan_position""}",,int,,3d1dba99788569886fa686cc9d75fc330412ac966cf09de3724ac0e9774241ef
+WpRowsOne,"77,308",77308,phase3/h1_logit.csv,rows,"{""k"": 1, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpEventsOne,407,407,phase3/h1_logit.csv,events,"{""k"": 1, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpSeOne,0.092,0.09156250316,phase3/h1_logit.csv,se,"{""k"": 1, ""spec"": ""base""}",,d3,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpOddsOne,2.69,2.694231898,phase3/h1_logit.csv,odds_ratio_per_sd,"{""k"": 1, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpAucModelOne,0.93,0.929889436,phase3/h1_logit.csv,auc_model,"{""k"": 1, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpAucXOne,0.90,0.8988946572,phase3/h1_logit.csv,auc_x_alone,"{""k"": 1, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpClustersOne,"5,193",5193,phase3/h1_logit.csv,clusters,"{""k"": 1, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpRowsTwo,"66,512",66512,phase3/h1_logit.csv,rows,"{""k"": 2, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpEventsTwo,384,384,phase3/h1_logit.csv,events,"{""k"": 2, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpSeTwo,0.100,0.1001654215,phase3/h1_logit.csv,se,"{""k"": 2, ""spec"": ""base""}",,d3,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpOddsTwo,2.31,2.308428246,phase3/h1_logit.csv,odds_ratio_per_sd,"{""k"": 2, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpAucModelTwo,0.90,0.8988546597,phase3/h1_logit.csv,auc_model,"{""k"": 2, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpAucXTwo,0.87,0.8688953423,phase3/h1_logit.csv,auc_x_alone,"{""k"": 2, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpClustersTwo,"4,829",4829,phase3/h1_logit.csv,clusters,"{""k"": 2, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpRowsThree,"57,512",57512,phase3/h1_logit.csv,rows,"{""k"": 3, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpEventsThree,358,358,phase3/h1_logit.csv,events,"{""k"": 3, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpSeThree,0.112,0.1121315581,phase3/h1_logit.csv,se,"{""k"": 3, ""spec"": ""base""}",,d3,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpOddsThree,2.76,2.755588675,phase3/h1_logit.csv,odds_ratio_per_sd,"{""k"": 3, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpAucModelThree,0.88,0.8811164016,phase3/h1_logit.csv,auc_model,"{""k"": 3, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpAucXThree,0.85,0.8489665674,phase3/h1_logit.csv,auc_x_alone,"{""k"": 3, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpClustersThree,"4,590",4590,phase3/h1_logit.csv,clusters,"{""k"": 3, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpRowsFour,"46,791",46791,phase3/h1_logit.csv,rows,"{""k"": 4, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpEventsFour,329,329,phase3/h1_logit.csv,events,"{""k"": 4, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpSeFour,0.115,0.114975197,phase3/h1_logit.csv,se,"{""k"": 4, ""spec"": ""base""}",,d3,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpOddsFour,1.87,1.869666028,phase3/h1_logit.csv,odds_ratio_per_sd,"{""k"": 4, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpAucModelFour,0.85,0.8536177357,phase3/h1_logit.csv,auc_model,"{""k"": 4, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpAucXFour,0.81,0.8087327043,phase3/h1_logit.csv,auc_x_alone,"{""k"": 4, ""spec"": ""base""}",,d2,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpClustersFour,"4,091",4091,phase3/h1_logit.csv,clusters,"{""k"": 4, ""spec"": ""base""}",,int,,2587b5a71f24cd2d292ca4d00758af73d6913fd0fe5335dfa2f2c217e58eae1b
+WpBktFourEightOne,62.4,62.37588947,phase3/h2_by_bucket.csv,ratio,"{""bucket_lo"": 0.04, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktFourEightOneLo,24.4,24.40240754,phase3/h2_by_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.04, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktFourEightOneHi,\ensuremath{\infty},inf,phase3/h2_by_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.04, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktRowsFourEight,"7,647",7647,phase3/h2_by_bucket.csv,rows_t,"{""bucket_lo"": 0.04, ""k"": 1}",,int,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktLqFourEight,6.5,0.06526381358,phase3/h2_by_bucket.csv,mean_lq,"{""bucket_lo"": 0.04, ""k"": 1}",,pct1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktEightSixteenOne,35.7,35.71026759,phase3/h2_by_bucket.csv,ratio,"{""bucket_lo"": 0.08, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktEightSixteenOneLo,27.3,27.29007537,phase3/h2_by_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.08, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktEightSixteenOneHi,48.9,48.87709995,phase3/h2_by_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.08, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktRowsEightSixteen,"49,837",49837,phase3/h2_by_bucket.csv,rows_t,"{""bucket_lo"": 0.08, ""k"": 1}",,int,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktLqEightSixteen,12.6,0.1261669679,phase3/h2_by_bucket.csv,mean_lq,"{""bucket_lo"": 0.08, ""k"": 1}",,pct1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktSixteenThirtyTwoOne,7.3,7.280007416,phase3/h2_by_bucket.csv,ratio,"{""bucket_lo"": 0.16, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktSixteenThirtyTwoOneLo,5.9,5.924637661,phase3/h2_by_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.16, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktSixteenThirtyTwoOneHi,9.2,9.190095511,phase3/h2_by_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.16, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktRowsSixteenThirtyTwo,"18,827",18827,phase3/h2_by_bucket.csv,rows_t,"{""bucket_lo"": 0.16, ""k"": 1}",,int,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktLqSixteenThirtyTwo,19.7,0.1970985097,phase3/h2_by_bucket.csv,mean_lq,"{""bucket_lo"": 0.16, ""k"": 1}",,pct1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktThirtyTwoUpOne,3.0,3.029563954,phase3/h2_by_bucket.csv,ratio,"{""bucket_lo"": 0.32, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktThirtyTwoUpOneLo,2.5,2.519679389,phase3/h2_by_bucket.csv,ratio_lo95,"{""bucket_lo"": 0.32, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktThirtyTwoUpOneHi,3.6,3.626566327,phase3/h2_by_bucket.csv,ratio_hi95,"{""bucket_lo"": 0.32, ""k"": 1}",,d1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktRowsThirtyTwoUp,"3,209",3209,phase3/h2_by_bucket.csv,rows_t,"{""bucket_lo"": 0.32, ""k"": 1}",,int,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpBktLqThirtyTwoUp,95.0,0.9501684543,phase3/h2_by_bucket.csv,mean_lq,"{""bucket_lo"": 0.32, ""k"": 1}",,pct1,,12922b2cb7c096c9a5e2d221f5f1345b1e89cd354499ac9eb9a9c04cd0fa861e
+WpLienFirst,7.3,7.256807926,phase3/h2_by_lien.csv,ratio,"{""k"": 4, ""lien_main"": ""first lien""}",,d1,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienFirstLo,6.4,6.423172971,phase3/h2_by_lien.csv,ratio_lo95,"{""k"": 4, ""lien_main"": ""first lien""}",,d1,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienFirstHi,8.4,8.429231638,phase3/h2_by_lien.csv,ratio_hi95,"{""k"": 4, ""lien_main"": ""first lien""}",,d1,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienRowsFirst,"69,375",69375,phase3/h2_by_lien.csv,rows_t,"{""k"": 4, ""lien_main"": ""first lien""}",,int,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienSecond,4.2,4.162624117,phase3/h2_by_lien.csv,ratio,"{""k"": 4, ""lien_main"": ""second lien""}",,d1,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienSecondLo,2.9,2.871901888,phase3/h2_by_lien.csv,ratio_lo95,"{""k"": 4, ""lien_main"": ""second lien""}",,d1,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienSecondHi,6.4,6.401715334,phase3/h2_by_lien.csv,ratio_hi95,"{""k"": 4, ""lien_main"": ""second lien""}",,d1,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienRowsSecond,"3,095",3095,phase3/h2_by_lien.csv,rows_t,"{""k"": 4, ""lien_main"": ""second lien""}",,int,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienUni,7.9,7.87392156,phase3/h2_by_lien.csv,ratio,"{""k"": 4, ""lien_main"": ""unitranche""}",,d1,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienUniLo,5.7,5.744472742,phase3/h2_by_lien.csv,ratio_lo95,"{""k"": 4, ""lien_main"": ""unitranche""}",,d1,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienUniHi,12.3,12.25131189,phase3/h2_by_lien.csv,ratio_hi95,"{""k"": 4, ""lien_main"": ""unitranche""}",,d1,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpLienRowsUni,"7,346",7346,phase3/h2_by_lien.csv,rows_t,"{""k"": 4, ""lien_main"": ""unitranche""}",,int,,2d5814483fee8f9e4216c0ccb9cd5ac7ba0db237066cb07e6e43db3811b63cad
+WpBrWdRank,0.07,0.06564732918,phase5/h4.csv,coef,"{""outcome"": ""writedown_pts"", ""spec"": ""rank""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdRankLo,\ensuremath{-}0.27,-0.2714455727,phase5/h4.csv,lo95,"{""outcome"": ""writedown_pts"", ""spec"": ""rank""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdRankHi,0.40,0.4027402311,phase5/h4.csv,hi95,"{""outcome"": ""writedown_pts"", ""spec"": ""rank""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdFe,0.21,0.212696379,phase5/h4.csv,coef,"{""outcome"": ""writedown_pts"", ""spec"": ""fund effects""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdFeLo,\ensuremath{-}0.26,-0.2562000905,phase5/h4.csv,lo95,"{""outcome"": ""writedown_pts"", ""spec"": ""fund effects""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdFeHi,0.68,0.6815928486,phase5/h4.csv,hi95,"{""outcome"": ""writedown_pts"", ""spec"": ""fund effects""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdSkew,0.12,0.1233186677,phase5/h4.csv,coef,"{""outcome"": ""writedown_pts"", ""spec"": ""put skew""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdSkewLo,\ensuremath{-}0.20,-0.1999073454,phase5/h4.csv,lo95,"{""outcome"": ""writedown_pts"", ""spec"": ""put skew""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdSkewHi,0.45,0.4465446808,phase5/h4.csv,hi95,"{""outcome"": ""writedown_pts"", ""spec"": ""put skew""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdDrop,0.16,0.1572368282,phase5/h4.csv,coef,"{""outcome"": ""writedown_pts"", ""spec"": ""drop at barrier""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdDropLo,\ensuremath{-}0.15,-0.1480584242,phase5/h4.csv,lo95,"{""outcome"": ""writedown_pts"", ""spec"": ""drop at barrier""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdDropHi,0.46,0.4625320806,phase5/h4.csv,hi95,"{""outcome"": ""writedown_pts"", ""spec"": ""drop at barrier""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdRaw,0.16,0.1580079018,phase5/h4.csv,coef,"{""outcome"": ""writedown_pts"", ""spec"": ""raw outcome""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdRawLo,\ensuremath{-}0.18,-0.1767818091,phase5/h4.csv,lo95,"{""outcome"": ""writedown_pts"", ""spec"": ""raw outcome""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdRawHi,0.49,0.4927976127,phase5/h4.csv,hi95,"{""outcome"": ""writedown_pts"", ""spec"": ""raw outcome""}",,d2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdIqr,0.054,0.05371665037,phase5/h4.csv,effect_p25_p75,"{""outcome"": ""writedown_pts"", ""spec"": ""base""}",,s2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdMean,0.24,0.2439748093,phase5/h4.csv,outcome_mean,"{""outcome"": ""writedown_pts"", ""spec"": ""base""}",,s2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrWdRtwo,0.0017,0.001680060689,phase5/h4.csv,r2_gain,"{""outcome"": ""writedown_pts"", ""spec"": ""base""}",,s2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaRank,0.0027,0.002712715192,phase5/h4.csv,coef,"{""outcome"": ""new_na_rate"", ""spec"": ""rank""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaRankLo,\ensuremath{-}0.0094,-0.009441849383,phase5/h4.csv,lo95,"{""outcome"": ""new_na_rate"", ""spec"": ""rank""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaRankHi,0.0149,0.01486727977,phase5/h4.csv,hi95,"{""outcome"": ""new_na_rate"", ""spec"": ""rank""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaFe,0.0016,0.001639800776,phase5/h4.csv,coef,"{""outcome"": ""new_na_rate"", ""spec"": ""fund effects""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaFeLo,\ensuremath{-}0.0044,-0.004404820605,phase5/h4.csv,lo95,"{""outcome"": ""new_na_rate"", ""spec"": ""fund effects""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaFeHi,0.0077,0.007684422158,phase5/h4.csv,hi95,"{""outcome"": ""new_na_rate"", ""spec"": ""fund effects""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaSkew,0.0042,0.004191307629,phase5/h4.csv,coef,"{""outcome"": ""new_na_rate"", ""spec"": ""put skew""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaSkewLo,\ensuremath{-}0.0083,-0.008254329415,phase5/h4.csv,lo95,"{""outcome"": ""new_na_rate"", ""spec"": ""put skew""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaSkewHi,0.0166,0.01663694467,phase5/h4.csv,hi95,"{""outcome"": ""new_na_rate"", ""spec"": ""put skew""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaDrop,0.0042,0.004162261103,phase5/h4.csv,coef,"{""outcome"": ""new_na_rate"", ""spec"": ""drop at barrier""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaDropLo,\ensuremath{-}0.0075,-0.007494585608,phase5/h4.csv,lo95,"{""outcome"": ""new_na_rate"", ""spec"": ""drop at barrier""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaDropHi,0.0158,0.01581910781,phase5/h4.csv,hi95,"{""outcome"": ""new_na_rate"", ""spec"": ""drop at barrier""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaRaw,0.0046,0.004588007845,phase5/h4.csv,coef,"{""outcome"": ""new_na_rate"", ""spec"": ""raw outcome""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaRawLo,\ensuremath{-}0.0079,-0.00793004071,phase5/h4.csv,lo95,"{""outcome"": ""new_na_rate"", ""spec"": ""raw outcome""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaRawHi,0.0171,0.0171060564,phase5/h4.csv,hi95,"{""outcome"": ""new_na_rate"", ""spec"": ""raw outcome""}",,d4,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaIqr,0.0015,0.001528595418,phase5/h4.csv,effect_p25_p75,"{""outcome"": ""new_na_rate"", ""spec"": ""base""}",,s2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaMean,0.0089,0.008861996009,phase5/h4.csv,outcome_mean,"{""outcome"": ""new_na_rate"", ""spec"": ""base""}",,s2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpBrNaRtwo,0.0028,0.002789819394,phase5/h4.csv,r2_gain,"{""outcome"": ""new_na_rate"", ""spec"": ""base""}",,s2,,72fd5aac2415ee5c67d90e51da5ee966512bc478043767ecb2728a3730dad6f3
+WpRankNotesMarksAll,0.14,0.141423086,phase6/h5_rank.csv,mean_rho,"{""a"": ""note_lq_5y"", ""b"": ""mark_lq"", ""sample"": ""all"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+WpRankNotesMarksAllLo,\ensuremath{-}0.06,-0.06333910647,phase6/h5_rank.csv,lo95,"{""a"": ""note_lq_5y"", ""b"": ""mark_lq"", ""sample"": ""all"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+WpRankNotesMarksAllHi,0.32,0.3247170921,phase6/h5_rank.csv,hi95,"{""a"": ""note_lq_5y"", ""b"": ""mark_lq"", ""sample"": ""all"", ""spec"": ""base""}",,d2,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+WpRankQuarters,20,20,phase6/h5_rank.csv,quarters,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""base""}",,int,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+WpRankFunds,24,24,phase6/h5_rank.csv,funds,"{""a"": ""note_lq_5y"", ""b"": ""breach_1y"", ""sample"": ""listed"", ""spec"": ""base""}",,int,,0ed832d8135f0e7582b2a11408ae815d64b3ef6ba931f2a9b79b948ff3655d64
+WpLeadNotesTwo,0.010,0.01002559776,phase6/h5_lead.csv,coef,"{""direction"": ""market leads"", ""h"": 2, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""note_lq_5y""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+WpLeadNotesTwoLo,\ensuremath{-}0.040,-0.03957068393,phase6/h5_lead.csv,lo95,"{""direction"": ""market leads"", ""h"": 2, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""note_lq_5y""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+WpLeadNotesTwoHi,0.060,0.05962187945,phase6/h5_lead.csv,hi95,"{""direction"": ""market leads"", ""h"": 2, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""note_lq_5y""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+WpLeadBreachTwo,0.076,0.0761540959,phase6/h5_lead.csv,coef,"{""direction"": ""market leads"", ""h"": 2, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""breach_1y""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+WpLeadBreachTwoLo,\ensuremath{-}0.011,-0.01105243435,phase6/h5_lead.csv,lo95,"{""direction"": ""market leads"", ""h"": 2, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""breach_1y""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+WpLeadBreachTwoHi,0.163,0.1633606261,phase6/h5_lead.csv,hi95,"{""direction"": ""market leads"", ""h"": 2, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""breach_1y""}",,d3,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+WpLeadMarksBreach,0.12,0.1235162906,phase6/h5_lead.csv,coef,"{""direction"": ""marks lead"", ""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""mark_lq"", ""y"": ""breach_1y""}",,d2,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+WpLeadMarksBreachLo,\ensuremath{-}0.30,-0.2975722756,phase6/h5_lead.csv,lo95,"{""direction"": ""marks lead"", ""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""mark_lq"", ""y"": ""breach_1y""}",,d2,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+WpLeadMarksBreachHi,0.54,0.5446048567,phase6/h5_lead.csv,hi95,"{""direction"": ""marks lead"", ""h"": 1, ""quarter_effects"": true, ""spec"": ""base"", ""x"": ""mark_lq"", ""y"": ""breach_1y""}",,d2,,6cd5eee5aa9a71996e9c24d747cbb701cc3713510fce322744804df0cf864d9d
+WpBankSeTwoWay,0.00019,0.0001858833447,phase7/h6_returns.csv,se_twoway,"{""spec"": ""base""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankSe,0.00018,0.000179289533,phase7/h6_returns.csv,se,"{""spec"": ""base""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankCdsSeTwoWay,0.069,0.06859300814,phase7/h6_cds.csv,se_twoway,"{""spec"": ""base""}",,d3,,e757f7dbdbaf01f534a54251feffeeb726c5c255db65be5e72dad453bf2bf95b
+WpBankRaw,0.00032,0.0003229639046,phase7/h6_returns.csv,coef,"{""spec"": ""raw returns""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankRawLo,\ensuremath{-}0.00014,-0.0001440093816,phase7/h6_returns.csv,lo,"{""spec"": ""raw returns""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankRawHi,0.00079,0.0007899371907,phase7/h6_returns.csv,hi,"{""spec"": ""raw returns""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankTwoWeek,0.00060,0.0006012071228,phase7/h6_returns.csv,coef,"{""spec"": ""two-week return""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankTwoWeekLo,\ensuremath{-}0.000095,-9.528473535e-05,phase7/h6_returns.csv,lo,"{""spec"": ""two-week return""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankTwoWeekHi,0.0013,0.001297698981,phase7/h6_returns.csv,hi,"{""spec"": ""two-week return""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankBizd,0.00023,0.0002329034553,phase7/h6_returns.csv,coef,"{""spec"": ""BIZD shock""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankBizdLo,\ensuremath{-}0.00012,-0.0001194731602,phase7/h6_returns.csv,lo,"{""spec"": ""BIZD shock""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankBizdHi,0.00059,0.0005852800708,phase7/h6_returns.csv,hi,"{""spec"": ""BIZD shock""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankMkt,0.00048,0.0004798217732,phase7/h6_returns.csv,coef,"{""spec"": ""market-only orthogonal""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankMktLo,0.00011,0.0001147924344,phase7/h6_returns.csv,lo,"{""spec"": ""market-only orthogonal""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankMktHi,0.00084,0.0008448511119,phase7/h6_returns.csv,hi,"{""spec"": ""market-only orthogonal""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankRank,0.000078,7.830790213e-05,phase7/h6_returns.csv,coef,"{""spec"": ""exposure rank""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankRankLo,\ensuremath{-}0.0012,-0.001169562374,phase7/h6_returns.csv,lo,"{""spec"": ""exposure rank""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankRankHi,0.0013,0.001326178178,phase7/h6_returns.csv,hi,"{""spec"": ""exposure rank""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankNoFail,0.00022,0.0002248459902,phase7/h6_returns.csv,coef,"{""spec"": ""2023 bank failures out""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankNoFailLo,\ensuremath{-}0.00014,-0.0001391013964,phase7/h6_returns.csv,lo,"{""spec"": ""2023 bank failures out""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankNoFailHi,0.00059,0.0005887933768,phase7/h6_returns.csv,hi,"{""spec"": ""2023 bank failures out""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankLate,0.00030,0.0002988795005,phase7/h6_returns.csv,coef,"{""spec"": ""from 2024-06""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankLateLo,\ensuremath{-}0.00015,-0.0001472807857,phase7/h6_returns.csv,lo,"{""spec"": ""from 2024-06""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankLateHi,0.00075,0.0007450397866,phase7/h6_returns.csv,hi,"{""spec"": ""from 2024-06""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankPlacebo,0.00022,0.0002234635194,phase7/h6_returns.csv,coef,"{""spec"": ""placebo: next week's shock""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankPlaceboLo,\ensuremath{-}0.00017,-0.0001683500085,phase7/h6_returns.csv,lo,"{""spec"": ""placebo: next week's shock""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpBankPlaceboHi,0.00062,0.0006152770474,phase7/h6_returns.csv,hi,"{""spec"": ""placebo: next week's shock""}",,s2,,51574e8470961d5065bfe27fdf3f38da413c06b7dc1bc467b4e9994a16ceb026
+WpCdsBizd,0.025,0.02528958319,phase7/h6_cds.csv,coef,"{""spec"": ""BIZD shock""}",,d3,,e757f7dbdbaf01f534a54251feffeeb726c5c255db65be5e72dad453bf2bf95b
+WpCdsBizdLo,\ensuremath{-}0.073,-0.07344571329,phase7/h6_cds.csv,lo,"{""spec"": ""BIZD shock""}",,d3,,e757f7dbdbaf01f534a54251feffeeb726c5c255db65be5e72dad453bf2bf95b
+WpCdsBizdHi,0.124,0.1240248797,phase7/h6_cds.csv,hi,"{""spec"": ""BIZD shock""}",,d3,,e757f7dbdbaf01f534a54251feffeeb726c5c255db65be5e72dad453bf2bf95b
+WpAcrossStress,1.15,1.146966022,phase7/h7_marks.csv,coef,"{""sample"": ""across"", ""spec"": ""stressed loans""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+WpAcrossStressLo,\ensuremath{-}2.54,-2.541448271,phase7/h7_marks.csv,lo,"{""sample"": ""across"", ""spec"": ""stressed loans""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+WpAcrossStressHi,4.18,4.180940732,phase7/h7_marks.csv,hi,"{""sample"": ""across"", ""spec"": ""stressed loans""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+WpAcrossWave,0.03,0.0251454877,phase7/h7_marks.csv,coef,"{""sample"": ""across"", ""spec"": ""2026 redemption wave""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+WpAcrossWaveLo,\ensuremath{-}0.34,-0.3386109042,phase7/h7_marks.csv,lo,"{""sample"": ""across"", ""spec"": ""2026 redemption wave""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+WpAcrossWaveHi,0.41,0.4060296569,phase7/h7_marks.csv,hi,"{""sample"": ""across"", ""spec"": ""2026 redemption wave""}",,d2,,b2ca0a222dd3bf68818dc35ff9034fb1e3a827b4cb72b50a79ad3fef1fb385b8
+WpSimRoundTrip,0.000000000000003,2.997602166e-15,phase2/summary.json,lq_roundtrip/max_abs_error,{},,s1,,88db569c325b9636c3b1fee1c31676909f4304a858176e996ff19e954d981d51
+WpSimMerton,0.00000000000002,2.231548279e-14,phase2/summary.json,merton_check/max_rel_error,{},,s1,,88db569c325b9636c3b1fee1c31676909f4304a858176e996ff19e954d981d51
+WpSimBcCases,18,18,phase2/summary.json,breach_check/cases,{},,int,,88db569c325b9636c3b1fee1c31676909f4304a858176e996ff19e954d981d51
+WpSimBcZ,2.41,2.412256289,phase2/summary.json,breach_check/max_abs_z_formula,{},,d2,,88db569c325b9636c3b1fee1c31676909f4304a858176e996ff19e954d981d51
+WpSimHazSize,5.5,0.055,phase2/summary.json,hazard_power/size_at_beta0,{},,pct1,,88db569c325b9636c3b1fee1c31676909f4304a858176e996ff19e954d981d51
+WpSimHazPowOne,61.0,0.61,phase2/summary.json,hazard_power/power/0.1,{},,pct1,,88db569c325b9636c3b1fee1c31676909f4304a858176e996ff19e954d981d51
+WpSimHazPowTwo,99.5,0.995,phase2/summary.json,hazard_power/power/0.2,{},,pct1,,88db569c325b9636c3b1fee1c31676909f4304a858176e996ff19e954d981d51
+WpSimBreachSize,5.7,0.057,phase5/sim_checks.csv,miss_rate,"{""planted"": 0}",,pct1,,ba8b171749555a5a64524a60c1ba855d9a8f53b0848ce9805ced3db04160d83b
+WpSimBreachMiss,6.5,0.065,phase5/sim_checks.csv,miss_rate,"{""planted"": 1}",,pct1,,ba8b171749555a5a64524a60c1ba855d9a8f53b0848ce9805ced3db04160d83b
+WpSimRankSize,2.9,0.029,phase6/sim_checks.csv,rate,"{""check"": ""rank test size""}",,pct1,,2ed649b10ad17ba5b3b496a76ffdd29357b3c664bcd22f3f2731dd78763cb317
+WpSimRankPower,95.4,0.954,phase6/sim_checks.csv,rate,"{""check"": ""rank test power""}",,pct1,,2ed649b10ad17ba5b3b496a76ffdd29357b3c664bcd22f3f2731dd78763cb317
+WpSimLeadSize,5.4,0.054,phase6/sim_checks.csv,rate,"{""check"": ""lead regression size""}",,pct1,,2ed649b10ad17ba5b3b496a76ffdd29357b3c664bcd22f3f2731dd78763cb317
+WpSimLeadCover,94.6,0.946,phase6/sim_checks.csv,rate,"{""check"": ""lead regression coverage""}",,pct1,,2ed649b10ad17ba5b3b496a76ffdd29357b3c664bcd22f3f2731dd78763cb317
+WpSimBankSize,5.9,0.059,phase7/banks_sim_checks.csv,rate,"{""check"": ""bank test size""}",,pct1,,cfa8d924731e816cf7a24058129d5c883e0075c6190f19c73b6da22914f4e683
+WpSimBankCover,94.1,0.941,phase7/banks_sim_checks.csv,rate,"{""check"": ""bank test coverage""}",,pct1,,cfa8d924731e816cf7a24058129d5c883e0075c6190f19c73b6da22914f4e683
+WpSimAcrossSize,19.7,0.197,phase7/marks_sim_checks.csv,rate,"{""check"": ""across managers size""}",,pct1,,dc17a19e15c6c6e397bbfa42835293f920094d80d5da08952a60f37e438bece3
+WpSimWithinSize,6.4,0.064,phase7/marks_sim_checks.csv,rate,"{""check"": ""within managers size""}",,pct1,,dc17a19e15c6c6e397bbfa42835293f920094d80d5da08952a60f37e438bece3
+WpSimWithinCover,93.6,0.936,phase7/marks_sim_checks.csv,rate,"{""check"": ""within managers coverage""}",,pct1,,dc17a19e15c6c6e397bbfa42835293f920094d80d5da08952a60f37e438bece3
+WpSimDisSize,4.0,0.04,phase8/disagree_sim_checks_borrower_effect.csv,rate,"{""check"": ""size (slope 0, borrower effect)"", ""method"": ""firth, warp-speed borrower resample""}",,pct1,,db403e749b108a52938bf0590199600f4e12a82d85c262c8f889b7f0e7936701
+WpSimDisCover,93.8,0.938,phase8/disagree_sim_checks_borrower_effect.csv,rate,"{""check"": ""coverage (planted slope)"", ""method"": ""firth, warp-speed borrower resample""}",,pct1,,db403e749b108a52938bf0590199600f4e12a82d85c262c8f889b7f0e7936701
+WpCurveBiasFlatOne,30.0,0.300047336,phase4/sim_curve_bias.csv,mean_bias_rel,"{""horizon_y"": 1, ""noise_pts"": 0.1, ""shape"": ""flat 1%""}",,pct1,,e21f4025d2c69d5453190023e8dabb7acdc353f70020c015b7764e9a7d11ae38
+WpCurveBiasFlatFive,\ensuremath{-}0.1,-0.001139614068,phase4/sim_curve_bias.csv,mean_bias_rel,"{""horizon_y"": 5, ""noise_pts"": 0.1, ""shape"": ""flat 1%""}",,pct1,,e21f4025d2c69d5453190023e8dabb7acdc353f70020c015b7764e9a7d11ae38
+WpCurveBiasRiseOne,54.4,0.5436331943,phase4/sim_curve_bias.csv,mean_bias_rel,"{""horizon_y"": 1, ""noise_pts"": 0.1, ""shape"": ""rising""}",,pct1,,e21f4025d2c69d5453190023e8dabb7acdc353f70020c015b7764e9a7d11ae38
+WpCurveBiasRiseFive,\ensuremath{-}0.4,-0.003799940983,phase4/sim_curve_bias.csv,mean_bias_rel,"{""horizon_y"": 5, ""noise_pts"": 0.1, ""shape"": ""rising""}",,pct1,,e21f4025d2c69d5453190023e8dabb7acdc353f70020c015b7764e9a7d11ae38
+WpCurveBiasFallOne,3.1,0.03097852978,phase4/sim_curve_bias.csv,mean_bias_rel,"{""horizon_y"": 1, ""noise_pts"": 0.1, ""shape"": ""falling (distress)""}",,pct1,,e21f4025d2c69d5453190023e8dabb7acdc353f70020c015b7764e9a7d11ae38
+WpCurveBiasFallFive,0.0,-0.0004897115943,phase4/sim_curve_bias.csv,mean_bias_rel,"{""horizon_y"": 5, ""noise_pts"": 0.1, ""shape"": ""falling (distress)""}",,pct1,,e21f4025d2c69d5453190023e8dabb7acdc353f70020c015b7764e9a7d11ae38
+WpHolmPMarks,\ensuremath{<}0.001,3.486045651e-94,phase8/tests_holm.csv,p,"{""test"": ""marks predict non-accrual (one filing)""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpHolmAdjMarks,\ensuremath{<}0.001,4.531859346e-93,phase8/tests_holm.csv,p_holm,"{""test"": ""marks predict non-accrual (one filing)""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpHolmPLoanRatio,0.002,0.001998001998,phase8/tests_holm.csv,p,"{""test"": ""pooled loan ratio above 1 (four filings)""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpHolmAdjLoanRatio,0.024,0.02397602398,phase8/tests_holm.csv,p_holm,"{""test"": ""pooled loan ratio above 1 (four filings)""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpHolmPLate,1.00,1,phase8/tests_holm.csv,p,"{""test"": ""marks move late: every cell at or above 16% a year below 1""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpHolmAdjLate,1.00,1,phase8/tests_holm.csv,p_holm,"{""test"": ""marks move late: every cell at or above 16% a year below 1""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpHolmPBondThree,0.002,0.001998001998,phase8/tests_holm.csv,p,"{""test"": ""bond ratio above 1 (3 years)""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpHolmAdjBondThree,0.024,0.02397602398,phase8/tests_holm.csv,p_holm,"{""test"": ""bond ratio above 1 (3 years)""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpHolmPBondFive,0.002,0.001998001998,phase8/tests_holm.csv,p,"{""test"": ""bond ratio above 1 (5 years)""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpHolmAdjBondFive,0.024,0.02397602398,phase8/tests_holm.csv,p_holm,"{""test"": ""bond ratio above 1 (5 years)""}",,p,,a825ee1cead553b2dfd7cfe2a3b5a35089ecbed026137cd078f2e120cee96ce1
+WpMdeLate,0.26,0.2601104418,phase8/power_mde.csv,mde_80,"{""test"": ""marks move late: every cell at or above 16% a year below 1""}",,d2,,b843fc59b19a6e268ca6151ae579c8d33f45cbe366d529d67e862d0a2874285a
+WpFunnelNever,"93,611",93611,phase3/sample.csv,rows,"{""step"": ""never on non-accrual before""}",,int,,21143b80d9f557bad49bbf24b3b4563fca04a37d429605f8ffb7bb1c92b326c5
+WpFunnelHTwo,"69,755",69755,phase3/sample.csv,rows,"{""step"": ""horizon 2: observed at step 2""}",,int,,21143b80d9f557bad49bbf24b3b4563fca04a37d429605f8ffb7bb1c92b326c5
+WpFunnelHThree,"59,651",59651,phase3/sample.csv,rows,"{""step"": ""horizon 3: observed at step 3""}",,int,,21143b80d9f557bad49bbf24b3b4563fca04a37d429605f8ffb7bb1c92b326c5

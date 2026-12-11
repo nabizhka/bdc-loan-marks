@@ -1,0 +1,21 @@
+test,phase,primary,scale,estimate,lo95,hi95,se_from_interval,mde_80,estimate_over_mde,se_saved,mde_saved,note
+breach probability predicts the write-down,5,True,coefficient,0.1378742047,-0.1683121698,0.4440605792,0.156217538,0.4374091064,0.3152065256,0.1448612984,0.4056116354,
+breach probability predicts the new non-accrual rate,5,True,coefficient,0.003923436703,-0.007312866211,0.01515973962,0.00573280761,0.01605186131,0.2444225394,0.004449164873,0.01245766164,
+funds rank alike: note_lq_5y vs breach_1y (listed),6,True,mean Spearman,0.1636631614,-0.04254255162,0.3724461832,0.1058644732,0.2964205249,0.5521316767,,,
+funds rank alike: note_lq_5y vs mark_lq (listed),6,False,mean Spearman,0.0460384026,-0.1748120991,0.2833194712,0.1168702985,0.3272368359,0.1406883258,,,
+funds rank alike: note_lq_5y vs mark_lq (all),6,False,mean Spearman,0.141423086,-0.06333910647,0.3247170921,0.09899392821,0.277182999,0.5102155851,,,
+funds rank alike: breach_1y vs mark_lq (listed),6,False,mean Spearman,0.1679459247,-0.1970705546,0.5225726262,0.1835824441,0.5140308434,0.3267234386,,,
+note_lq_5y leads marks (h = 1),6,True,coefficient,-0.009607341887,-0.03933983916,0.02012515539,0.01516964147,0.04247499611,-0.2261881758,0.0236648633,,
+note_lq_5y leads marks (h = 2),6,False,coefficient,0.01002559776,-0.03957068393,0.05962187945,0.02530422535,0.07085183099,0.1415008987,0.03101279756,,
+breach_1y leads marks (h = 1),6,True,coefficient,-0.02519181787,-0.05848028731,0.008096651565,0.01698391298,0.04755495634,-0.5297411628,0.01882261869,,
+breach_1y leads marks (h = 2),6,False,coefficient,0.0761540959,-0.01105243435,0.1633606261,0.04449312767,0.1245807575,0.6112829738,0.04191996713,,
+"bank returns move with fund shocks, by exposure",7,True,coefficient,0.0002288999682,-0.0001271766751,0.0005849766114,0.0001816717568,0.000508680919,0.4499873292,0.000179289533,,
+"bank CDS move with fund shocks, by exposure",7,True,coefficient,0.0319945845,-0.06935658953,0.1333457585,0.05170978267,0.1447873915,0.2209763169,0.05438693733,,
+disagreement predicts non-accrual (one quarter),8,True,slope per point of D,0.01688372254,-0.02835201918,0.07130838031,0.0254235713,0.07118599963,0.2371775718,,,
+marks move late: every cell at or above 16% a year below 1,3,True,log ratio,1.1084187,2.519679389,3.626566327,0.09289658636,0.2601104418,4.26133873,,,
+loan ratio above the bond ratio (pooled),4,False,log ratio difference,-0.9406372865,-1.23946389,-0.6210841776,0.1577499266,0.4416997946,-2.129585067,,,
+"loans minus bonds, bucket 0 (stock-market model)",8,False,log ratio difference,-2.845721759,-4.272974326,inf,,,,,,interval has an unbounded end
+"loans minus bonds, bucket 0.04 (stock-market model)",8,False,log ratio difference,-0.5071272195,-1.112252404,0.5804174175,0.4318035259,1.209049872,-0.4194427633,,,
+"loans minus bonds, bucket 0 (S&P rates by rating)",8,False,log ratio difference,-1.929745321,-3.482364278,inf,,,,,,interval has an unbounded end
+"loans minus bonds, bucket 0.02 (S&P rates by rating)",8,False,log ratio difference,-1.179525691,-2.405703342,1.190780784,0.9174704403,2.568917233,-0.4591528586,,,
+"loans minus bonds, bucket 0.04 (S&P rates by rating)",8,False,log ratio difference,1.716165019,0.5339610964,2.871844873,0.5963989226,1.669916983,1.027694811,,,

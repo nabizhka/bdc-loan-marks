@@ -1,0 +1,5 @@
+p,rho,attach,lgd,sim_el,sim_se,model_el,passes
+0.45,0.1,0.45,0.4,0,0,0,True
+0.45,0.3,0.45,0.4,0,0,0,True
+0.15,0.2,0.5,0.4,0,0,0,True
+0.6,0.5,0.4,0.4,0,0,0,True
